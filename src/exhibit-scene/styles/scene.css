@@ -1,0 +1,14 @@
+
+@font-face{font-family:VT323;src:url('../../../vendor/fonts/v18-pxiKyp0ihIEF2isfFJU.woff2') format('woff2');font-display:swap}
+*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#fff;color:#000}
+body{font-family:VT323,'Courier New',SimHei,'Microsoft YaHei',monospace}
+#stage{position:fixed;inset:0;overflow:hidden;background:#fff}
+#canvas-host{position:absolute;inset:0}
+canvas{display:block;width:100%;height:100%;cursor:default;touch-action:none;pointer-events:none;outline:none}
+#loading{position:absolute;inset:0;display:grid;place-items:center;margin:0;font-family:'Courier New',SimHei,'Microsoft YaHei',monospace;font-size:16px;background:#fff;z-index:5}
+#chair-bar{position:absolute;inset:0 0 auto;height:136px;z-index:4;padding:4px max(16px,env(safe-area-inset-left));background:rgba(255,255,255,.60);border-bottom:1px solid rgba(0,0,0,.08);overflow-x:auto;overflow-y:hidden;overscroll-behavior-x:contain;scrollbar-width:thin;scrollbar-color:rgba(0,0,0,.18) transparent}
+.chair-strip{display:grid;grid-template-columns:repeat(5,minmax(88px,1fr));align-items:end;gap:8px;width:min(100%,960px);min-width:480px;height:126px;margin:0 auto}
+.chair-sticker{display:flex;justify-content:center;align-items:flex-end;height:126px;margin:0;pointer-events:none;user-select:none}
+.chair-sticker img{display:block;width:100%;max-width:156px;height:126px;object-fit:contain;image-rendering:pixelated;user-select:none;-webkit-user-drag:none}
+@media(max-width:700px){#chair-bar{height:118px;padding:0 8px}.chair-strip,.chair-sticker{height:112px}.chair-sticker img{height:112px}}
+

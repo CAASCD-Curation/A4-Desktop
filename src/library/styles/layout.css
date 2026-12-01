@@ -1,0 +1,154 @@
+
+*{box-sizing:border-box}
+html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#fff;color:#000;font-family:'Courier New',SimHei,'Microsoft YaHei',monospace}
+button{font-family:inherit;cursor:pointer;background:#fff;border:2px solid #000}
+.px{font-family:'VT323','Courier New',monospace}
+#layout{display:grid;height:100vh;grid-template-rows:48px 1fr 108px;grid-template-columns:300px 1fr 330px;grid-template-areas:"top top top" "left stage right" "car car car"}
+
+/* ---- top bar ---- */
+#topbar{grid-area:top;display:flex;align-items:center;justify-content:space-between;padding:0 16px;border-bottom:2px solid #000;background:#fff}
+.brand{display:flex;align-items:center;gap:10px;font-size:26px;letter-spacing:.06em}
+.brand svg{display:block}
+#topbar nav{display:flex;align-items:center;gap:6px;font-size:20px;letter-spacing:.08em}
+#topbar nav a{color:#000;text-decoration:none;padding:2px 4px}
+#topbar nav a:hover{background:#000;color:#fff}
+#topbar nav .sep{opacity:.4}
+#sound-btn{border:none;padding:2px 4px 0;cursor:pointer}
+#sound-btn.muted{opacity:.35}
+#view-toggle{position:absolute;top:14px;right:16px;z-index:30;display:flex;border:2px solid #000;border-radius:0;overflow:hidden}
+#view-toggle button{border:none;background:#fff;color:#000;font-family:'VT323','Courier New',monospace;font-size:16px;letter-spacing:.1em;padding:2px 14px;cursor:pointer}
+#view-toggle button.on{background:#000;color:#fff}
+
+/* ---- side panels ---- */
+aside{background:#fff;overflow-y:auto}
+#left{grid-area:left;border-right:2px solid #000;padding:22px 20px}
+#left .left-introduction{margin:0 0 18px}
+#left .intro-copy-cn{font-family:'Courier New',SimHei,'Microsoft YaHei',monospace;font-size:12px;line-height:1.75;margin-top:112px}
+#left .intro-copy-cn p{margin:0 0 20px}
+#left .intro-copy-cn p:last-child{margin-bottom:0}
+#left .intro-copy-en{font-family:'Courier New',SimHei,'Microsoft YaHei',monospace;font-size:12px;line-height:1.75;letter-spacing:0;margin-top:32px}
+#left .intro-copy-en p{margin:0}
+#left h2{font-family:'VT323','Courier New',monospace;font-size:20px;letter-spacing:.15em;border-top:2px solid #000;padding-top:14px;margin:0 0 10px}
+#left ul{list-style:none;margin:0;padding:0}
+#left li{display:flex;align-items:center;gap:8px;padding:9px 2px;font-size:11px;letter-spacing:.02em;white-space:nowrap}
+#left li small{margin-left:auto;opacity:.55}
+#left li svg{flex:none}
+#left li img.unit-ico{width:20px;height:20px;object-fit:contain;flex:none}
+#left li .cn{font-family:SimHei,'Microsoft YaHei',sans-serif;letter-spacing:0}
+#left li .sep{opacity:.35}
+#left h2 .cn{font-family:SimHei,'Microsoft YaHei',sans-serif;font-size:15px;letter-spacing:.2em;opacity:.7}
+
+/* ---- center stage ---- */
+#stage{grid-area:stage;position:relative;background:#000;overflow:hidden}
+#app{position:absolute;inset:0}
+canvas{display:block;touch-action:none;image-rendering:pixelated}
+.stage-label{position:absolute;font-family:'VT323','Courier New',monospace;font-size:18px;letter-spacing:.15em;color:#fff;mix-blend-mode:difference;pointer-events:none;display:flex;align-items:center;gap:8px}
+.stage-label.tl{top:14px;left:16px}
+.stage-label.tr{top:14px;right:196px}
+.stage-tools{position:absolute;right:14px;bottom:14px;display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+.stage-tools .zoom{display:flex;flex-direction:column}
+.stage-tools .zoom button{width:34px;height:34px;font-size:22px;line-height:1;background:#fff;border:2px solid #000}
+.stage-tools .zoom button+button{border-top:none}
+.stage-tools .zoom button:hover,#reset-view:hover{background:#000;color:#fff}
+#reset-view{font-family:'VT323','Courier New',monospace;font-size:16px;letter-spacing:.12em;padding:6px 10px;display:flex;align-items:center;gap:6px}
+#status{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);padding:20px;background:#000;color:#fff;font-size:14px;line-height:1.8;max-width:90vw;text-align:center}
+#status[hidden]{display:none}
+#list-view{position:absolute;inset:0;background:#fff;z-index:20;display:none;overflow-y:auto;overflow-x:hidden;padding:26px 34px 60px}
+#stage.list-mode #list-view{display:block}
+.lv-head h2{font-family:'VT323','Courier New',monospace;font-size:clamp(48px,6vw,96px);margin:0;letter-spacing:.04em;line-height:1}
+.lv-head .lv-sub{font-family:SimHei,'Microsoft YaHei',sans-serif;font-size:12px;line-height:1.8;max-width:560px;margin:12px 0 30px}
+.lv-cols,.lv-row{display:grid;grid-template-columns:110px 1fr 150px;gap:14px;align-items:baseline}
+.lv-cols{font-family:'VT323','Courier New',monospace;font-size:15px;letter-spacing:.18em;opacity:.55;padding:6px 8px;background:#fff;z-index:5;position:relative}
+.lv-sec{font-family:'VT323','Courier New',monospace;font-size:22px;letter-spacing:.12em;margin:28px 0 0;padding:6px 8px;display:flex;align-items:baseline;gap:12px}
+.lv-sec .cn{font-family:SimHei,'Microsoft YaHei',sans-serif;font-size:15px;letter-spacing:.1em}
+.lv-sec .cnt{margin-left:auto;font-size:16px;opacity:.55}
+.lv-row{padding:8px;font-size:13px;cursor:pointer}
+.lv-row:hover{background:#000;color:#fff}
+/* List previews use green on hover, overriding the shared button states. */
+#stage #list-view .lv-row:is(:hover,:focus-visible){background-color:#49b248!important;color:#fff!important}
+.lv-row .lid{font-family:'VT323','Courier New',monospace;font-size:17px;letter-spacing:.08em}
+.lv-row .ltitle{font-family:SimHei,'Microsoft YaHei',sans-serif;letter-spacing:.03em;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.lv-row .lfield{font-family:SimHei,'Microsoft YaHei',sans-serif;font-size:11px;opacity:.65;text-align:right;letter-spacing:.04em}
+#retry{display:block;margin:12px auto 0;padding:8px 18px;border:2px solid #fff;background:transparent;color:#fff}
+
+/* ---- right object index ---- */
+#right{grid-area:right;border-left:2px solid #000;padding:18px 20px;display:flex;flex-direction:column}
+.panel-head{font-family:'VT323','Courier New',monospace;font-size:20px;letter-spacing:.15em;margin-bottom:14px}
+#obj-preview{border:2px solid #000;padding:18px;display:flex;align-items:center;justify-content:center;margin-bottom:16px;height:136px;flex-shrink:0;font-size:12px}
+#obj-preview svg{width:96px;height:96px;flex:none}
+#obj-preview img{display:block;width:100%;height:100%;object-fit:contain}
+#obj-name{font-family:'SimHei','Microsoft YaHei','Heiti SC',sans-serif;font-size:28px;font-weight:bold;margin:0 0 10px;letter-spacing:.04em}
+#obj-desc{font-family:'SimHei','Microsoft YaHei','Heiti SC',sans-serif;font-size:12px;line-height:1.7;margin:0 0 18px;white-space:pre-line}
+#obj-meta{width:100%;border-collapse:collapse;font-size:11px;margin-bottom:18px}
+#obj-meta td{padding:7px 2px;border-top:1px solid #000;vertical-align:top;letter-spacing:.06em}
+#obj-meta td:first-child{font-family:'VT323','Courier New',monospace;font-size:15px;width:88px;letter-spacing:.12em}
+#obj-meta td:last-child{font-family:'SimHei','Microsoft YaHei','Heiti SC',sans-serif}
+
+/* ---- bottom carousel ---- */
+#carousel{grid-area:car;display:grid;grid-template-columns:64px repeat(5,1fr) 64px;border-top:2px solid #000;background:#fff}
+.cell{border:none;border-right:2px solid #000;padding:10px 12px 8px;display:flex;flex-direction:column;align-items:flex-start;gap:4px;text-align:left;background:#fff;color:#000}
+.cell:last-child{border-right:none}
+.cell .num{font-family:'VT323','Courier New',monospace;font-size:15px;opacity:.6}
+.cell svg{width:44px;height:44px}
+.cell .label{font-family:'VT323','Courier New',monospace;font-size:17px;letter-spacing:.18em;border-top:2px solid currentColor;padding-top:3px;width:100%}
+.cell:hover{background:#000;color:#fff}
+.cell.arrow{align-items:center;justify-content:center;padding:0;font-size:26px}
+.cell .label small{font-size:10px;letter-spacing:.16em;opacity:.6;margin-left:8px}
+.cell.selected,.cell.selected:hover{background:#49b248;color:#fff}
+.cell.selected .num{opacity:.85}
+
+@media(max-width:960px){
+ #layout{grid-template-columns:0 1fr 0}
+ aside{display:none}
+ #carousel{grid-template-columns:repeat(4,1fr)}
+}
+
+/* ---- archive overlay (object sub-page) ---- */
+#archive{position:fixed;inset:0;background:#fff;z-index:50;display:flex;flex-direction:column}
+#archive[hidden]{display:none}
+.arc-head{display:flex;align-items:center;gap:16px;padding:0 20px;height:56px;border-bottom:2px solid #000;font-size:26px;letter-spacing:.08em}
+.arc-head .arc-theme{font-size:16px;opacity:.55;letter-spacing:.15em}
+.arc-count{margin-left:auto;font-size:16px;opacity:.6}
+#arc-close{border:none;font-size:24px;padding:4px 12px}
+#arc-close:hover{background:#000;color:#fff}
+.arc-body{flex:1;display:grid;grid-template-columns:minmax(340px,44%) 1fr;min-height:0}
+#arc-list{list-style:none;margin:0;padding:0;overflow-y:auto;border-right:2px solid #000}
+#arc-list li{display:flex;gap:12px;padding:10px 16px;border-bottom:1px solid #000;cursor:pointer;font-size:12px;align-items:baseline;font-family:'SimHei','Microsoft YaHei','Heiti SC',sans-serif}
+#arc-list li .n{font-family:'VT323','Courier New',monospace;font-size:15px;opacity:.55;flex:none}
+#arc-list li .t{flex:1;line-height:1.5}
+#arc-list li .y{font-family:'VT323','Courier New',monospace;font-size:14px;opacity:.6;white-space:nowrap}
+#arc-list li:hover{background:#000;color:#fff}
+#arc-list li.active,#arc-list li.active:hover{background:#49b248;color:#fff}
+#arc-detail{padding:26px 30px;overflow-y:auto;font-family:'SimHei','Microsoft YaHei','Heiti SC',sans-serif}
+#arc-d-id{font-family:'VT323','Courier New',monospace;font-size:18px;letter-spacing:.15em;opacity:.55;margin-bottom:10px}
+#arc-d-title{font-size:22px;font-weight:bold;margin:0 0 14px;line-height:1.4}
+#arc-d-meta{font-size:12px;line-height:1.9;margin-bottom:16px}
+#arc-d-meta b{font-family:'VT323','Courier New',monospace;font-weight:normal;font-size:15px;letter-spacing:.12em;display:inline-block;width:88px}
+#arc-d-note{font-size:13px;line-height:1.9;margin:0 0 14px;border-top:2px solid #000;padding-top:14px}
+#arc-d-image{font-size:12px;line-height:1.8;opacity:.6;margin:0}
+@media(max-width:960px){.arc-body{grid-template-columns:1fr}#arc-detail{display:none}}
+
+
+/* Library bilingual controls share one left edge and fit the existing header. */
+#layout .bi-label{display:inline-block;text-align:left;text-indent:0}
+#layout .bi-zh,#layout .bi-en{text-align:left;text-indent:0;padding-inline-start:0;margin-inline-start:0}
+#topbar .brand .bi-label,#topbar #about-link,#topbar #search-open>span{display:grid;grid-template-columns:max-content;justify-items:start;align-content:center;gap:2px;text-align:left;line-height:1}
+#topbar .bi-zh{line-height:1;letter-spacing:0}
+#topbar .brand .bi-zh,#topbar #about-link .bi-zh{text-indent:-1px}
+#topbar .bi-en{margin-top:0}
+#topbar #search-open{align-items:flex-start;text-align:left}
+#topbar #search-open>svg{margin-top:3px}
+
+#reset-view .bi-label{display:grid;justify-items:start}
+
+/* Use the site's body type for library labels instead of CJK pixel fallbacks. */
+#layout{--library-body-font:'Courier New',SimHei,'Microsoft YaHei',monospace}
+#layout .px,#layout .panel-head,#layout .cell .label,#layout .lv-cols,#layout .lv-sec,#layout #left h2,#layout #reset-view,#layout #view-toggle button,#layout #obj-meta td:first-child{font-family:var(--library-body-font);letter-spacing:0}
+#layout #left h2 .cn{letter-spacing:0}
+#layout .cell .num{font-family:'Courier New',monospace;font-size:12px;line-height:1.5;letter-spacing:-.015em}
+#layout #carousel .cell:not(.arrow){padding-block:8px;gap:2px}
+#layout #carousel .cell .label{line-height:1.1}
+
+/* Navigation icons use the same exhibit silhouettes as the archive. */
+#layout #carousel .cell .exhibit-nav-icon{width:56px;height:36px;flex:0 0 36px;overflow:visible;pointer-events:none}
+

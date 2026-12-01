@@ -7,6 +7,14 @@ const { spawn } = require('node:child_process');
 const root = path.resolve(__dirname, '..');
 const pages = ['index.html', 'about/index.html', 'desktop.html', 'coordinates/index.html', 'book-wall/index.html', 'retro-desktop/index.html', 'scatter.html', 'stage.html', 'card-index.html', 'exhibit-scene/index.html'];
 let references = 0;
+function walk(directory) {
+  return fs.readdirSync(directory, { withFileTypes: true }).flatMap(entry => {
+    const file = path.join(directory, entry.name);
+    if (entry.name === '.git') return [];
+    return entry.isDirectory() ? walk(file) : [file];
+  });
+}
+const exactFiles = new Set(walk(root).map(file => path.relative(root, file).split(path.sep).join('/')));
 function checkReference(value, from) {
   value = value.replace(/&amp;/g, '&').trim();
   if (!value || /^(?:[a-z][a-z\d+.-]*:|\/\/|#)/i.test(value)) return;
@@ -17,6 +25,7 @@ function checkReference(value, from) {
   assert(fs.existsSync(file), `Missing resource: ${from} -> ${value}`);
   if (fs.statSync(file).isDirectory()) file = path.join(file, 'index.html');
   assert(fs.existsSync(file), `Missing directory index: ${from} -> ${value}`);
+  assert(exactFiles.has(path.relative(root, file).split(path.sep).join('/')), `Filename case mismatch: ${from} -> ${value}`);
   references++;
 }
 async function main() {
@@ -24,8 +33,20 @@ async function main() {
     const html = fs.readFileSync(path.join(root, page), 'utf8');
     for (const match of html.matchAll(/\b(?:src|href|poster)\s*=\s*["']([^"']+)["']/g)) checkReference(match[1], page);
   }
+  for (const file of walk(path.join(root, 'src'))) {
+    const relative = path.relative(root, file).split(path.sep).join('/');
+    const source = fs.readFileSync(file, 'utf8');
+    if (file.endsWith('.css')) {
+      for (const match of source.matchAll(/url\(\s*(?:"([^"]*)"|'([^']*)'|([^)]*))\s*\)/g)) {
+        const value = match[1] ?? match[2] ?? match[3];
+        if (!value.startsWith('var(')) checkReference(value, relative);
+      }
+    } else if (file.endsWith('.js')) {
+      for (const match of source.matchAll(/\bfrom\s*['"](\.[^'"]+)['"]/g)) checkReference(match[1], relative);
+    }
+  }
   const context = vm.createContext({ window: {} });
-  for (const file of ['list-data.js', 'coordinates/data.js']) vm.runInContext(fs.readFileSync(path.join(root, file), 'utf8'), context, { filename: file });
+  for (const file of ['data/library/list-data.js', 'data/coordinates/images.js']) vm.runInContext(fs.readFileSync(path.join(root, file), 'utf8'), context, { filename: file });
   const records = context.window.LIST_DATA.flatMap(group => group.items);
   assert.equal(records.length, 200, 'The current alphabetical archive should contain 200 records');
   assert.equal(new Set(records.map(record => record.id)).size, records.length, 'Archive IDs must be unique');
@@ -39,6 +60,16 @@ async function main() {
     const buffer = fs.readFileSync(path.join(root, 'assets', model));
     assert.equal(buffer.subarray(0, 4).toString(), 'glTF', `Invalid GLB: ${model}`);
     assert.equal(buffer.readUInt32LE(8), buffer.length, `Truncated GLB: ${model}`);
+  }
+  for (const feature of ['about', 'exhibit-scene']) {
+    const layout = JSON.parse(fs.readFileSync(path.join(root, 'data', feature, 'scene-layout.json'), 'utf8'));
+    assert.equal(layout.units.length, 6, 'Scene contains five desk units and one scale reference');
+    for (const unit of layout.units) {
+      checkReference(unit.model, 'index.html');
+      const buffer = fs.readFileSync(path.join(root, unit.model));
+      assert.equal(buffer.subarray(0, 4).toString(), 'glTF', `Invalid exhibit GLB: ${unit.model}`);
+      assert.equal(buffer.readUInt32LE(8), buffer.length, `Truncated exhibit GLB: ${unit.model}`);
+    }
   }
   assert(fs.existsSync(path.join(root, '.nojekyll')), 'GitHub Pages static marker is required');
   const child = spawn(process.execPath, [path.join(root, 'server.js'), '--port', '0'], { stdio: ['ignore', 'pipe', 'pipe'], windowsHide: true });
