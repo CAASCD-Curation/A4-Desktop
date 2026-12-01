@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#000000">
+<title>Desk Archive</title><meta name="description" content="A curated collection of objects from a pixel desk. Drag to rotate the 3D scene and scroll to zoom.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23000'/%3E%3Cpath d='M12 22h40v8H12zm5 10h6v19h-6zm18 0h6v19h-6z' fill='%23fff'/%3E%3C/svg%3E">
+<link href="./vendor/fonts.css" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#fff;color:#000;font-family:'Courier New',SimHei,'Microsoft YaHei',monospace}
+button{font-family:inherit;cursor:pointer;background:#fff;border:2px solid #000}
+.px{font-family:'VT323','Courier New',monospace}
+#layout{display:grid;height:100vh;grid-template-rows:48px 1fr 108px;grid-template-columns:300px 1fr 330px;grid-template-areas:"top top top" "left stage right" "car car car"}
+
+/* ---- top bar ---- */
+#topbar{grid-area:top;display:flex;align-items:center;justify-content:space-between;padding:0 16px;border-bottom:2px solid #000;background:#fff}
+.brand{display:flex;align-items:center;gap:10px;font-size:26px;letter-spacing:.06em}
+.brand svg{display:block}
+#topbar nav{display:flex;align-items:center;gap:6px;font-size:20px;letter-spacing:.08em}
+#topbar nav a{color:#000;text-decoration:none;padding:2px 4px}
+#topbar nav a:hover{background:#000;color:#fff}
+#topbar nav .sep{opacity:.4}
+#sound-btn{border:none;padding:2px 4px 0;cursor:pointer}
+#sound-btn.muted{opacity:.35}
+#view-toggle{position:absolute;top:14px;right:16px;z-index:30;display:flex;border:2px solid #000;border-radius:0;overflow:hidden}
+#view-toggle button{border:none;background:#fff;color:#000;font-family:'VT323','Courier New',monospace;font-size:16px;letter-spacing:.1em;padding:2px 14px;cursor:pointer}
+#view-toggle button.on{background:#000;color:#fff}
+
+/* ---- side panels ---- */
+aside{background:#fff;overflow-y:auto}
+#left{grid-area:left;border-right:2px solid #000;padding:22px 20px}
+#left .left-introduction{margin:0 0 18px}
+#left .intro-copy-cn{font-family:'Courier New',SimHei,'Microsoft YaHei',monospace;font-size:12px;line-height:1.75;margin-top:112px}
+#left .intro-copy-cn p{margin:0 0 20px}
+#left .intro-copy-cn p:last-child{margin-bottom:0}
+#left .intro-copy-en{font-family:'Courier New',SimHei,'Microsoft YaHei',monospace;font-size:12px;line-height:1.75;letter-spacing:0;margin-top:32px}
+#left .intro-copy-en p{margin:0}
+#left h2{font-family:'VT323','Courier New',monospace;font-size:20px;letter-spacing:.15em;border-top:2px solid #000;padding-top:14px;margin:0 0 10px}
+#left ul{list-style:none;margin:0;padding:0}
+#left li{display:flex;align-items:center;gap:8px;padding:9px 2px;font-size:11px;letter-spacing:.02em;white-space:nowrap}
+#left li small{margin-left:auto;opacity:.55}
+#left li svg{flex:none}
+#left li img.unit-ico{width:20px;height:20px;object-fit:contain;flex:none}
+#left li .cn{font-family:SimHei,'Microsoft YaHei',sans-serif;letter-spacing:0}
+#left li .sep{opacity:.35}
+#left h2 .cn{font-family:SimHei,'Microsoft YaHei',sans-serif;font-size:15px;letter-spacing:.2em;opacity:.7}
+
+/* ---- center stage ---- */
+#stage{grid-area:stage;position:relative;background:#000;overflow:hidden}
+#app{position:absolute;inset:0}
+canvas{display:block;touch-action:none;image-rendering:pixelated}
+.stage-label{position:absolute;font-family:'VT323','Courier New',monospace;font-size:18px;letter-spacing:.15em;color:#fff;mix-blend-mode:difference;pointer-events:none;display:flex;align-items:center;gap:8px}
+.stage-label.tl{top:14px;left:16px}
+.stage-label.tr{top:14px;right:196px}
+.stage-tools{position:absolute;right:14px;bottom:14px;display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+.stage-tools .zoom{display:flex;flex-direction:column}
+.stage-tools .zoom button{width:34px;height:34px;font-size:22px;line-height:1;background:#fff;border:2px solid #000}
+.stage-tools .zoom button+button{border-top:none}
+.stage-tools .zoom button:hover,#reset-view:hover{background:#000;color:#fff}
+#reset-view{font-family:'VT323','Courier New',monospace;font-size:16px;letter-spacing:.12em;padding:6px 10px;display:flex;align-items:center;gap:6px}
+#status{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);padding:20px;background:#000;color:#fff;font-size:14px;line-height:1.8;max-width:90vw;text-align:center}
+#status[hidden]{display:none}
+#list-view{position:absolute;inset:0;background:#fff;z-index:20;display:none;overflow-y:auto;overflow-x:hidden;padding:26px 34px 60px}
+#stage.list-mode #list-view{display:block}
+.lv-head h2{font-family:'VT323','Courier New',monospace;font-size:clamp(48px,6vw,96px);margin:0;letter-spacing:.04em;line-height:1}
+.lv-head .lv-sub{font-family:SimHei,'Microsoft YaHei',sans-serif;font-size:12px;line-height:1.8;max-width:560px;margin:12px 0 30px}
+.lv-cols,.lv-row{display:grid;grid-template-columns:110px 1fr 150px;gap:14px;align-items:baseline}
+.lv-cols{font-family:'VT323','Courier New',monospace;font-size:15px;letter-spacing:.18em;opacity:.55;padding:6px 8px;background:#fff;z-index:5;position:relative}
+.lv-sec{font-family:'VT323','Courier New',monospace;font-size:22px;letter-spacing:.12em;margin:28px 0 0;padding:6px 8px;display:flex;align-items:baseline;gap:12px}
+.lv-sec .cn{font-family:SimHei,'Microsoft YaHei',sans-serif;font-size:15px;letter-spacing:.1em}
+.lv-sec .cnt{margin-left:auto;font-size:16px;opacity:.55}
+.lv-row{padding:8px;font-size:13px;cursor:pointer}
+.lv-row:hover{background:#000;color:#fff}
+/* List previews use green on hover, overriding the shared button states. */
+#stage #list-view .lv-row:is(:hover,:focus-visible){background-color:#49b248!important;color:#fff!important}
+.lv-row .lid{font-family:'VT323','Courier New',monospace;font-size:17px;letter-spacing:.08em}
+.lv-row .ltitle{font-family:SimHei,'Microsoft YaHei',sans-serif;letter-spacing:.03em;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.lv-row .lfield{font-family:SimHei,'Microsoft YaHei',sans-serif;font-size:11px;opacity:.65;text-align:right;letter-spacing:.04em}
+#retry{display:block;margin:12px auto 0;padding:8px 18px;border:2px solid #fff;background:transparent;color:#fff}
+
+/* ---- right object index ---- */
+#right{grid-area:right;border-left:2px solid #000;padding:18px 20px;display:flex;flex-direction:column}
+.panel-head{font-family:'VT323','Courier New',monospace;font-size:20px;letter-spacing:.15em;margin-bottom:14px}
+#obj-preview{border:2px solid #000;padding:18px;display:flex;align-items:center;justify-content:center;margin-bottom:16px;height:136px;flex-shrink:0;font-size:12px}
+#obj-preview svg{width:96px;height:96px;flex:none}
+#obj-preview img{display:block;width:100%;height:100%;object-fit:contain}
+#obj-name{font-family:'SimHei','Microsoft YaHei','Heiti SC',sans-serif;font-size:28px;font-weight:bold;margin:0 0 10px;letter-spacing:.04em}
+#obj-desc{font-family:'SimHei','Microsoft YaHei','Heiti SC',sans-serif;font-size:12px;line-height:1.7;margin:0 0 18px;white-space:pre-line}
+#obj-meta{width:100%;border-collapse:collapse;font-size:11px;margin-bottom:18px}
+#obj-meta td{padding:7px 2px;border-top:1px solid #000;vertical-align:top;letter-spacing:.06em}
+#obj-meta td:first-child{font-family:'VT323','Courier New',monospace;font-size:15px;width:88px;letter-spacing:.12em}
+#obj-meta td:last-child{font-family:'SimHei','Microsoft YaHei','Heiti SC',sans-serif}
+
+/* ---- bottom carousel ---- */
+#carousel{grid-area:car;display:grid;grid-template-columns:64px repeat(5,1fr) 64px;border-top:2px solid #000;background:#fff}
+.cell{border:none;border-right:2px solid #000;padding:10px 12px 8px;display:flex;flex-direction:column;align-items:flex-start;gap:4px;text-align:left;background:#fff;color:#000}
+.cell:last-child{border-right:none}
+.cell .num{font-family:'VT323','Courier New',monospace;font-size:15px;opacity:.6}
+.cell svg{width:44px;height:44px}
+.cell .label{font-family:'VT323','Courier New',monospace;font-size:17px;letter-spacing:.18em;border-top:2px solid currentColor;padding-top:3px;width:100%}
+.cell:hover{background:#000;color:#fff}
+.cell.arrow{align-items:center;justify-content:center;padding:0;font-size:26px}
+.cell .label small{font-size:10px;letter-spacing:.16em;opacity:.6;margin-left:8px}
+.cell.selected,.cell.selected:hover{background:#49b248;color:#fff}
+.cell.selected .num{opacity:.85}
+
+@media(max-width:960px){
+ #layout{grid-template-columns:0 1fr 0}
+ aside{display:none}
+ #carousel{grid-template-columns:repeat(4,1fr)}
+}
+
+/* ---- archive overlay (object sub-page) ---- */
+#archive{position:fixed;inset:0;background:#fff;z-index:50;display:flex;flex-direction:column}
+#archive[hidden]{display:none}
+.arc-head{display:flex;align-items:center;gap:16px;padding:0 20px;height:56px;border-bottom:2px solid #000;font-size:26px;letter-spacing:.08em}
+.arc-head .arc-theme{font-size:16px;opacity:.55;letter-spacing:.15em}
+.arc-count{margin-left:auto;font-size:16px;opacity:.6}
+#arc-close{border:none;font-size:24px;padding:4px 12px}
+#arc-close:hover{background:#000;color:#fff}
+.arc-body{flex:1;display:grid;grid-template-columns:minmax(340px,44%) 1fr;min-height:0}
+#arc-list{list-style:none;margin:0;padding:0;overflow-y:auto;border-right:2px solid #000}
+#arc-list li{display:flex;gap:12px;padding:10px 16px;border-bottom:1px solid #000;cursor:pointer;font-size:12px;align-items:baseline;font-family:'SimHei','Microsoft YaHei','Heiti SC',sans-serif}
+#arc-list li .n{font-family:'VT323','Courier New',monospace;font-size:15px;opacity:.55;flex:none}
+#arc-list li .t{flex:1;line-height:1.5}
+#arc-list li .y{font-family:'VT323','Courier New',monospace;font-size:14px;opacity:.6;white-space:nowrap}
+#arc-list li:hover{background:#000;color:#fff}
+#arc-list li.active,#arc-list li.active:hover{background:#49b248;color:#fff}
+#arc-detail{padding:26px 30px;overflow-y:auto;font-family:'SimHei','Microsoft YaHei','Heiti SC',sans-serif}
+#arc-d-id{font-family:'VT323','Courier New',monospace;font-size:18px;letter-spacing:.15em;opacity:.55;margin-bottom:10px}
+#arc-d-title{font-size:22px;font-weight:bold;margin:0 0 14px;line-height:1.4}
+#arc-d-meta{font-size:12px;line-height:1.9;margin-bottom:16px}
+#arc-d-meta b{font-family:'VT323','Courier New',monospace;font-weight:normal;font-size:15px;letter-spacing:.12em;display:inline-block;width:88px}
+#arc-d-note{font-size:13px;line-height:1.9;margin:0 0 14px;border-top:2px solid #000;padding-top:14px}
+#arc-d-image{font-size:12px;line-height:1.8;opacity:.6;margin:0}
+@media(max-width:960px){.arc-body{grid-template-columns:1fr}#arc-detail{display:none}}
+
+
+/* Library bilingual controls share one left edge and fit the existing header. */
+#layout .bi-label{display:inline-block;text-align:left;text-indent:0}
+#layout .bi-zh,#layout .bi-en{text-align:left;text-indent:0;padding-inline-start:0;margin-inline-start:0}
+#topbar .brand .bi-label,#topbar #about-link,#topbar #search-open>span{display:grid;grid-template-columns:max-content;justify-items:start;align-content:center;gap:2px;text-align:left;line-height:1}
+#topbar .bi-zh{line-height:1;letter-spacing:0}
+#topbar .brand .bi-zh,#topbar #about-link .bi-zh{text-indent:-1px}
+#topbar .bi-en{margin-top:0}
+#topbar #search-open{align-items:flex-start;text-align:left}
+#topbar #search-open>svg{margin-top:3px}
+
+#reset-view .bi-label{display:grid;justify-items:start}
+
+/* Use the site's body type for library labels instead of CJK pixel fallbacks. */
+#layout{--library-body-font:'Courier New',SimHei,'Microsoft YaHei',monospace}
+#layout .px,#layout .panel-head,#layout .cell .label,#layout .lv-cols,#layout .lv-sec,#layout #left h2,#layout #reset-view,#layout #view-toggle button,#layout #obj-meta td:first-child{font-family:var(--library-body-font);letter-spacing:0}
+#layout #left h2 .cn{letter-spacing:0}
+#layout .cell .num{font-family:'Courier New',monospace;font-size:12px;line-height:1.5;letter-spacing:-.015em}
+#layout #carousel .cell:not(.arrow){padding-block:8px;gap:2px}
+#layout #carousel .cell .label{line-height:1.1}
+
+/* Navigation icons use the same exhibit silhouettes as the archive. */
+#layout #carousel .cell .exhibit-nav-icon{width:56px;height:36px;flex:0 0 36px;overflow:visible;pointer-events:none}
+</style>
+<script type="importmap">{"imports":{"three":"./vendor/three.module.js","three/addons/":"./vendor/jsm/"}}</script>
+<link rel="stylesheet" href="./interactions.css?v=1">
+<link rel="stylesheet" href="./list-index.css?v=5">
+<link rel="stylesheet" href="./archive-search.css?v=1">
+<link rel="stylesheet" href="./project-identity.css?v=1">
+<script defer src="./interactions.js?v=1"></script>
+<link rel="stylesheet" href="./bilingual.css?v=7"><link rel="stylesheet" href="./sidebar-detail.css?v=1"><link rel="stylesheet" href="./library-index-layout.css?v=2"><link rel="stylesheet" href="./site-navigation.css?v=2"><link rel="stylesheet" href="./scrollbars.css?v=1">
+</head><body>
+<div id="layout">
+
+ <header id="topbar">
+  <div class="brand px"><svg width="22" height="22" viewBox="0 0 24 24" shape-rendering="crispEdges"><path d="M2 6h20v3H2zM4 10h3v10H4zM17 10h3v10h-3zM9 10h6v3H9z" fill="#000"/></svg>DESK ARCHIVE</div>
+  <nav class="px"><a id="about-link" href="./about/index.html">ABOUT</a><span class="sep search-separator">/</span><button type="button" id="search-open" aria-controls="archive-search" aria-expanded="false" title="搜索资料（/）"><svg width="16" height="16" viewBox="0 0 20 20" aria-hidden="true" fill="currentColor" shape-rendering="crispEdges"><path d="M3 3h8v2H3zM1 5h2v6H1zM3 11h8v2H3zM11 5h2v6h-2zM12 12h3v3h-3zM15 15h3v3h-3z"/></svg><span>SEARCH</span></button><button id="sound-btn" title="Sound"><svg width="20" height="20" viewBox="0 0 24 24" shape-rendering="crispEdges"><path d="M3 9h4l5-4v14l-5-4H3z" fill="#000"/><path d="M15 9h2v6h-2zM18 6h2v12h-2z" fill="#000"/></svg></button></nav>
+ </header>
+
+ <aside id="left">
+  <section class="left-introduction" aria-label="关于一平方米的文明">
+   <header class="left-identity">
+    <h1 class="project-identity" aria-label="一平方米的文明 · Civilization in One Square Meter"><img src="./assets/project-identity.svg?v=1" width="480" height="256" alt="1M⁺ 一平方米的文明 — CIVILIZATION IN / ONE SQUARE METER"></h1>
+   </header>
+   <div class="intro-copy-cn" lang="zh-CN">
+    <p>一座连接桌面档案与现场体验的内容档案库，</p>
+    <p>以祭坛、餐桌、课桌、绘图桌与电脑桌五个桌面单元组织词条，沿时间线索与桌面类型学两条路径，追问一张约一平方米的平面如何承载仪式、知识、权力、技术与记忆。</p>
+    <p>展厅中的每一块 1㎡ 网格在这里拥有对应的词条，而每一个词条，都将在展厅中找到自己的位置。</p>
+   </div>
+   <div class="intro-copy-en" lang="en">
+    <p>An archive connecting tabletop stories with exhibition experiences, organized into five desk units –<br>Altar,<br>Dining Table, School Desk, Drawing Table and Computer Desk.<br>Along a timeline and a typology of desks, it asks how a surface of roughly one square meter carries ritual, knowledge, power, technology, and memory. Every 1㎡ grid module in the gallery has its corresponding entry here, and every entry will find its place in the gallery.</p>
+   </div>
+  </section>
+  <h2><span lang="en">COLLECTIONS</span> <span class="cn">内容分类</span></h2>
+  <ul>
+   <li><img class="unit-ico" src="./assets/icons/altar.svg" alt=""><span class="cn">祭坛</span><span class="sep">|</span><span lang="en">ALTAR</span></li>
+   <li><img class="unit-ico" src="./assets/icons/dining.svg" alt=""><span class="cn">餐桌</span><span class="sep">|</span><span lang="en">DINING TABLE</span></li>
+   <li><img class="unit-ico" src="./assets/icons/school.svg" alt=""><span class="cn">课桌</span><span class="sep">|</span><span lang="en">SCHOOL DESK</span></li>
+   <li><img class="unit-ico" src="./assets/icons/drafting.svg" alt=""><span class="cn">绘图桌</span><span class="sep">|</span><span lang="en">DRAWING TABLE</span></li>
+   <li><img class="unit-ico" src="./assets/icons/computer.svg" alt=""><span class="cn">电脑桌</span><span class="sep">|</span><span lang="en">COMPUTER DESK</span></li>
+  </ul>
+ </aside>
+
+ <main id="stage">
+  <div id="app"></div>
+  <div id="view-toggle"><button id="vt-desk" class="on">DESK</button><button id="vt-list">LIST</button></div>
+  <div id="list-view"></div>
+  
+  
+  <div class="stage-tools">
+   <div class="zoom px"><button id="zoom-in" title="Zoom in">+</button><button id="zoom-out" title="Zoom out">−</button></div>
+   <button id="reset-view">RESET VIEW<svg width="14" height="14" viewBox="0 0 24 24" shape-rendering="crispEdges"><path d="M12 4a8 8 0 1 1-8 8H2a10 10 0 1 0 10-10z" fill="currentColor"/><path d="M4 2v6h6z" fill="currentColor"/></svg></button>
+  </div>
+ </main>
+
+ <aside id="right">
+  <div class="panel-head"><span id="obj-num">01</span> / 物件索引 <span lang="en">OBJECT INDEX</span></div>
+  <div id="obj-preview"></div>
+  <h2 id="obj-name">祭坛 ALTAR</h2>
+  <div id="obj-desc"></div>
+  <table id="obj-meta">
+   <tr><td>TYPE</td><td id="obj-type"></td></tr>
+   <tr><td>MATERIAL</td><td id="obj-material"></td></tr>
+   <tr><td>ADDED</td><td id="obj-added"></td></tr>
+   <tr><td>TAGS</td><td id="obj-tags"></td></tr>
+  </table>
+ </aside>
+
+ <footer id="carousel">
+  <button class="cell arrow" aria-label="上一个">←</button>
+  <button class="cell" data-view="altar"><span class="num">01</span><svg class="exhibit-nav-icon" data-exhibit-icon="altar" aria-hidden="true" focusable="false" preserveAspectRatio="xMinYMid meet" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490.24 556.00" data-model-source="assets/exhibits/01-altar.glb" data-model-sha256="a6bd2af4c5744413e70ffe4528828f591e8913d211f7b413a795575db167c628" data-silhouette-version="20261129"><path d="M 169.05 149.26 L 22.00 203.46 L 22.00 215.71 L 77.55 249.32 L 77.55 429.16 L 82.99 432.46 L 154.15 406.17 L 188.61 427.05 L 188.61 520.71 L 194.05 524.01 L 290.11 488.54 L 365.15 534.00 L 372.12 531.43 L 372.12 458.37 L 393.27 450.58 L 393.27 164.03 L 468.24 136.40 L 468.24 128.61 L 456.82 121.68 L 468.24 117.47 L 468.24 116.14 L 312.85 22.00 L 113.64 95.43 L 113.64 96.76 L 125.06 103.69 L 113.64 107.90 L 113.64 115.69 Z" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke" fill-rule="evenodd"/></svg><span class="label">祭坛<small lang="en">ALTAR</small></span></button>
+  <button class="cell" data-view="dining"><span class="num">02</span><svg class="exhibit-nav-icon" data-exhibit-icon="dining" aria-hidden="true" focusable="false" preserveAspectRatio="xMinYMid meet" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 556.00 359.50" data-model-source="assets/exhibits/02-dining.glb" data-model-sha256="136e659004aa52fb25b9620c22dcbc590ee81087ea8cb2bfb3b1b6b6e73dbcb1" data-silhouette-version="20261129"><path d="M 428.35 22.00 L 22.00 171.77 L 22.00 172.68 L 29.77 177.39 L 22.00 180.25 L 22.00 185.55 L 72.98 216.40 L 72.98 328.46 L 76.67 330.70 L 142.06 306.60 L 193.01 337.50 L 197.75 335.75 L 197.75 286.08 L 277.51 256.68 L 328.46 287.57 L 333.20 285.83 L 333.20 236.15 L 403.11 210.39 L 412.96 206.75 L 463.90 237.65 L 468.65 235.90 L 468.65 186.23 L 483.02 180.93 L 483.02 118.57 L 534.00 99.78 L 534.00 94.48 L 526.23 89.78 L 534.00 86.91 L 534.00 86.01 Z" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke" fill-rule="evenodd"/></svg><span class="label">餐桌<small lang="en">DINING TABLE</small></span></button>
+  <button class="cell" data-view="school"><span class="num">03</span><svg class="exhibit-nav-icon" data-exhibit-icon="school" aria-hidden="true" focusable="false" preserveAspectRatio="xMinYMid meet" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 556.00 411.27" data-model-source="assets/exhibits/03-school.glb" data-model-sha256="112b8bca8fcd409ade3435ad506d27e96c3c11ce48d1c7f5b18f65b2f678d231" data-silhouette-version="20261129"><path d="M 383.62 22.00 L 22.00 155.29 L 22.00 156.58 L 33.06 163.28 L 22.00 167.35 L 22.00 174.90 L 90.98 216.69 L 90.98 298.16 L 94.62 300.36 L 94.62 367.52 L 99.88 370.71 L 168.75 345.27 L 241.37 389.27 L 248.12 386.78 L 248.12 238.03 L 307.88 216.06 L 307.88 218.21 L 311.52 220.41 L 311.52 287.58 L 316.78 290.77 L 385.65 265.33 L 458.27 309.32 L 465.02 306.83 L 465.02 158.09 L 534.00 132.72 L 534.00 125.17 L 522.94 118.47 L 534.00 114.40 L 534.00 113.11 L 460.73 68.72 L 460.63 68.76 L 456.88 66.39 Z" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke" fill-rule="evenodd"/></svg><span class="label">课桌<small lang="en">SCHOOL DESK</small></span></button>
+  <button class="cell" data-view="drafting"><span class="num">04</span><svg class="exhibit-nav-icon" data-exhibit-icon="drafting" aria-hidden="true" focusable="false" preserveAspectRatio="xMinYMid meet" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 556.00 475.20" data-model-source="assets/exhibits/04-drafting.glb" data-model-sha256="0aaae44fd8e28a48f7477dc356f95560b63e296881ac1d0b48a7e2688ab611eb" data-silhouette-version="20261129"><path d="M 27.03 187.32 L 22.00 194.88 L 29.14 200.23 L 40.69 207.22 L 29.14 211.48 L 29.14 217.12 L 80.72 248.37 L 80.72 282.77 L 83.44 284.41 L 83.44 334.67 L 87.37 337.06 L 138.91 318.02 L 167.83 335.54 L 167.83 385.80 L 171.77 388.18 L 223.30 369.15 L 252.23 386.67 L 252.23 436.93 L 256.17 439.31 L 307.70 420.28 L 362.04 453.20 L 367.08 451.33 L 367.08 398.43 L 415.90 380.40 L 470.23 413.32 L 475.28 411.45 L 475.28 326.80 L 526.86 307.79 L 526.86 302.15 L 475.28 270.90 L 475.28 259.65 L 526.86 290.90 L 534.00 280.28 L 528.42 276.10 L 528.97 276.43 L 529.58 275.52 L 418.66 192.43 L 137.34 22.00 L 84.78 100.13 L 85.20 100.44 L 84.75 100.17 L 80.72 106.16 L 81.14 106.48 L 80.69 106.21 L 26.42 186.86 Z" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke" fill-rule="evenodd"/></svg><span class="label">绘图桌<small lang="en">DRAWING TABLE</small></span></button>
+  <button class="cell" data-view="desk"><span class="num">05</span><svg class="exhibit-nav-icon" data-exhibit-icon="computer" aria-hidden="true" focusable="false" preserveAspectRatio="xMinYMid meet" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 481.34 556.00" data-model-source="assets/exhibits/05-computer.glb" data-model-sha256="612272600dd8ec6258fef5ccebfde98a223e420d293086636eab1608bfa423db" data-silhouette-version="20261129"><path d="M 22.00 439.60 L 31.70 445.48 L 22.00 449.06 L 22.00 455.68 L 69.18 484.26 L 69.18 524.91 L 73.80 527.71 L 115.52 512.33 L 120.97 515.64 L 139.73 508.72 L 181.46 534.00 L 187.38 531.82 L 187.38 491.11 L 351.21 430.77 L 392.94 456.05 L 398.86 453.87 L 398.86 413.16 L 459.34 390.92 L 459.34 384.30 L 449.64 378.42 L 459.34 374.85 L 459.34 373.71 L 412.17 345.13 L 412.17 24.80 L 407.55 22.00 L 69.18 146.72 L 69.18 421.08 L 22.00 438.47 Z" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke" fill-rule="evenodd"/></svg><span class="label">电脑桌<small lang="en">COMPUTER DESK</small></span></button>
+  <button class="cell arrow" aria-label="下一个">→</button>
+ </footer>
+
+ <div hidden>
+  <svg id="icon-book" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" shape-rendering="crispEdges"><path d="M8 12h24v6H8zM10 20h24v6H10zM8 28h24v6H8zM14 12v6M16 20v6M14 28v6M36 8v30"/></svg>
+  <svg id="icon-phone" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" shape-rendering="crispEdges"><path d="M10 8h10l3 8-5 4a22 22 0 0 0 10 10l4-5 8 3v10c0 2-2 4-4 4C20 42 6 28 6 12c0-2 2-4 4-4z"/></svg>
+  <svg id="icon-desk" shape-rendering="geometricPrecision" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 481.34 556.00" data-model-source="assets/exhibits/05-computer.glb" data-model-sha256="612272600dd8ec6258fef5ccebfde98a223e420d293086636eab1608bfa423db" data-silhouette-version="20261129"><path d="M 22.00 439.60 L 31.70 445.48 L 22.00 449.06 L 22.00 455.68 L 69.18 484.26 L 69.18 524.91 L 73.80 527.71 L 115.52 512.33 L 120.97 515.64 L 139.73 508.72 L 181.46 534.00 L 187.38 531.82 L 187.38 491.11 L 351.21 430.77 L 392.94 456.05 L 398.86 453.87 L 398.86 413.16 L 459.34 390.92 L 459.34 384.30 L 449.64 378.42 L 459.34 374.85 L 459.34 373.71 L 412.17 345.13 L 412.17 24.80 L 407.55 22.00 L 69.18 146.72 L 69.18 421.08 L 22.00 438.47 Z" fill="#000" fill-rule="evenodd"/></svg>
+  <svg id="icon-computer" viewBox="-1.4 89.4 1749.8 1264.9" shape-rendering="crispEdges"><path d="M 736.7 1289.5 L 589.3 1167.6 L 235.6 1217.7 L 220.8 1219.8 L 219.9 1220.2 L 219.1 1220.2 L 218.3 1219.6 L 210.6 1213.2 L 210.6 891.7 L 63.4 770.1 L 63.5 749.1 L 149.3 736.9 L 63.4 665.8 L 63.5 645.0 L 210.6 624.2 L 210.6 341.0 L 347.3 321.6 L 348.1 321.2 L 357.9 320.2 L 850.5 250.5 L 938.8 237.6 L 1182.3 203.4 L 1527.6 154.2 L 1536.2 161.5 L 1536.2 588.7 L 1538.0 588.4 L 1538.8 589.0 L 1683.6 708.6 L 1683.5 729.6 L 1597.6 741.8 L 1683.6 812.7 L 1683.6 833.7 L 1536.2 854.6 L 1536.1 1033.5 L 1342.5 1061.1 L 1342.4 1203.5 L 1321.9 1206.5 L 1174.7 1084.6 L 947.5 1116.7 L 757.4 1144.0 L 757.3 1286.4 L 736.7 1289.5 Z" fill="currentColor" fill-rule="evenodd"/></svg>
+  <svg id="icon-altar" shape-rendering="geometricPrecision" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490.24 556.00" data-model-source="assets/exhibits/01-altar.glb" data-model-sha256="a6bd2af4c5744413e70ffe4528828f591e8913d211f7b413a795575db167c628" data-silhouette-version="20261129"><path d="M 169.05 149.26 L 22.00 203.46 L 22.00 215.71 L 77.55 249.32 L 77.55 429.16 L 82.99 432.46 L 154.15 406.17 L 188.61 427.05 L 188.61 520.71 L 194.05 524.01 L 290.11 488.54 L 365.15 534.00 L 372.12 531.43 L 372.12 458.37 L 393.27 450.58 L 393.27 164.03 L 468.24 136.40 L 468.24 128.61 L 456.82 121.68 L 468.24 117.47 L 468.24 116.14 L 312.85 22.00 L 113.64 95.43 L 113.64 96.76 L 125.06 103.69 L 113.64 107.90 L 113.64 115.69 Z" fill="#000" fill-rule="evenodd"/></svg>
+  <svg id="icon-dining" shape-rendering="geometricPrecision" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 556.00 359.50" data-model-source="assets/exhibits/02-dining.glb" data-model-sha256="136e659004aa52fb25b9620c22dcbc590ee81087ea8cb2bfb3b1b6b6e73dbcb1" data-silhouette-version="20261129"><path d="M 428.35 22.00 L 22.00 171.77 L 22.00 172.68 L 29.77 177.39 L 22.00 180.25 L 22.00 185.55 L 72.98 216.40 L 72.98 328.46 L 76.67 330.70 L 142.06 306.60 L 193.01 337.50 L 197.75 335.75 L 197.75 286.08 L 277.51 256.68 L 328.46 287.57 L 333.20 285.83 L 333.20 236.15 L 403.11 210.39 L 412.96 206.75 L 463.90 237.65 L 468.65 235.90 L 468.65 186.23 L 483.02 180.93 L 483.02 118.57 L 534.00 99.78 L 534.00 94.48 L 526.23 89.78 L 534.00 86.91 L 534.00 86.01 Z" fill="#000" fill-rule="evenodd"/></svg>
+  <svg id="icon-school" shape-rendering="geometricPrecision" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 556.00 411.27" data-model-source="assets/exhibits/03-school.glb" data-model-sha256="112b8bca8fcd409ade3435ad506d27e96c3c11ce48d1c7f5b18f65b2f678d231" data-silhouette-version="20261129"><path d="M 383.62 22.00 L 22.00 155.29 L 22.00 156.58 L 33.06 163.28 L 22.00 167.35 L 22.00 174.90 L 90.98 216.69 L 90.98 298.16 L 94.62 300.36 L 94.62 367.52 L 99.88 370.71 L 168.75 345.27 L 241.37 389.27 L 248.12 386.78 L 248.12 238.03 L 307.88 216.06 L 307.88 218.21 L 311.52 220.41 L 311.52 287.58 L 316.78 290.77 L 385.65 265.33 L 458.27 309.32 L 465.02 306.83 L 465.02 158.09 L 534.00 132.72 L 534.00 125.17 L 522.94 118.47 L 534.00 114.40 L 534.00 113.11 L 460.73 68.72 L 460.63 68.76 L 456.88 66.39 Z" fill="#000" fill-rule="evenodd"/></svg>
+  <svg id="icon-drafting" shape-rendering="geometricPrecision" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 556.00 475.20" data-model-source="assets/exhibits/04-drafting.glb" data-model-sha256="0aaae44fd8e28a48f7477dc356f95560b63e296881ac1d0b48a7e2688ab611eb" data-silhouette-version="20261129"><path d="M 27.03 187.32 L 22.00 194.88 L 29.14 200.23 L 40.69 207.22 L 29.14 211.48 L 29.14 217.12 L 80.72 248.37 L 80.72 282.77 L 83.44 284.41 L 83.44 334.67 L 87.37 337.06 L 138.91 318.02 L 167.83 335.54 L 167.83 385.80 L 171.77 388.18 L 223.30 369.15 L 252.23 386.67 L 252.23 436.93 L 256.17 439.31 L 307.70 420.28 L 362.04 453.20 L 367.08 451.33 L 367.08 398.43 L 415.90 380.40 L 470.23 413.32 L 475.28 411.45 L 475.28 326.80 L 526.86 307.79 L 526.86 302.15 L 475.28 270.90 L 475.28 259.65 L 526.86 290.90 L 534.00 280.28 L 528.42 276.10 L 528.97 276.43 L 529.58 275.52 L 418.66 192.43 L 137.34 22.00 L 84.78 100.13 L 85.20 100.44 L 84.75 100.17 L 80.72 106.16 L 81.14 106.48 L 80.69 106.21 L 26.42 186.86 Z" fill="#000" fill-rule="evenodd"/></svg>
+  <svg id="icon-note" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" shape-rendering="crispEdges"><rect x="10" y="8" width="28" height="28"/><path d="M16 16h12M16 22h16M30 30l10 10M34 26l6 6"/></svg>
+  <svg id="icon-frame" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" shape-rendering="crispEdges"><rect x="8" y="8" width="32" height="32"/><path d="M14 30l7-8 5 6 4-5 6 7v4H14zM18 15h4v4h-4z"/></svg>
+  <svg id="icon-lamp" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" shape-rendering="crispEdges"><path d="M14 40h20M24 40V26M24 26L14 12M14 12l8-6 10 8-8 6zM22 12h4"/></svg>
+  <svg id="icon-greenCabinet" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" shape-rendering="crispEdges"><rect x="12" y="4" width="24" height="40"/><path d="M12 14h24M12 24h24M12 34h24M18 9h12M18 19h12M18 29h12M18 39h12"/></svg>
+  <svg id="icon-candle" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" shape-rendering="crispEdges"><path d="M22 8l2-4 2 4v4h-4zM20 14h8v24h-8zM16 38h16v4H16z"/></svg>
+  <svg id="icon-prayer" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" shape-rendering="crispEdges"><path d="M8 12q8-4 16 0 8-4 16 0v26q-8-4-16 0-8-4-16 0zM24 12v26"/></svg>
+  <svg id="icon-curtain" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" shape-rendering="crispEdges"><path d="M8 8h32v6H8zM10 14v20l4 4 4-4 4 4 4-4 4 4 4-4 4 4 4-4V14"/></svg>
+  <svg id="icon-stationery" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" shape-rendering="crispEdges"><path d="M10 38l4-10 20-20 6 6-20 20zM32 10l6 6M14 32l-4-4 2 8z"/></svg>
+  <svg id="icon-penholder" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" shape-rendering="crispEdges"><path d="M18 8v14M24 5v17M30 10v12"/><path d="M14 22h20v14a4 4 0 0 1-4 4H18a4 4 0 0 1-4-4z"/></svg>
+  <svg id="icon-exampaper" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" shape-rendering="crispEdges"><path d="M10 8h28v32H10zM16 16h16M16 21h16M16 26h10M28 32l3 3 6-6"/></svg>
+  <svg id="icon-textbook" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" shape-rendering="crispEdges"><path d="M12 6h24v30H12zM16 12h16M16 17h16M16 22h10M10 36h28v6H10z"/></svg>
+  <svg id="icon-ruler" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" shape-rendering="crispEdges"><path d="M6 26l20-20 8 8-20 20zM12 24l3 3M17 19l3 3M22 14l3 3M27 9l3 3"/></svg>
+  <svg id="icon-stool" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" shape-rendering="crispEdges"><rect x="12" y="14" width="24" height="5"/><path d="M16 19l-4 22M32 19l4 22M14 30h20"/></svg>
+  <svg id="icon-draftpaper" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" shape-rendering="crispEdges"><path d="M10 8h20l8 8v24H10zM30 8v8h8M16 24h16M16 30h12"/></svg>
+  <svg id="icon-plate" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" shape-rendering="crispEdges"><circle cx="24" cy="24" r="17"/><circle cx="24" cy="24" r="9"/></svg>
+  <svg id="icon-cutlery" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" shape-rendering="crispEdges"><path d="M12 6v12M17 6v12M22 6v12M12 18h10M17 18v24M34 6v36M34 6l5 5v11l-5 3"/></svg>
+  <svg id="icon-wineglass" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" shape-rendering="crispEdges"><path d="M14 6h20v9a10 10 0 0 1-20 0zM24 25v13M16 42h16"/></svg>
+ </div>
+
+</div>
+<div id="archive" hidden>
+ <div class="arc-head px"><span id="arc-title">书本 BOOKS</span><span class="arc-theme" id="arc-theme">文学与书写</span><span class="arc-count px" id="arc-count"></span><button id="arc-close" title="关闭">✕</button></div>
+ <div class="arc-body">
+  <ul id="arc-list"></ul>
+  <div id="arc-detail">
+   <div id="arc-d-id"></div>
+   <h2 id="arc-d-title"></h2>
+   <div id="arc-d-meta"></div>
+   <img id="arc-d-photo" alt="" style="display:none;max-width:100%;max-height:38vh;object-fit:contain;border:2px solid #000;margin-bottom:14px;background:#fff">
+   <p id="arc-d-note"></p>
+   <p id="arc-d-image"></p>
+  </div>
+ </div>
+</div>
+<script src="./sfx.js?v=2"></script>
+<script src="./list-data.js?v=4"></script>
+<script src="./bilingual-data.js?v=2"></script><script src="./list-index.js?v=10"></script>
+<script src="./archive-search.js?v=2"></script>
+<script src="./archive-books.js"></script>
+<script src="./archive-altar.js?v=4"></script>
+<script src="./archive-dining.js?v=2"></script>
+<script src="./archive-school.js?v=2"></script>
+<script src="./archive-drafting.js?v=2"></script>
+<script src="./sidebar-detail.js?v=1"></script><script type="module" src="./desk.js?v=48"></script><script src="./bilingual-ui.js?v=4"></script><script defer src="./text-alignment.js?v=1"></script></body></html>

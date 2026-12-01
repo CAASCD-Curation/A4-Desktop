@@ -1,4 +1,4 @@
-// 绘图桌档案 — 数据来自《桌面数据库_六类重分类_祭坛新增整合版.xlsx》绘图桌工作表（39 条）。
+// 绘图桌档案 · DRAFTING ARCHIVE — 数据已按《桌面数据库_六类重分类_祭坛新增整合版》绘图桌工作表更新（含网络补充 W 条目，并保留旧站独有条目）。
 
 window.DRAFTING_DRAFTPAPER_ARCHIVE = [
  {
@@ -12,7 +12,7 @@ window.DRAFTING_DRAFTPAPER_ARCHIVE = [
  {
   "id": "D02",
   "img": "./assets/drafting/D02.jpg",
-  "title": "The Architect’s Table",
+  "title": "The Architect’s Table · —",
   "year": "现代",
   "image": "桌上展开图纸与模型",
   "tags": "建筑、图纸、模型",
@@ -222,6 +222,69 @@ window.DRAFTING_LAMP_ARCHIVE = [
   "image": "图纸、画板、工具与工作台",
   "tags": "制图、设计、测量、构造",
   "note": "The Astronomer (Dutch: De astronoom) is an oil-on-canvas painting that was completed in 1668 by Johannes Vermeer, a painter of the Dutch Golden Age. Measuring 51 cm × 45 cm (20 in × 18 in), The Astronomer is now in the collection of the Louvre in Paris."
+ },
+ {
+  "id": "L06",
+  "img": "./assets/drafting/W01.jpg",
+  "title": "《绘琴者》（Man Drawing a Lute） · Albrecht Dürer",
+  "year": "1525",
+  "image": "拉线式透视装置的著名木刻",
+  "tags": "透视机、木刻、教学",
+  "note": "《量度术教程》中的插图：用钉在墙上的线模拟视线，逐点把鲁特琴转绘到画面。"
+ },
+ {
+  "id": "L07",
+  "img": "./assets/drafting/W02.jpg",
+  "title": "《绘制卧女的绘图员》 · Albrecht Dürer",
+  "year": "1525（Met藏c.1600印本）",
+  "image": "绘图员透过网格木窗绘制女人体",
+  "tags": "网格、凝视、窗口",
+  "note": "网格窗把身体转译为坐标点。"
+ },
+ {
+  "id": "L08",
+  "img": "./assets/drafting/W03.png",
+  "title": "《绘浑天仪者》 · Leonardo da Vinci",
+  "year": "c.1510",
+  "image": "绘制浑天仪的早期透视装置记录",
+  "tags": "透视机雏形、手稿",
+  "note": "已知最早的透视机器记录之一。"
+ },
+ {
+  "id": "L09",
+  "img": "./assets/drafting/W04.jpg",
+  "title": "瓦特透视机 · James Watt",
+  "year": "c.1765",
+  "image": "基于画架的缩放（pantograph）描图机",
+  "tags": "缩放仪、工程、专利",
+  "note": "蒸汽机工程师瓦特设计的透视绘图机。"
+ },
+ {
+  "id": "L10",
+  "img": "./assets/drafting/W05.jpg",
+  "title": "投影描绘器（Camera Lucida） · William Hyde Wollaston",
+  "year": "1807年专利",
+  "image": "棱镜支架夹在桌沿，画家边看纸面边看景物",
+  "tags": "光学仪器、描图、便携",
+  "note": "小巧的四棱镜让画家同时看到景物与纸面，徒手'临摹现实'，19世纪风靡欧美。"
+ },
+ {
+  "id": "L11",
+  "img": "./assets/drafting/W06.jpg",
+  "title": "《论绘画》'打开的窗户' · Leon Battista Alberti",
+  "year": "1435",
+  "image": "把画面定义为'一扇打开的窗户'",
+  "tags": "透视理论、窗口隐喻",
+  "note": "阿尔伯蒂首次从数学原理阐述透视。"
+ },
+ {
+  "id": "L12",
+  "img": "./assets/drafting/W07.jpg",
+  "title": "塔尔博特的窗户 · William Henry Fox Talbot",
+  "year": "1835",
+  "image": "最早的底片照片之一：自家窗框",
+  "tags": "摄影术起点、窗框",
+  "note": "相机前的窗框本身就是单眼透视观察装置。"
  }
 ];
 
@@ -351,5 +414,32 @@ window.DRAFTING_RULER_ARCHIVE = [
   "image": "图纸、画板、工具与工作台",
   "tags": "制图、设计、测量、构造",
   "note": "drafter working at drawing board：画面直接呈现绘图桌本体或其明确使用／废弃现场。"
+ },
+ {
+  "id": "R15",
+  "img": "./assets/drafting/W08.jpg",
+  "title": "绘图桌家具形制 · 家具史／行业资料",
+  "year": "19世纪至今",
+  "image": "桌面0–85°可调的专业绘图桌",
+  "tags": "倾角、铰链、工业家具",
+  "note": "桌面倾角无级调节、丁字尺与绘图板构成的专业工作系统。"
+ },
+ {
+  "id": "R16",
+  "img": "./assets/drafting/W09.jpg",
+  "title": "古董铸铁绘图桌（Hamilton／Frederick Post） · 美国工业家具",
+  "year": "1940年代前后",
+  "image": "铸铁底座＋可调木面＋手摇曲柄",
+  "tags": "工业美学、铸铁、摇柄",
+  "note": "美国机器时代的绘图桌，铸铁调节机构外露。"
+ },
+ {
+  "id": "R17",
+  "img": "./assets/drafting/W10.jpg",
+  "title": "工程制图教室配置体系 · 中国制图教学体系",
+  "year": "当代",
+  "image": "教师演示台＋学生制图桌＋丁字尺绘图板成套配置",
+  "tags": "教学、标准化、丁字尺",
+  "note": "标准化制图教学环境的完整配置清单。"
  }
 ];

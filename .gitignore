@@ -1,3 +1,11 @@
 __pycache__/
 _backup/
 server-log.txt
+node_modules/
+backups/
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+Thumbs.db

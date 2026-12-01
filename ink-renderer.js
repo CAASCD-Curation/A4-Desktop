@@ -21,6 +21,7 @@ export class InkRenderer {
    uniforms: {
     beauty: { value: this.beauty.texture }, normals: { value: this.normals.texture }, depth: { value: this.beauty.depthTexture },
     mask: { value: this.mask.texture }, hoverColor: { value: new THREE.Color('#ffffff') }, hoverOn: { value: 0 },
+    hoverMinWorldUp: { value: -1 }, worldUpInView: { value: new THREE.Vector3(0, 1, 0) },
     resolution: { value: new THREE.Vector2(1, 1) }, block: { value: 3 }, near: { value: camera.near }, far: { value: camera.far }, inverseProjection: { value: camera.projectionMatrixInverse }
    },
    vertexShader: `void main() { gl_Position = vec4(position.xy, 0.0, 1.0); }`,
@@ -28,7 +29,8 @@ export class InkRenderer {
     precision highp float;
     uniform sampler2D beauty, normals, depth, mask;
     uniform vec3 hoverColor;
-    uniform float hoverOn;
+    uniform float hoverOn, hoverMinWorldUp;
+    uniform vec3 worldUpInView;
     uniform vec2 resolution;
     uniform float block, near, far;
     uniform mat4 inverseProjection;
@@ -82,9 +84,11 @@ export class InkRenderer {
      // Broad white planes, sparse halftones, checker shadows and solid ink.
      float paper = value > 0.72 ? 1.0 : value > 0.63 ? 0.875 : value > 0.54 ? 0.75 : value > 0.43 ? 0.5 : value > 0.30 ? 0.25 : 0.0;
      float pixel = step(bayer(p), paper) * (1.0 - edge);
-     // White pixels inside the hovered object's mask take the accent color.
-     if (hoverOn > 0.5 && pixel > 0.5 && texture2D(mask, uv).r > 0.5) {
-      gl_FragColor = vec4(hoverColor, 1.0); return;
+     // Tint the existing paper pixels while retaining black outlines and dots.
+     // Surface brightness still varies, keeping each object's volume legible.
+     if (hoverOn > 0.5 && texture2D(mask, uv).r > 0.5 && (hoverMinWorldUp < 0.0 || dot(normal, worldUpInView) > hoverMinWorldUp)) {
+      float shade = mix(0.75, 1.0, clamp(value, 0.0, 1.0));
+      gl_FragColor = vec4(hoverColor * pixel * shade, 1.0); return;
      }
      gl_FragColor = vec4(vec3(pixel), 1.0);
     }`
@@ -99,13 +103,17 @@ export class InkRenderer {
   // Prevent the ceil-to-grid padding from stretching the scene's aspect ratio.
   this.camera.aspect = w / h; this.camera.updateProjectionMatrix();
  }
- setHover(meshes, color) {
+ setHover(meshes, color, minWorldUp = -1) {
   this.hoverMeshes = meshes && meshes.length ? new Set(meshes) : null;
-  if (color) this.material.uniforms.hoverColor.value.set(color);
+  this.material.uniforms.hoverMinWorldUp.value = minWorldUp;
+  // The ink shader writes display colors directly, matching the CSS accent.
+  if (color) this.material.uniforms.hoverColor.value.set(color).convertLinearToSRGB();
   this.material.uniforms.hoverOn.value = this.hoverMeshes ? 1 : 0;
  }
  render() {
   const r = this.renderer, scene = this.scene;
+  this.camera.updateMatrixWorld();
+  this.material.uniforms.worldUpInView.value.set(0, 1, 0).transformDirection(this.camera.matrixWorldInverse);
   r.setRenderTarget(this.beauty); r.render(scene, this.camera);
   const calls = r.info.render.calls, triangles = r.info.render.triangles;
   const originals = [];

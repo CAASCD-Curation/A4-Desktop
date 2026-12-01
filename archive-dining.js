@@ -1,9 +1,8 @@
-// 餐桌档案 — 数据来自《桌面数据库_六类重分类_祭坛新增整合版.xlsx》餐桌工作表（44 条）。
+// 餐桌档案 · DINING ARCHIVE — 数据已按《桌面数据库_六类重分类_祭坛新增整合版》餐桌工作表更新（含网络补充 W 条目，并保留旧站独有条目）。
 
 window.DINING_PLATE_ARCHIVE = [
  {
-  "id": "PL01",
-  "img": "./assets/dining/PL01.jpg",
+  "id": "PL25",
   "title": "The Last Supper · Leonardo da Vinci",
   "year": "1495–1498",
   "image": "人物沿长桌并列就坐",
@@ -20,8 +19,7 @@ window.DINING_PLATE_ARCHIVE = [
   "note": "室内桌面承接准备食物的日常劳动。"
  },
  {
-  "id": "PL03",
-  "img": "./assets/dining/PL03.jpg",
+  "id": "PL26",
   "title": "Supper at Emmaus · Caravaggio",
   "year": "1601",
   "image": "人物围桌与食物",
@@ -105,6 +103,196 @@ window.DINING_PLATE_ARCHIVE = [
   "image": "展开／收拢对比",
   "tags": "折叠、家庭、节省空间",
   "note": "桌面随人数与空间变化。"
+ },
+ {
+  "id": "PL27",
+  "title": "The Potato Eaters · 相关艺术家／机构见出处",
+  "year": "见出处",
+  "image": "餐桌、食物、座次与围坐人物",
+  "tags": "共食、宴饮、家庭、阶层",
+  "note": "The Potato Eaters (Dutch: De Aardappeleters) is an oil painting by Dutch artist Vincent van Gogh painted in April to May of 1885 in Nuenen, Netherlands.\nIt is in the Van Gogh Museum in Amsterdam. The original oil sketch is at the Kr?ller-Müller Museum in Otter"
+ },
+ {
+  "id": "PL28",
+  "title": "Luncheon of the Boating Party · 相关艺术家／机构见出处",
+  "year": "见出处",
+  "image": "餐桌、食物、座次与围坐人物",
+  "tags": "共食、宴饮、家庭、阶层",
+  "note": "Luncheon of the Boating Party (French: Le Déjeuner des canotiers) is an 1880–1881 painting by French impressionist Pierre-Auguste Renoir. Exhibited at the Seventh Impressionist Exhibition in 1882, it was identified as the best painting in the show by three cri"
+ },
+ {
+  "id": "PL29",
+  "title": "The Peasant Wedding · 相关艺术家／机构见出处",
+  "year": "见出处",
+  "image": "餐桌、食物、座次与围坐人物",
+  "tags": "共食、宴饮、家庭、阶层",
+  "note": "The Peasant Wedding is a 1567 genre painting by  the Dutch and Flemish Renaissance painter and printmaker Pieter Bruegel the Elder, one of his many depicting peasant life. It is now in the Kunsthistorisches Museum, Vienna. Pieter Bruegel the Elder enjoyed pain"
+ },
+ {
+  "id": "PL30",
+  "title": "Thanksgiving dinner · 相关艺术家／机构见出处",
+  "year": "见出处",
+  "image": "餐桌、食物、座次与围坐人物",
+  "tags": "共食、宴饮、家庭、阶层",
+  "note": "The centerpiece of contemporary Thanksgiving in the United States and Canada is Thanksgiving dinner, a large meal generally centered on a large roasted turkey. Thanksgiving is the largest eating event in the United States as measured by retail sales of food an"
+ },
+ {
+  "id": "PL01",
+  "img": "./assets/dining/PL01.jpg",
+  "title": "The Last Supper (Leonardo) · 相关艺术家／机构见出处",
+  "year": "1495–1498",
+  "image": "餐桌、食物、座次与围坐人物",
+  "tags": "共食、宴饮、家庭、阶层",
+  "note": "The Last Supper (Italian: Il Cenacolo [il t?e?na?kolo] or L'Ultima Cena [?lultima ?t?e?na]) is a mural painting by the Italian High Renaissance artist Leonardo da Vinci, dated to c. 1495–1498, housed in the refectory of the Convent of Santa Maria delle Grazie"
+ },
+ {
+  "id": "PL31",
+  "title": "The Last Supper (Ghirlandaio) · 相关艺术家／机构见出处",
+  "year": "1476",
+  "image": "餐桌、食物、座次与围坐人物",
+  "tags": "共食、宴饮、家庭、阶层",
+  "note": "The Italian Renaissance painter Domenico Ghirlandaio painted the Last Supper of Jesus three times in separate fresco paintings in or near Florence. The oldest of the three is located in the Badia di Passignano (1476). The next painting is the most famous one,"
+ },
+ {
+  "id": "PL32",
+  "title": "Supper at Emmaus (Caravaggio, London) · 相关艺术家／机构见出处",
+  "year": "1601",
+  "image": "餐桌、食物、座次与围坐人物",
+  "tags": "共食、宴饮、家庭、阶层",
+  "note": "The Supper at Emmaus is a painting by the Italian Baroque master Caravaggio, completed in 1601, and now in London. It depicts the Gospel story of the resurrected Jesus's appearance in Emmaus. Originally, this painting was commissioned and paid for by Ciriaco M"
+ },
+ {
+  "id": "PL03",
+  "img": "./assets/dining/PL03.jpg",
+  "title": "Supper at Emmaus (Caravaggio, Milan) · 相关艺术家／机构见出处",
+  "year": "1606",
+  "image": "餐桌、食物、座次与围坐人物",
+  "tags": "共食、宴饮、家庭、阶层",
+  "note": "Supper at Emmaus (1606) is a painting by the Italian master Caravaggio, housed in the Pinacoteca di Brera, Milan. It depicts the Gospel story of the resurrected Jesus's appearance in Emmaus."
+ },
+ {
+  "id": "PL33",
+  "title": "The Wedding at Cana (Veronese) · 相关艺术家／机构见出处",
+  "year": "1562–1563",
+  "image": "餐桌、食物、座次与围坐人物",
+  "tags": "共食、宴饮、家庭、阶层",
+  "note": "The Wedding at Cana (Italian: Nozze di Cana, 1562–1563), by Paolo Veronese, is a representational painting that depicts the biblical story of the Wedding at Cana, at which Jesus miraculously converts water into red wine (John 2:1–11). Executed in the Mannerist"
+ },
+ {
+  "id": "PL34",
+  "title": "Freedom from Want · 相关艺术家／机构见出处",
+  "year": "1941",
+  "image": "餐桌、食物、座次与围坐人物",
+  "tags": "共食、宴饮、家庭、阶层",
+  "note": "Freedom from Want, also known as The Thanksgiving Picture or I'll Be Home for Christmas, is the third of the Four Freedoms, a series of four oil paintings by American artist Norman Rockwell. The paintings were inspired by the Four Freedoms, a set of four goals"
+ },
+ {
+  "id": "PL35",
+  "title": "Passover Seder · 相关艺术家／机构见出处",
+  "year": "见出处",
+  "image": "餐桌、食物、座次与围坐人物",
+  "tags": "共食、宴饮、家庭、阶层",
+  "note": "The Passover Seder is a ritual feast at the beginning of the Jewish holiday of Passover. It is conducted throughout the world at the start of the 15th day of Nisan in the Hebrew calendar (at sunset, when a Hebrew day begins). The day falls in late March or in"
+ },
+ {
+  "id": "PL36",
+  "title": "Christmas dinner · 相关艺术家／机构见出处",
+  "year": "见出处",
+  "image": "餐桌、食物、座次与围坐人物",
+  "tags": "共食、宴饮、家庭、阶层",
+  "note": "Christmas dinner is a meal traditionally eaten at Christmas. This meal can take place any time from the evening of Christmas Eve to the evening of Christmas Day itself. The meals are often particularly rich and substantial, in the tradition of the Christian fe"
+ },
+ {
+  "id": "PL37",
+  "title": "State banquet · 相关艺术家／机构见出处",
+  "year": "见出处",
+  "image": "餐桌、食物、座次与围坐人物",
+  "tags": "共食、宴饮、家庭、阶层",
+  "note": "A state banquet is an official banquet hosted by the head of state in their official residence for another head of state, or sometimes head of government, and other guests. Usually as part of a state visit or diplomatic conference, it is held to celebrate dipl"
+ },
+ {
+  "id": "PL38",
+  "title": "Banquet · 相关艺术家／机构见出处",
+  "year": "见出处",
+  "image": "餐桌、食物、座次与围坐人物",
+  "tags": "共食、宴饮、家庭、阶层",
+  "note": "A banquet (; French: [bɑ?k?]) is a formal dining party where a large number of people consume food together. Banquets are traditionally held to enhance the prestige of a host, or reinforce social bonds among joint contributors. Modern examples of these purpose"
+ },
+ {
+  "id": "PL39",
+  "title": "Triclinium · 相关艺术家／机构见出处",
+  "year": "见出处",
+  "image": "餐桌、食物、座次与围坐人物",
+  "tags": "共食、宴饮、家庭、阶层",
+  "note": "A triclinium (pl.: triclinia) is a formal dining room in a Roman building. The word is adopted from the Greek triklinion (τρικλ?νιον)—from tri- (τρι-), \"three\", and klinē (κλ?νη), a sort of couch, or rather chaise longue. Each couch was sized to accommodate a"
+ },
+ {
+  "id": "PL40",
+  "title": "Dining room · 相关艺术家／机构见出处",
+  "year": "见出处",
+  "image": "餐桌、食物、座次与围坐人物",
+  "tags": "共食、宴饮、家庭、阶层",
+  "note": "A dining room is a room for consuming food. In modern times it is usually next to the kitchen for convenience in serving, though in medieval times it was often on an entirely different floor level. Historically the dining room is furnished with a rather large"
+ },
+ {
+  "id": "PL41",
+  "title": "Family eating meal · 相关艺术家／机构见出处",
+  "year": "见出处",
+  "image": "餐桌、食物、座次与围坐人物",
+  "tags": "共食、宴饮、家庭、阶层",
+  "note": "图像记录：family eating at dining table。画面直接呈现“餐桌”对应的桌面本体或使用现场。"
+ },
+ {
+  "id": "PL42",
+  "title": "A Brazilian family in Rio de Janeiro by Jean-Baptiste Debret 1839 · 相关艺术家／机构见出处",
+  "year": "见出处",
+  "image": "餐桌、食物、座次与围坐人物",
+  "tags": "共食、宴饮、家庭、阶层",
+  "note": "图像记录：family eating at dining table。画面直接呈现“餐桌”对应的桌面本体或使用现场。"
+ },
+ {
+  "id": "PL43",
+  "title": "A nice setting of a dining table for a family of six · 相关艺术家／机构见出处",
+  "year": "见出处",
+  "image": "餐桌、食物、座次与围坐人物",
+  "tags": "共食、宴饮、家庭、阶层",
+  "note": "图像记录：family eating at dining table。画面直接呈现“餐桌”对应的桌面本体或使用现场。"
+ },
+ {
+  "id": "PL44",
+  "img": "./assets/dining/W07.jpg",
+  "title": "《加拉的晚宴》（Les Dîners de Gala） · Salvador Dalí",
+  "year": "1973",
+  "image": "超现实主义食谱书中的豪华宴席摆台",
+  "tags": "食谱、超现实、宴席、欲望",
+  "note": "达利为妻子加拉撰写的食谱书，收录136道菜与亲手绘制的插图，把宴席变成欲望与幻觉的剧场。"
+ },
+ {
+  "id": "PL45",
+  "img": "./assets/dining/W08.jpg",
+  "title": "四季蔬果肖像系列 · Giuseppe Arcimboldo",
+  "year": "16世纪",
+  "image": "蔬果花卉谷物组成的人脸肖像",
+  "tags": "静物、肖像、丰饶",
+  "note": "以四季果蔬花卉拼绘人物肖像，寓意一个时代的丰饶。"
+ },
+ {
+  "id": "PL46",
+  "img": "./assets/dining/W09.jpg",
+  "title": "《农民的婚礼》 · Pieter Bruegel the Elder",
+  "year": "1567",
+  "image": "谷仓婚礼长桌，众人围坐分食",
+  "tags": "宴席、风俗画、共食",
+  "note": "尼德兰农民婚礼全景：门板当托盘传菜，风笛手望着食物出神。"
+ },
+ {
+  "id": "PL47",
+  "img": "./assets/dining/W10.jpg",
+  "title": "《生命之树与最后的晚餐》 · Taddeo Gaddi",
+  "year": "c.1345–1350",
+  "image": "修道院食堂墙上的巨型壁画",
+  "tags": "修道院食堂、壁画、仪式",
+  "note": "修士们在这幅壁画前按仪式静默进餐，食物与灵修被同一空间组织。"
  },
  {
   "id": "PL13",
@@ -233,6 +421,60 @@ window.DINING_CUTLERY_ARCHIVE = [
   "image": "四方八座的木质方桌",
   "tags": "方桌、共食、座次",
   "note": "桌形直接规定围坐关系。"
+ },
+ {
+  "id": "CU11",
+  "img": "./assets/dining/W01.jpg",
+  "title": "《吃城市》（Eating the City） · 宋冬",
+  "year": "2003年起",
+  "image": "饼干与糖果搭建的城市模型被观众分食",
+  "tags": "共食、装置、消费城市、参与",
+  "note": "艺术家用大量饼干甜点搭出城市天际线，邀请观众现场吃掉它：'用欲望建造城市，用欲望摧毁城市'。"
+ },
+ {
+  "id": "CU12",
+  "img": "./assets/dining/W02.jpg",
+  "title": "untitled 1990 (pad thai) · Rirkrit Tiravanija",
+  "year": "1990",
+  "image": "画廊现场烹煮并免费分发泰式炒粉",
+  "tags": "共食、参与、关系美学",
+  "note": "艺术家的首次个展即把画廊变成厨房，免费供应泰式炒粉。"
+ },
+ {
+  "id": "CU13",
+  "img": "./assets/dining/W03.jpg",
+  "title": "untitled 1992 (free/still) · Rirkrit Tiravanija",
+  "year": "1992/1995/2007/2011",
+  "image": "画廊办公室被腾空变成厨房，咖喱免费供应",
+  "tags": "厨房、画廊机制、残留",
+  "note": "把画廊后台的桌椅文件柜搬到前台，后台变厨房；MoMA收藏，可原样陈列或重新开伙。"
+ },
+ {
+  "id": "CU14",
+  "img": "./assets/dining/W04.jpg",
+  "title": "untitled 2002 (he promised) · Rirkrit Tiravanija",
+  "year": "2002",
+  "image": "镀铬钢结构平台内置座位、电视与植物",
+  "tags": "居所、开放边界、烧烤",
+  "note": "以建筑师辛德勒故居为原型的巨型社交装置，古根海姆展出期间举办烧烤等活动。"
+ },
+ {
+  "id": "CU15",
+  "img": "./assets/dining/W05.jpg",
+  "title": "Food 餐厅 · Gordon Matta-Clark 等",
+  "year": "1971",
+  "image": "SoHo 由艺术家经营的真实餐厅",
+  "tags": "艺术家餐厅、行为、制度批判",
+  "note": "艺术家合伙在 SoHo 开办餐厅，举办食物行为表演。"
+ },
+ {
+  "id": "CU16",
+  "img": "./assets/dining/W06.jpg",
+  "title": "《厨房符号学》（Semiotics of the Kitchen） · Martha Rosler",
+  "year": "1975",
+  "image": "黑衣女性逐一举起厨具，以字母顺序'演示'其用途",
+  "tags": "影像、性别、厨房劳动、符号",
+  "note": "艺术家站在厨房桌台前，从A到Z拿起每件厨具做出夸张动作，讽刺烹饪节目与家务劳动的性别编码。"
  },
  {
   "id": "CU03",

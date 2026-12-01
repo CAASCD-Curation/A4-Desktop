@@ -27,6 +27,7 @@
     { id: "transgress", emoji: "🔓", label: "越界", hint: "错误弹窗",       w: 400, h: 220, build: buildErrorHost },
     { id: "absent",     emoji: "👻", label: "缺席", hint: "聊天窗口",       w: 620, h: 500, build: buildChat },
     { id: "mine",       emoji: "💣", label: "扫雷", hint: "扫雷",           w: 300, h: 400, build: buildMinesweeper },
+    { id: "deskdb",     emoji: "🗄️", label: "桌面档案", hint: "电脑桌面档案馆", w: 700, h: 480, build: buildDeskDB },
   ];
 
   /* ============================================================
@@ -175,6 +176,7 @@
   const APP_ICONS = {
     gather: PIX.folder, labor: PIX.word, watch: PIX.media,
     wait: PIX.hourglass, transgress: PIX.gear, absent: PIX.qq,
+    deskdb: PIX.folder,
   };
 
   /* 桌面大图标的原始例图（一比一复原，透明背景 PNG） */
@@ -182,6 +184,7 @@
     gather: "icons/gather.png", labor: "icons/labor.png", watch: "icons/watch.png",
     wait: "icons/wait.png", transgress: "icons/transgress.png", absent: "icons/absent.png",
     mine: "icons/mine.png",
+    deskdb: "icons/deskdb.png",
   };
 
   /* ---------------- DOM 引用 ---------------- */
@@ -670,6 +673,94 @@
             '<span class="item-chip chip-gray">' + escapeHtml(item.src) + "</span>" +
             '<span class="item-chip chip-gray">' + escapeHtml(item.id) + "</span>";
           detail.querySelector(".exp-reason p").textContent = item.reason;
+          grid.style.display = "none";
+          detail.hidden = false;
+        };
+        grid.addEventListener("click", (e) => {
+          const th = e.target.closest(".thumb");
+          if (!th) return;
+          th.classList.add("selected");
+          updateStatus(grid.querySelectorAll(".thumb.selected").length);
+          const item = items[parseInt(th.dataset.idx, 10)];
+          if (item) openDetail(item);
+        });
+        winEl.querySelector(".exp-back").addEventListener("click", () => {
+          detail.hidden = true;
+          grid.style.display = "";
+        });
+        winEl.querySelector(".exp-select-all").addEventListener("click", () => {
+          grid.querySelectorAll(".thumb").forEach((t) => t.classList.add("selected"));
+          updateStatus(total);
+        });
+      },
+    };
+  }
+
+  /* ============================================================
+     3.5 🗄️ 桌面档案 · 电脑桌面数据库（祭坛/餐桌/课桌/绘图桌/电脑桌面之五）
+     ============================================================ */
+
+  function buildDeskDB() {
+    const items = window.DESKDB_ITEMS || [];
+    let thumbs = "";
+    items.forEach((it, i) => {
+      thumbs +=
+        '<div class="thumb" data-idx="' + i + '" title="双击查看详情">' +
+          '<div class="thumb-icon">' +
+            (it.photo ? '<img src="' + escapeHtml(it.photo) + '" alt="" loading="lazy">' : PIX.folder) +
+          "</div>" +
+          '<div class="thumb-label">' + escapeHtml(it.name) + "</div>" +
+        "</div>";
+    });
+    const total = items.length;
+    const html =
+      '<div class="explorer">' +
+        '<div class="exp-toolbar">' +
+          '<button class="tb-btn exp-select-all" type="button">全选</button>' +
+          '<button class="tb-btn" type="button" disabled>复制</button>' +
+          '<button class="tb-btn" type="button" disabled>删除</button>' +
+          '<span class="exp-path">C:\\桌面数据库\\电脑桌面\\</span>' +
+        "</div>" +
+        '<div class="exp-grid">' + thumbs + "</div>" +
+        '<div class="exp-detail" hidden>' +
+          '<div class="exp-detail-body">' +
+            '<div class="exp-art"></div>' +
+            '<div class="exp-info">' +
+              '<h3 class="exp-name"></h3>' +
+              '<div class="exp-chips"></div>' +
+              '<div class="exp-reason"><p></p></div>' +
+            "</div>" +
+          "</div>" +
+          '<div class="exp-detail-bar"><button class="tb-btn exp-back" type="button">← 返回</button></div>' +
+        "</div>" +
+        '<div class="exp-status">' + total + "项，选中0项</div>" +
+      "</div>";
+    return {
+      html: html,
+      bodyClass: "app-body",
+      init(winEl) {
+        const grid = winEl.querySelector(".exp-grid");
+        const detail = winEl.querySelector(".exp-detail");
+        const status = winEl.querySelector(".exp-status");
+        const updateStatus = (n) => {
+          status.textContent = total + "项，选中" + n + "项";
+        };
+        const openDetail = (item) => {
+          detail.querySelector(".exp-art").innerHTML =
+            item.photo ? '<img src="' + escapeHtml(item.photo) + '" alt="' + escapeHtml(item.name) + '">' : PIX.folder;
+          detail.querySelector(".exp-name").textContent = item.name + (item.auth ? " · " + item.auth : "");
+          let chips =
+            '<span class="item-chip" style="background:#000000;color:#ffffff">电脑桌面</span>' +
+            '<span class="item-chip chip-gray">' + escapeHtml(item.id) + "</span>";
+          if (item.year) chips += '<span class="item-chip chip-gray">' + escapeHtml(item.year) + "</span>";
+          if (item.tags) chips += '<span class="item-chip chip-gray">' + escapeHtml(item.tags) + "</span>";
+          detail.querySelector(".exp-chips").innerHTML = chips;
+          let txt = "";
+          if (item.note) txt += item.note;
+          if (item.reason) txt += (txt ? "\n\n归类理由：" : "") + item.reason;
+          if (item.link) txt += (txt ? "\n\n" : "") + "出处：" + item.link;
+          detail.querySelector(".exp-reason p").textContent = txt || item.image || "";
+          detail.querySelector(".exp-reason p").style.whiteSpace = "pre-wrap";
           grid.style.display = "none";
           detail.hidden = false;
         };

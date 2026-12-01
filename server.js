@@ -1,5 +1,5 @@
-// Minimal zero-dependency static file server for the Desk Study site.
-// Usage: node server.js [--port 7100] [--host 0.0.0.0]
+// Zero-dependency preview server. GitHub Pages serves the same static files.
+// Usage: node server.js [--port 7100] [--host 127.0.0.1]
 const http = require('http');
 const fs = require('fs');
 const path = require('path');
@@ -13,7 +13,7 @@ function argValue(name, fallback) {
   return fallback;
 }
 const port = parseInt(argValue('port', process.env.PORT || '7100'), 10);
-const host = argValue('host', process.env.HOST || '0.0.0.0');
+const host = argValue('host', process.env.HOST || '127.0.0.1');
 const root = __dirname;
 
 const MIME = {
@@ -26,24 +26,44 @@ const MIME = {
   '.gltf': 'model/gltf+json',
   '.png': 'image/png',
   '.jpg': 'image/jpeg',
+  '.jpeg': 'image/jpeg',
+  '.gif': 'image/gif',
+  '.webp': 'image/webp',
   '.svg': 'image/svg+xml',
+  '.woff': 'font/woff',
+  '.woff2': 'font/woff2',
+  '.ttf': 'font/ttf',
   '.ico': 'image/x-icon',
   '.wasm': 'application/wasm'
 };
 
-http.createServer((req, res) => {
-  let urlPath = decodeURIComponent(req.url.split('?')[0]);
-  if (urlPath === '/') urlPath = '/index.html';
-  const file = path.normalize(path.join(root, urlPath));
-  if (!file.startsWith(root)) { res.writeHead(403); res.end('Forbidden'); return; }
-  fs.readFile(file, (err, data) => {
-    if (err) { res.writeHead(404); res.end('Not found'); return; }
-    res.writeHead(200, {
-      'Content-Type': MIME[path.extname(file).toLowerCase()] || 'application/octet-stream',
-      'Cache-Control': 'no-cache'
+const server = http.createServer((req, res) => {
+  let urlPath;
+  try { urlPath = decodeURIComponent(req.url.split('?')[0]); }
+  catch { res.writeHead(400); res.end('Bad request'); return; }
+  let file = path.resolve(root, '.' + urlPath);
+  const relative = path.relative(root, file);
+  if (relative === '..' || relative.startsWith('..' + path.sep) || path.isAbsolute(relative) || relative.split(path.sep).some(part => part.startsWith('.'))) {
+    res.writeHead(403); res.end('Forbidden'); return;
+  }
+  fs.stat(file, (statError, stat) => {
+    if (statError) { res.writeHead(404); res.end('Not found'); return; }
+    if (stat.isDirectory()) {
+      if (!urlPath.endsWith('/')) {
+        res.writeHead(302, { Location: urlPath + '/' }); res.end(); return;
+      }
+      file = path.join(file, 'index.html');
+    }
+    fs.readFile(file, (err, data) => {
+      if (err) { res.writeHead(404); res.end('Not found'); return; }
+      res.writeHead(200, {
+        'Content-Type': MIME[path.extname(file).toLowerCase()] || 'application/octet-stream',
+        'Cache-Control': 'no-cache'
+      });
+      res.end(req.method === 'HEAD' ? undefined : data);
     });
-    res.end(data);
   });
-}).listen(port, host, () => {
-  console.log(`Desk Study dev server: http://localhost:${port}/`);
+});
+server.listen(port, host, () => {
+  console.log(`Desk Archive: http://${host}:${server.address().port}/`);
 });

@@ -1,9 +1,12 @@
 {
-  "name": "desk-study",
-  "version": "1.0.0",
+  "name": "a4-desktop",
+  "version": "2.0.0",
   "private": true,
-  "description": "Desk Study - Three.js black-and-white pixel desk workstation (local editable copy)",
+  "description": "桌面档案 · 一平方米的文明：五类桌面展览与图文资料库",
+  "engines": { "node": ">=18" },
   "scripts": {
-    "dev": "node server.js"
+    "dev": "node server.js",
+    "start": "node server.js",
+    "test": "node scripts/check-site.cjs"
   }
 }

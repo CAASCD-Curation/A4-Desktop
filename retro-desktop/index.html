@@ -6,11 +6,12 @@
   <title>RETRO-OS 98 · 桌面</title>
 
   <!-- 等宽档案字体：VT323（复古终端）+ Space Mono，离线时回退 Courier New -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=VT323&family=Space+Mono:wght@400;700&family=DotGothic16&display=swap" rel="stylesheet" />
+  <link href="../vendor/fonts.css" rel="stylesheet" />
 
   <link rel="stylesheet" href="styles.css?v=23" />
+<link rel="stylesheet" href="../interactions.css?v=1">
+<script defer src="../interactions.js?v=1"></script>
+<link rel="stylesheet" href="../scrollbars.css?v=1">
 </head>
 <body>
   <!-- CRT 效果层：扫描线 + 噪点 + 轻微暗角 -->
@@ -31,7 +32,7 @@
 
   <!-- 任务栏 -->
   <footer class="taskbar" id="taskbar">
-    <button class="start-button power-button" id="power-button" type="button" title="关机 · 返回档案库" aria-label="关机，返回主页面" onclick="location.href='../index.html'">
+    <button class="start-button power-button" id="power-button" type="button" title="关机 · 返回档案库" aria-label="关机，返回主页面" onclick="location.href='../desktop.html'">
       <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M12 3v9" stroke="currentColor" stroke-width="2.6" stroke-linecap="square"/><path d="M6.3 6.5a8 8 0 1 0 11.4 0" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="square"/></svg>
     </button>
     <div class="taskbar-divider" aria-hidden="true"></div>
@@ -58,12 +59,14 @@
       <li data-open="transgress"><svg class="start-ico" viewBox="0 0 32 32"><rect x="5" y="3" width="21" height="17" fill="#ffffff" stroke="#000000" stroke-width="1.6"/><rect x="7.5" y="5.5" width="16" height="11" fill="#ffffff" stroke="#000000" stroke-width="1.2"/><line x1="9.5" y1="13" x2="14" y2="8.5" stroke="#000000" stroke-width="1"/><line x1="12" y1="14" x2="17.5" y2="8.5" stroke="#000000" stroke-width="1"/><line x1="15" y1="14.5" x2="21" y2="8.5" stroke="#000000" stroke-width="1"/><rect x="7" y="22.2" width="17" height="3.4" fill="#ffffff" stroke="#000000" stroke-width="1.3"/><rect x="3" y="28" width="19" height="2.6" fill="#ffffff" stroke="#000000" stroke-width="1.3"/></svg>越界</li>
       <li data-open="absent"><svg class="start-ico" viewBox="0 0 32 32"><path d="M8 15 a8 9 0 0 1 16 0 v7.4 l1.8 3.2 -2.8 1.2 -1.7-1.4 v1.3 h-11.6 v-1.3 l-1.7 1.4 -2.8-1.2 1.8-3.2 Z" fill="#ffffff" stroke="#000000" stroke-width="1.5"/><ellipse cx="12.7" cy="11.2" rx="2.7" ry="3.3" fill="#ffffff" stroke="#000000" stroke-width="1.2"/><ellipse cx="19.3" cy="11.2" rx="2.7" ry="3.3" fill="#ffffff" stroke="#000000" stroke-width="1.2"/><circle cx="13.4" cy="11.8" r="1.3" fill="#000000"/><circle cx="18.6" cy="11.8" r="1.3" fill="#000000"/><path d="M13.6 14.4 h4.8 l-2.4 2.6 Z" fill="#000000"/><path d="M9.5 16.2 q6.5 3.4 13 0 v3 q-6.5 3.4 -13 0 Z" fill="#000000"/></svg>缺席</li>
       <li data-open="mine"><svg class="start-ico" viewBox="0 0 32 32"><circle cx="15" cy="18" r="9" fill="#000000"/><ellipse cx="11.5" cy="14.5" rx="2" ry="1.6" fill="#ffffff"/><rect x="12.5" y="7" width="5" height="3.5" fill="#000000"/><path d="M17.5 7 q4 -1.5 5 -4" fill="none" stroke="#000000" stroke-width="1.8"/><path d="M22.5 3 l1.5 -2 M22.5 3 l3 -0.5 M22.5 3 l2.6 1.8" stroke="#000000" stroke-width="1.5" fill="none"/></svg>扫雷</li>
+      <li data-open="deskdb"><svg class="start-ico" viewBox="0 0 32 32"><rect x="5" y="4" width="22" height="24" fill="#ffffff" stroke="#000000" stroke-width="1.6"/><line x1="5" y1="11" x2="27" y2="11" stroke="#000000" stroke-width="1.4"/><line x1="5" y1="19" x2="27" y2="19" stroke="#000000" stroke-width="1.4"/><rect x="8" y="7" width="7" height="1.8" fill="#000000"/><rect x="8" y="15" width="7" height="1.8" fill="#000000"/><rect x="8" y="23" width="7" height="1.8" fill="#000000"/></svg>桌面档案</li>
     </ul>
     <div class="start-menu-footer">关闭系统…（占位）</div>
   </nav>
 
   <script src="data.js?v=23"></script>
   <script src="photos.js?v=23"></script>
-  <script src="script.js?v=23"></script>
+  <script src="deskdb.js?v=1"></script>
+  <script src="script.js?v=24"></script>
 </body>
 </html>

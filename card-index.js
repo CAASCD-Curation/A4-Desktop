@@ -130,7 +130,7 @@ addEventListener('pointermove', e => {
  target = Math.max(0, Math.min(ITEMS.length - 1, target));
 });
 addEventListener('pointerup', () => { dragY = null; });
-document.getElementById('back').addEventListener('click', () => { location.href = './index.html'; });
+document.getElementById('back').addEventListener('click', () => { location.href = './desktop.html'; });
 
 window.ciDebug = { get pos() { return pos; }, get target() { return target; }, set target(v) { target = v; snapIdle = 0; }, count: ITEMS.length, pump: n => { for (let i = 0; i < n; i++) step(); } };
 tick();

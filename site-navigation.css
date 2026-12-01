@@ -1,0 +1,29 @@
+:root{--site-nav-height:64px;--site-nav-font:'Courier New',SimHei,'Microsoft YaHei',monospace;--site-nav-gutter:clamp(16px,2.4vw,40px)}
+/* Both pages use the same bilingual navigation scale and vertical rhythm. */
+#about-page .about-nav,#layout #topbar{height:var(--site-nav-height);min-height:var(--site-nav-height);padding:0 var(--site-nav-gutter);align-items:center;background:#fff;border-bottom:2px solid #111;font-family:var(--site-nav-font)}
+#about-page .about-nav{position:sticky;top:0;z-index:40;gap:20px}
+#about-page .about-nav .nav-brand,#about-page .about-nav .nav-links a,#layout #topbar .brand .bi-label,#layout #topbar #about-link,#layout #topbar #search-open>span{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:2px;line-height:1;min-height:0;text-decoration:none}
+#about-page .about-nav .nav-brand{padding:0;flex:none}
+#about-page .about-nav .nav-links{display:flex;height:100%;align-items:stretch;gap:clamp(12px,1.4vw,28px);min-width:0;margin-inline-start:clamp(32px,4vw,80px)}
+#about-page .about-nav .nav-links a{width:max-content;height:100%;min-width:0;padding:0 12px;flex:0 0 auto;text-align:left}
+#about-page .about-nav .nav-links a>.bi-zh,#about-page .about-nav .nav-links a>.bi-en{align-self:flex-start;margin-inline:0;padding-inline:0;text-align:left}
+#about-page .about-nav .nav-links a[aria-current="location"]::after{bottom:7px;left:12px;right:12px}
+#about-page .about-nav .bi-zh,#layout #topbar .bi-zh{font:400 14px/1.2 var(--site-nav-font);letter-spacing:0}
+#about-page .about-nav .bi-en,#layout #topbar .bi-en{font-family:'Courier New',monospace!important;font-size:12px!important;font-weight:400!important;line-height:1.2!important;margin-top:0!important;letter-spacing:-.015em!important}
+#about-page #stage{height:calc(100svh - var(--site-nav-height))}
+html:has(#about-page){scroll-padding-top:calc(var(--site-nav-height) + 16px)}
+#layout{grid-template-rows:var(--site-nav-height) minmax(0,1fr) 124px}
+#layout #topbar .brand{display:flex;align-items:center;gap:10px;letter-spacing:0}
+#layout #topbar nav{display:flex;align-items:center;height:100%;gap:12px;letter-spacing:0}
+#layout #topbar #about-link{padding:0}
+#layout #topbar #search-open{align-items:center;padding:0;gap:6px;text-align:left}
+#layout #topbar #search-open>svg{margin-top:0}
+#layout #topbar #sound-btn{display:flex;align-items:center;justify-content:center;width:28px;height:32px;padding:0}
+@media(max-width:700px){#about-page .about-nav{padding-inline:10px;gap:8px}#about-page .about-nav .nav-links{margin-inline-start:clamp(6px,calc(20vw - 58px),32px)}#about-page .about-nav .nav-links a{padding-inline:10px}#layout #topbar nav{gap:9px}}
+
+/* Shared sound control in the About navigation. */
+#about-page .about-nav .nav-links{flex:1;justify-content:space-between}
+#about-page .about-nav #sound-btn{display:flex;align-items:center;justify-content:center;flex:none;width:28px;height:32px;padding:0;border:0;background:transparent;color:#111;cursor:pointer}
+#about-page .about-nav #sound-btn svg{display:block}
+#about-page .about-nav #sound-btn.muted{opacity:.35}
+#about-page .about-nav #sound-btn:focus-visible{outline:2px solid #111;outline-offset:3px}
