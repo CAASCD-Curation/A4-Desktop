@@ -466,7 +466,7 @@ window.DESKDB_ITEMS = [
     "note": "《人机界面指南》把电脑工作区建模为'从上方看到的办公桌'。",
     "reason": "电脑桌面＝实体桌面的数字转译，展览主题的直接对应。",
     "link": "https://cezar.io/hig-metaphor",
-    "photo": "photos/deskdb-W01.jpg"
+    "photo": "../../public/retro-desktop/photos/deskdb-W01.jpg"
   },
   {
     "id": "W02",
@@ -478,7 +478,7 @@ window.DESKDB_ITEMS = [
     "note": "反转桌面隐喻：壁纸从背景长成被观看的生态系统。",
     "reason": "桌面隐喻的当代艺术反思。",
     "link": "https://cezar.io/hig-metaphor",
-    "photo": "photos/deskdb-W02.jpg"
+    "photo": "../../public/retro-desktop/photos/deskdb-W02.jpg"
   },
   {
     "id": "W03",
@@ -490,7 +490,7 @@ window.DESKDB_ITEMS = [
     "note": "第一台把'办公桌'完整搬上屏幕的商用电脑：窗口、图标、桌面摆件一应俱全，比Macintosh早三年。",
     "reason": "桌面隐喻的真正源头，数字桌面的原型机。",
     "link": "https://en.wikipedia.org/wiki/Xerox_Star",
-    "photo": "photos/deskdb-W03.jpg"
+    "photo": "../../public/retro-desktop/photos/deskdb-W03.jpg"
   },
   {
     "id": "W04",
@@ -502,7 +502,7 @@ window.DESKDB_ITEMS = [
     "note": "拟物设计的代表作，后被扁平化取代。",
     "reason": "桌面隐喻的过度与消亡。",
     "link": "https://www.interaction-design.org/literature/topics/skeuomorphism",
-    "photo": "photos/deskdb-W04.jpg"
+    "photo": "../../public/retro-desktop/photos/deskdb-W04.jpg"
   },
   {
     "id": "W05",
@@ -514,7 +514,7 @@ window.DESKDB_ITEMS = [
     "note": "千禧年后科技公司共同的乐观视觉语言。",
     "reason": "桌面视觉风格史的关键章节。",
     "link": "https://quinnmaclay.com/posts/frutiger-aero",
-    "photo": "photos/deskdb-W05.jpg"
+    "photo": "../../public/retro-desktop/photos/deskdb-W05.jpg"
   },
   {
     "id": "W06",
@@ -526,7 +526,7 @@ window.DESKDB_ITEMS = [
     "note": "Frutiger Aero 命名的来源之一。",
     "reason": "操作系统桌面美学的代表样本。",
     "link": "https://quinnmaclay.com/posts/frutiger-aero",
-    "photo": "photos/deskdb-W06.jpg"
+    "photo": "../../public/retro-desktop/photos/deskdb-W06.jpg"
   },
   {
     "id": "W07",
@@ -538,7 +538,7 @@ window.DESKDB_ITEMS = [
     "note": "半透明邦迪蓝外壳让电脑内部若隐若现，把机器变成桌上的宠物。",
     "reason": "实体桌面的物件美学巅峰，拟物从界面蔓延到硬件。",
     "link": "https://zh.wikipedia.org/zh-cn/IMac_G3",
-    "photo": "photos/deskdb-W07.jpg"
+    "photo": "../../public/retro-desktop/photos/deskdb-W07.jpg"
   },
   {
     "id": "W08",
@@ -550,7 +550,7 @@ window.DESKDB_ITEMS = [
     "note": "当代网页设计中的复古桌面回潮。",
     "reason": "桌面作为怀旧素材与交互范式。",
     "link": "https://debipraharadika.web.id/blog/web-design-styles-taksonomi",
-    "photo": "photos/deskdb-W08.jpg"
+    "photo": "../../public/retro-desktop/photos/deskdb-W08.jpg"
   },
   {
     "id": "W09",
@@ -562,7 +562,7 @@ window.DESKDB_ITEMS = [
     "note": "网络艺术教学档案中的桌面隐喻条目。",
     "reason": "桌面艺术史的教学资源。",
     "link": "https://netart.commons.gc.cuny.edu/category/digital-art/",
-    "photo": "photos/deskdb-W09.jpg"
+    "photo": "../../public/retro-desktop/photos/deskdb-W09.jpg"
   },
   {
     "id": "W10.png",
@@ -574,6 +574,6 @@ window.DESKDB_ITEMS = [
     "note": "扁平化之后的拟物回潮：按钮如软泥般从背景浮起，被称为'软UI'。",
     "reason": "桌面美学的最新变体：数字界面对'可触摸性'的持续乡愁。",
     "link": "https://neumorphism.io",
-    "photo": "photos/deskdb-W10.png"
+    "photo": "../../public/retro-desktop/photos/deskdb-W10.png"
   }
 ];

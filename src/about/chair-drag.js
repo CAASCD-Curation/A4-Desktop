@@ -2,7 +2,7 @@ import * as THREE from 'three';
 import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js';
 
 export async function createChairDrag({scene,camera,host,roots,ink,recolor,invalidate}){
- const config=await (await fetch(new URL('../../about/assets/chairs/placements.json',import.meta.url))).json();
+ const config=await (await fetch(new URL("../../public/about/assets/chairs/placements.json",import.meta.url))).json();
  const bar=document.getElementById('chair-bar'),stage=document.getElementById('stage');
  const figures=[...bar.querySelectorAll('.chair-sticker')],groups=new Map(),placed=new Set();
  const targets=roots.map(root=>({root,key:root.userData.exhibitUnit||root.children.find(n=>n.userData.exhibitUnit)?.userData.exhibitUnit}));
@@ -22,7 +22,7 @@ export async function createChairDrag({scene,camera,host,roots,ink,recolor,inval
    if(nodes.length!==(item.mark===1?4:1))throw Error('Missing original chair parts: '+item.mark);
    for(const node of nodes)group.attach(node);
   }else{
-   const gltf=await new GLTFLoader().loadAsync(new URL(item.file,new URL('../../about/',import.meta.url)).href);
+   const gltf=await new GLTFLoader().loadAsync(new URL(item.file,new URL("../../public/about/",import.meta.url)).href);
    for(const placement of item.placements){const copy=gltf.scene.clone(true);copy.applyMatrix4(new THREE.Matrix4().fromArray(placement.matrix).multiply(new THREE.Matrix4().fromArray(item.sourceMatrix).invert()));recolor(copy);copy.userData.sourcePlacement=placement.id;group.add(copy);}
   }
   group.updateMatrixWorld(true);group.userData.originalMatrix=group.matrix.toArray();group.userData.sourcePlacements=item.placements;

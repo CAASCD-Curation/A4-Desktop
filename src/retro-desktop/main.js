@@ -181,10 +181,10 @@
 
   /* 桌面大图标的原始例图（一比一复原，透明背景 PNG） */
   const APP_ICON_IMG = {
-    gather: "icons/gather.png", labor: "icons/labor.png", watch: "icons/watch.png",
-    wait: "icons/wait.png", transgress: "icons/transgress.png", absent: "icons/absent.png",
-    mine: "icons/mine.png",
-    deskdb: "icons/deskdb.png",
+    gather: "../../public/retro-desktop/icons/gather.png", labor: "../../public/retro-desktop/icons/labor.png", watch: "../../public/retro-desktop/icons/watch.png",
+    wait: "../../public/retro-desktop/icons/wait.png", transgress: "../../public/retro-desktop/icons/transgress.png", absent: "../../public/retro-desktop/icons/absent.png",
+    mine: "../../public/retro-desktop/icons/mine.png",
+    deskdb: "../../public/retro-desktop/icons/deskdb.png",
   };
 
   /* ---------------- DOM 引用 ---------------- */
@@ -1121,7 +1121,7 @@
     const img = document.querySelector('.desktop-icon[data-app-id="transgress"] .cat-img');
     if (img && !img.closest(".desktop-icon").classList.contains("repaired")) {
       img.closest(".desktop-icon").classList.add("repaired");
-      img.src = "icons/gather.png";
+      img.src = "../../public/retro-desktop/icons/gather.png";
     }
     const liSvg = document.querySelector('.start-menu-list li[data-open="transgress"] svg.start-ico');
     if (liSvg) liSvg.outerHTML = FOLDER_START_SVG;

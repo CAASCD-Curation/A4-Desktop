@@ -1,0 +1,5 @@
+展具互动场景
+
+从项目根目录运行 npm run dev，打开 http://127.0.0.1:7100/pages/exhibit-scene/ 。
+场景代码位于 src/exhibit-scene/；共用 public/vendor/、src/shared/ 和 public/assets/exhibits/ 中的资源。
+请使用 HTTP 服务预览。

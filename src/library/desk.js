@@ -67,7 +67,7 @@ const OBJECT_INDEX = {
 };
 
 // ---- 点击各展具的桌面进入对应的「桌面坐标系」页面 ----
-const COORD_PAGE = './coordinates/index.html';
+const COORD_PAGE = "../coordinates/index.html";
 const JUMP_ROLE = { desk: 'computer', altar: 'prayer', dining: 'plate', school: 'textbook', drafting: 'draftpaper' };
 let coordinateTimer = null;
 // 半透明覆盖层打开坐标系：底下的档案站场景隐约可见，点返回键或 Esc 关闭
@@ -108,7 +108,7 @@ const meshGroup = new Map();
 let hoverGroup = null, selectedRole = null;
 let activeListRecord = window.deskActiveRecord || null;
 const raycaster = new THREE.Raycaster(), pointer = new THREE.Vector2();
-window.deskDebug = { state: 'loading', modelUrl: new URL(USE_EXHIBITS ? '../../assets/exhibits/05-computer.glb' : '../../assets/desktop.glb', import.meta.url).href };
+window.deskDebug = { state: 'loading', modelUrl: new URL(USE_EXHIBITS ? "../../public/assets/exhibits/05-computer.glb" : "../../public/assets/desktop.glb", import.meta.url).href };
 let model, deskModel = null, deskWrapper = null;
 // Match the original SketchUp tabletop components, excluding stools and supports.
 const EXHIBIT_TABLETOPS = {
@@ -678,10 +678,10 @@ async function load() {
 // model while all the surrounding chrome (top bar, side panel, bottom bar,
 // zoom buttons) stays exactly where it is.
 const VIEW_MODELS = {
- dining: { url: new URL(USE_EXHIBITS ? '../../assets/exhibits/02-dining.glb' : '../../assets/dining-table.glb', import.meta.url).href, label: 'DINING TABLE', frame: 'topdown' },
- drafting: { url: new URL(USE_EXHIBITS ? '../../assets/exhibits/04-drafting.glb' : '../../assets/drafting-desk.glb', import.meta.url).href, label: 'DRAWING TABLE', frame: 'fixed' },
- school: { url: new URL(USE_EXHIBITS ? '../../assets/exhibits/03-school.glb' : '../../assets/school-desk.glb', import.meta.url).href, label: 'SCHOOL DESK', frame: 'orbit' },
- altar: { url: new URL(USE_EXHIBITS ? '../../assets/exhibits/01-altar.glb' : '../../assets/altar.glb', import.meta.url).href, label: 'ALTAR', frame: 'orbit' }
+ dining: { url: new URL(USE_EXHIBITS ? "../../public/assets/exhibits/02-dining.glb" : "../../public/assets/dining-table.glb", import.meta.url).href, label: 'DINING TABLE', frame: 'topdown' },
+ drafting: { url: new URL(USE_EXHIBITS ? "../../public/assets/exhibits/04-drafting.glb" : "../../public/assets/drafting-desk.glb", import.meta.url).href, label: 'DRAWING TABLE', frame: 'fixed' },
+ school: { url: new URL(USE_EXHIBITS ? "../../public/assets/exhibits/03-school.glb" : "../../public/assets/school-desk.glb", import.meta.url).href, label: 'SCHOOL DESK', frame: 'orbit' },
+ altar: { url: new URL(USE_EXHIBITS ? "../../public/assets/exhibits/01-altar.glb" : "../../public/assets/altar.glb", import.meta.url).href, label: 'ALTAR', frame: 'orbit' }
 };
 const viewState = {}; // view -> { model, wrapper, promise }
 let viewMode = 'desk';

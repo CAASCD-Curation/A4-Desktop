@@ -3,27 +3,27 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#000000">
 <title>Desk Archive</title><meta name="description" content="A curated collection of objects from a pixel desk. Drag to rotate the 3D scene and scroll to zoom.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23000'/%3E%3Cpath d='M12 22h40v8H12zm5 10h6v19h-6zm18 0h6v19h-6z' fill='%23fff'/%3E%3C/svg%3E">
-<link href="./vendor/fonts.css" rel="stylesheet">
-<link rel="stylesheet" href="./src/library/styles/layout.css">
-<script type="importmap">{"imports":{"three":"./vendor/three.module.js","three/addons/":"./vendor/jsm/"}}</script>
-<link rel="stylesheet" href="./src/shared/styles/interactions.css?v=1">
-<link rel="stylesheet" href="./src/library/styles/list-index.css?v=5">
-<link rel="stylesheet" href="./src/library/styles/archive-search.css?v=1">
-<link rel="stylesheet" href="./src/shared/styles/project-identity.css?v=1">
-<script defer src="./src/shared/interactions.js?v=1"></script>
-<link rel="stylesheet" href="./src/shared/styles/bilingual.css?v=7"><link rel="stylesheet" href="./src/library/styles/sidebar-detail.css?v=1"><link rel="stylesheet" href="./src/library/styles/library-index-layout.css?v=2"><link rel="stylesheet" href="./src/shared/styles/site-navigation.css?v=2"><link rel="stylesheet" href="./src/shared/styles/scrollbars.css?v=1">
+<link href="../../public/vendor/fonts.css" rel="stylesheet">
+<link rel="stylesheet" href="../../src/library/styles/layout.css">
+<script type="importmap">{"imports":{"three":"../../public/vendor/three.module.js","three/addons/":"../../public/vendor/jsm/"}}</script>
+<link rel="stylesheet" href="../../src/shared/styles/interactions.css?v=1">
+<link rel="stylesheet" href="../../src/library/styles/list-index.css?v=5">
+<link rel="stylesheet" href="../../src/library/styles/archive-search.css?v=1">
+<link rel="stylesheet" href="../../src/shared/styles/project-identity.css?v=1">
+<script defer src="../../src/shared/interactions.js?v=1"></script>
+<link rel="stylesheet" href="../../src/shared/styles/bilingual.css?v=7"><link rel="stylesheet" href="../../src/library/styles/sidebar-detail.css?v=1"><link rel="stylesheet" href="../../src/library/styles/library-index-layout.css?v=2"><link rel="stylesheet" href="../../src/shared/styles/site-navigation.css?v=2"><link rel="stylesheet" href="../../src/shared/styles/scrollbars.css?v=1">
 </head><body>
 <div id="layout">
 
  <header id="topbar">
   <div class="brand px"><svg width="22" height="22" viewBox="0 0 24 24" shape-rendering="crispEdges"><path d="M2 6h20v3H2zM4 10h3v10H4zM17 10h3v10h-3zM9 10h6v3H9z" fill="#000"/></svg>DESK ARCHIVE</div>
-  <nav class="px"><a id="about-link" href="./about/index.html">ABOUT</a><span class="sep search-separator">/</span><button type="button" id="search-open" aria-controls="archive-search" aria-expanded="false" title="搜索资料（/）"><svg width="16" height="16" viewBox="0 0 20 20" aria-hidden="true" fill="currentColor" shape-rendering="crispEdges"><path d="M3 3h8v2H3zM1 5h2v6H1zM3 11h8v2H3zM11 5h2v6h-2zM12 12h3v3h-3zM15 15h3v3h-3z"/></svg><span>SEARCH</span></button><button id="sound-btn" title="Sound"><svg width="20" height="20" viewBox="0 0 24 24" shape-rendering="crispEdges"><path d="M3 9h4l5-4v14l-5-4H3z" fill="#000"/><path d="M15 9h2v6h-2zM18 6h2v12h-2z" fill="#000"/></svg></button></nav>
+  <nav class="px"><a id="about-link" href="../about/index.html">ABOUT</a><span class="sep search-separator">/</span><button type="button" id="search-open" aria-controls="archive-search" aria-expanded="false" title="搜索资料（/）"><svg width="16" height="16" viewBox="0 0 20 20" aria-hidden="true" fill="currentColor" shape-rendering="crispEdges"><path d="M3 3h8v2H3zM1 5h2v6H1zM3 11h8v2H3zM11 5h2v6h-2zM12 12h3v3h-3zM15 15h3v3h-3z"/></svg><span>SEARCH</span></button><button id="sound-btn" title="Sound"><svg width="20" height="20" viewBox="0 0 24 24" shape-rendering="crispEdges"><path d="M3 9h4l5-4v14l-5-4H3z" fill="#000"/><path d="M15 9h2v6h-2zM18 6h2v12h-2z" fill="#000"/></svg></button></nav>
  </header>
 
  <aside id="left">
   <section class="left-introduction" aria-label="关于一平方米的文明">
    <header class="left-identity">
-    <h1 class="project-identity" aria-label="一平方米的文明 · Civilization in One Square Meter"><img src="./assets/project-identity.svg?v=1" width="480" height="256" alt="1M⁺ 一平方米的文明 — CIVILIZATION IN / ONE SQUARE METER"></h1>
+    <h1 class="project-identity" aria-label="一平方米的文明 · Civilization in One Square Meter"><img src="../../public/assets/project-identity.svg?v=1" width="480" height="256" alt="1M⁺ 一平方米的文明 — CIVILIZATION IN / ONE SQUARE METER"></h1>
    </header>
    <div class="intro-copy-cn" lang="zh-CN">
     <p>一座连接桌面档案与现场体验的内容档案库，</p>
@@ -36,11 +36,11 @@
   </section>
   <h2><span lang="en">COLLECTIONS</span> <span class="cn">内容分类</span></h2>
   <ul>
-   <li><img class="unit-ico" src="./assets/icons/altar.svg" alt=""><span class="cn">祭坛</span><span class="sep">|</span><span lang="en">ALTAR</span></li>
-   <li><img class="unit-ico" src="./assets/icons/dining.svg" alt=""><span class="cn">餐桌</span><span class="sep">|</span><span lang="en">DINING TABLE</span></li>
-   <li><img class="unit-ico" src="./assets/icons/school.svg" alt=""><span class="cn">课桌</span><span class="sep">|</span><span lang="en">SCHOOL DESK</span></li>
-   <li><img class="unit-ico" src="./assets/icons/drafting.svg" alt=""><span class="cn">绘图桌</span><span class="sep">|</span><span lang="en">DRAWING TABLE</span></li>
-   <li><img class="unit-ico" src="./assets/icons/computer.svg" alt=""><span class="cn">电脑桌</span><span class="sep">|</span><span lang="en">COMPUTER DESK</span></li>
+   <li><img class="unit-ico" src="../../public/assets/icons/altar.svg" alt=""><span class="cn">祭坛</span><span class="sep">|</span><span lang="en">ALTAR</span></li>
+   <li><img class="unit-ico" src="../../public/assets/icons/dining.svg" alt=""><span class="cn">餐桌</span><span class="sep">|</span><span lang="en">DINING TABLE</span></li>
+   <li><img class="unit-ico" src="../../public/assets/icons/school.svg" alt=""><span class="cn">课桌</span><span class="sep">|</span><span lang="en">SCHOOL DESK</span></li>
+   <li><img class="unit-ico" src="../../public/assets/icons/drafting.svg" alt=""><span class="cn">绘图桌</span><span class="sep">|</span><span lang="en">DRAWING TABLE</span></li>
+   <li><img class="unit-ico" src="../../public/assets/icons/computer.svg" alt=""><span class="cn">电脑桌</span><span class="sep">|</span><span lang="en">COMPUTER DESK</span></li>
   </ul>
  </aside>
 
@@ -122,13 +122,13 @@
   </div>
  </div>
 </div>
-<script src="./src/shared/sfx.js?v=2"></script>
-<script src="./data/library/list-data.js?v=4"></script>
-<script src="./src/shared/bilingual-data.js?v=2"></script><script src="./src/library/list-index.js?v=10"></script>
-<script src="./src/library/archive-search.js?v=2"></script>
-<script src="./data/library/archive-books.js"></script>
-<script src="./data/library/archive-altar.js?v=4"></script>
-<script src="./data/library/archive-dining.js?v=2"></script>
-<script src="./data/library/archive-school.js?v=2"></script>
-<script src="./data/library/archive-drafting.js?v=2"></script>
-<script src="./src/library/sidebar-detail.js?v=1"></script><script type="module" src="./src/library/desk.js?v=48"></script><script src="./src/shared/bilingual-ui.js?v=4"></script><script defer src="./src/shared/text-alignment.js?v=1"></script></body></html>
+<script src="../../src/shared/sfx.js?v=2"></script>
+<script src="../../data/library/list-data.js?v=4"></script>
+<script src="../../src/shared/bilingual-data.js?v=2"></script><script src="../../src/library/list-index.js?v=10"></script>
+<script src="../../src/library/archive-search.js?v=2"></script>
+<script src="../../data/library/archive-books.js"></script>
+<script src="../../data/library/archive-altar.js?v=4"></script>
+<script src="../../data/library/archive-dining.js?v=2"></script>
+<script src="../../data/library/archive-school.js?v=2"></script>
+<script src="../../data/library/archive-drafting.js?v=2"></script>
+<script src="../../src/library/sidebar-detail.js?v=1"></script><script type="module" src="../../src/library/desk.js?v=48"></script><script src="../../src/shared/bilingual-ui.js?v=4"></script><script defer src="../../src/shared/text-alignment.js?v=1"></script></body></html>

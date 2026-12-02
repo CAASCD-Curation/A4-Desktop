@@ -31,7 +31,7 @@
       ],
       "sourceComponent": "00 一平方米原型桌",
       "sha256": "94586881009a62c4f642f49304e52ae0e125533257543a0642350d5a1adbdeef",
-      "model": "assets/exhibits/00-prototype.glb"
+      "model": "public/assets/exhibits/00-prototype.glb"
     },
     {
       "unit": "altar",
@@ -60,7 +60,7 @@
       ],
       "sourceComponent": "01 祭坛",
       "sha256": "a6bd2af4c5744413e70ffe4528828f591e8913d211f7b413a795575db167c628",
-      "model": "assets/exhibits/01-altar.glb"
+      "model": "public/assets/exhibits/01-altar.glb"
     },
     {
       "unit": "dining",
@@ -89,7 +89,7 @@
       ],
       "sourceComponent": "餐桌｜宴席长桌",
       "sha256": "136e659004aa52fb25b9620c22dcbc590ee81087ea8cb2bfb3b1b6b6e73dbcb1",
-      "model": "assets/exhibits/02-dining.glb"
+      "model": "public/assets/exhibits/02-dining.glb"
     },
     {
       "unit": "school",
@@ -118,7 +118,7 @@
       ],
       "sourceComponent": "03C 课桌｜整板无连梁",
       "sha256": "112b8bca8fcd409ade3435ad506d27e96c3c11ce48d1c7f5b18f65b2f678d231",
-      "model": "assets/exhibits/03-school.glb"
+      "model": "public/assets/exhibits/03-school.glb"
     },
     {
       "unit": "drafting",
@@ -147,7 +147,7 @@
       ],
       "sourceComponent": "04B 绘图桌｜双斜45°｜1500 × 2500 mm",
       "sha256": "0aaae44fd8e28a48f7477dc356f95560b63e296881ac1d0b48a7e2688ab611eb",
-      "model": "assets/exhibits/04-drafting.glb"
+      "model": "public/assets/exhibits/04-drafting.glb"
     },
     {
       "unit": "desk",
@@ -176,7 +176,7 @@
       ],
       "sourceComponent": "05 展板方案｜2000 宽幅双面屏",
       "sha256": "612272600dd8ec6258fef5ccebfde98a223e420d293086636eab1608bfa423db",
-      "model": "assets/exhibits/05-computer.glb"
+      "model": "public/assets/exhibits/05-computer.glb"
     }
   ],
   "camera": {

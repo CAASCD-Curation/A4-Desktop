@@ -204,7 +204,7 @@
     var key = unit.key || 'prototype', file = assemblyFiles[key];
     if (!file) return;
     if (assemblyPreview.hidden || assemblyPreview.dataset.unit !== key) {
-      assemblyImage.src = '../assets/animations/' + file + '.gif?v=2';
+      assemblyImage.src = "../../public/assets/animations/" + file + '.gif?v=2';
       assemblyImage.alt = unit.cn + '展具的白线拆解、组装与360度旋转动画';
     }
     assemblyPreview.dataset.unit = key;
@@ -451,7 +451,7 @@
     } else if (history.length > 1) {
       history.back();
     } else {
-      location.href = '../desktop.html';
+      location.href = "../library/index.html";
     }
   }
 

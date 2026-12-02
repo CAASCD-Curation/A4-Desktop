@@ -11,7 +11,7 @@ window.DRAFTING_DRAFTPAPER_ARCHIVE = [
  },
  {
   "id": "D02",
-  "img": "./assets/drafting/D02.jpg",
+  "img": "../../public/assets/drafting/D02.jpg",
   "title": "The Architect’s Table · —",
   "year": "现代",
   "image": "桌上展开图纸与模型",
@@ -20,7 +20,7 @@ window.DRAFTING_DRAFTPAPER_ARCHIVE = [
  },
  {
   "id": "D03",
-  "img": "./assets/drafting/D03.jpg",
+  "img": "../../public/assets/drafting/D03.jpg",
   "title": "The Desk · David Hockney",
   "year": "1984",
   "image": "工作桌、纸张、工具",
@@ -29,7 +29,7 @@ window.DRAFTING_DRAFTPAPER_ARCHIVE = [
  },
  {
   "id": "D04",
-  "img": "./assets/drafting/D04.jpg",
+  "img": "../../public/assets/drafting/D04.jpg",
   "title": "St. Jerome in His Study · Antonello da Messina",
   "year": "c.1475",
   "image": "人物在嵌入式书桌前工作",
@@ -78,7 +78,7 @@ window.DRAFTING_DRAFTPAPER_ARCHIVE = [
  },
  {
   "id": "D10",
-  "img": "./assets/drafting/D10.jpg",
+  "img": "../../public/assets/drafting/D10.jpg",
   "title": "Lowell-Tolstedt-in-studio-Blue-Table-with-Plate-of-Cherries · 相关艺术家／机构见出处",
   "year": "见出处",
   "image": "图纸、画板、工具与工作台",
@@ -87,7 +87,7 @@ window.DRAFTING_DRAFTPAPER_ARCHIVE = [
  },
  {
   "id": "D11",
-  "img": "./assets/drafting/D11.jpg",
+  "img": "../../public/assets/drafting/D11.jpg",
   "title": "Studio of a Painter LACMA 55.22.5 · 相关艺术家／机构见出处",
   "year": "见出处",
   "image": "图纸、画板、工具与工作台",
@@ -96,7 +96,7 @@ window.DRAFTING_DRAFTPAPER_ARCHIVE = [
  },
  {
   "id": "D12",
-  "img": "./assets/drafting/D12.jpg",
+  "img": "../../public/assets/drafting/D12.jpg",
   "title": "Desks of architecture students in the Yale Art and Architecture Building, September 29, 2008 · 相关艺术家／机构见出处",
   "year": "见出处",
   "image": "图纸、画板、工具与工作台",
@@ -105,7 +105,7 @@ window.DRAFTING_DRAFTPAPER_ARCHIVE = [
  },
  {
   "id": "D13",
-  "img": "./assets/drafting/D13.jpg",
+  "img": "../../public/assets/drafting/D13.jpg",
   "title": "Benjamin West - Woman and Girl at a Writing Desk - B2009.16.1 - Yale Center for British Art · 相关艺术家／机构见出处",
   "year": "见出处",
   "image": "图纸、画板、工具与工作台",
@@ -114,7 +114,7 @@ window.DRAFTING_DRAFTPAPER_ARCHIVE = [
  },
  {
   "id": "D14",
-  "img": "./assets/drafting/D14.jpg",
+  "img": "../../public/assets/drafting/D14.jpg",
   "title": "Nelson Harding, Cartoonist, Brooklyn Daily Eagle - NARA - 20807368 · 相关艺术家／机构见出处",
   "year": "见出处",
   "image": "图纸、画板、工具与工作台",
@@ -123,7 +123,7 @@ window.DRAFTING_DRAFTPAPER_ARCHIVE = [
  },
  {
   "id": "D15",
-  "img": "./assets/drafting/D15.jpg",
+  "img": "../../public/assets/drafting/D15.jpg",
   "title": "Architecte Luzia Hartsuyker-Curjel achter de tekentafel, Bestanddeelnr 934-0259 · 相关艺术家／机构见出处",
   "year": "见出处",
   "image": "图纸、画板、工具与工作台",
@@ -132,7 +132,7 @@ window.DRAFTING_DRAFTPAPER_ARCHIVE = [
  },
  {
   "id": "D16",
-  "img": "./assets/drafting/D16.jpg",
+  "img": "../../public/assets/drafting/D16.jpg",
   "title": "BGSU Architecture Classroom · 相关艺术家／机构见出处",
   "year": "见出处",
   "image": "图纸、画板、工具与工作台",
@@ -141,7 +141,7 @@ window.DRAFTING_DRAFTPAPER_ARCHIVE = [
  },
  {
   "id": "D17",
-  "img": "./assets/drafting/D17.jpg",
+  "img": "../../public/assets/drafting/D17.jpg",
   "title": "Technical drawing, drawing board, telephone, political decoration, planning Fortepan 841 · 相关艺术家／机构见出处",
   "year": "见出处",
   "image": "图纸、画板、工具与工作台",
@@ -150,7 +150,7 @@ window.DRAFTING_DRAFTPAPER_ARCHIVE = [
  },
  {
   "id": "D18",
-  "img": "./assets/drafting/D18.jpg",
+  "img": "../../public/assets/drafting/D18.jpg",
   "title": "Ralph Fournier · 相关艺术家／机构见出处",
   "year": "见出处",
   "image": "图纸、画板、工具与工作台",
@@ -159,7 +159,7 @@ window.DRAFTING_DRAFTPAPER_ARCHIVE = [
  },
  {
   "id": "D19",
-  "img": "./assets/drafting/D19.jpg",
+  "img": "../../public/assets/drafting/D19.jpg",
   "title": "Bernard Becker, Architect, Toledo, Ohio (approximately 1900) - DPLA - 155b60c3d35079fedd6fde081084d827 · 相关艺术家／机构见出处",
   "year": "见出处",
   "image": "图纸、画板、工具与工作台",
@@ -168,7 +168,7 @@ window.DRAFTING_DRAFTPAPER_ARCHIVE = [
  },
  {
   "id": "D20",
-  "img": "./assets/drafting/D20.jpg",
+  "img": "../../public/assets/drafting/D20.jpg",
   "title": "James Roarity and a Woman at Table, Four Profiles of James Roarity MET 217576 · 相关艺术家／机构见出处",
   "year": "见出处",
   "image": "图纸、画板、工具与工作台",
@@ -180,7 +180,7 @@ window.DRAFTING_DRAFTPAPER_ARCHIVE = [
 window.DRAFTING_LAMP_ARCHIVE = [
  {
   "id": "L01",
-  "img": "./assets/drafting/L01.jpg",
+  "img": "../../public/assets/drafting/L01.jpg",
   "title": "Perspective machine · 相关艺术家／机构见出处",
   "year": "见出处",
   "image": "图纸、画板、工具与工作台",
@@ -189,7 +189,7 @@ window.DRAFTING_LAMP_ARCHIVE = [
  },
  {
   "id": "L02",
-  "img": "./assets/drafting/L02.jpg",
+  "img": "../../public/assets/drafting/L02.jpg",
   "title": "Camera lucida · 相关艺术家／机构见出处",
   "year": "见出处",
   "image": "图纸、画板、工具与工作台",
@@ -198,7 +198,7 @@ window.DRAFTING_LAMP_ARCHIVE = [
  },
  {
   "id": "L03",
-  "img": "./assets/drafting/L03.jpg",
+  "img": "../../public/assets/drafting/L03.jpg",
   "title": "The Art of Painting · 相关艺术家／机构见出处",
   "year": "1868",
   "image": "图纸、画板、工具与工作台",
@@ -207,7 +207,7 @@ window.DRAFTING_LAMP_ARCHIVE = [
  },
  {
   "id": "L04",
-  "img": "./assets/drafting/L04.jpg",
+  "img": "../../public/assets/drafting/L04.jpg",
   "title": "The Geographer · 相关艺术家／机构见出处",
   "year": "1668–1669",
   "image": "图纸、画板、工具与工作台",
@@ -216,7 +216,7 @@ window.DRAFTING_LAMP_ARCHIVE = [
  },
  {
   "id": "L05",
-  "img": "./assets/drafting/L05.jpg",
+  "img": "../../public/assets/drafting/L05.jpg",
   "title": "The Astronomer · 相关艺术家／机构见出处",
   "year": "1668",
   "image": "图纸、画板、工具与工作台",
@@ -225,7 +225,7 @@ window.DRAFTING_LAMP_ARCHIVE = [
  },
  {
   "id": "L06",
-  "img": "./assets/drafting/W01.jpg",
+  "img": "../../public/assets/drafting/W01.jpg",
   "title": "《绘琴者》（Man Drawing a Lute） · Albrecht Dürer",
   "year": "1525",
   "image": "拉线式透视装置的著名木刻",
@@ -234,7 +234,7 @@ window.DRAFTING_LAMP_ARCHIVE = [
  },
  {
   "id": "L07",
-  "img": "./assets/drafting/W02.jpg",
+  "img": "../../public/assets/drafting/W02.jpg",
   "title": "《绘制卧女的绘图员》 · Albrecht Dürer",
   "year": "1525（Met藏c.1600印本）",
   "image": "绘图员透过网格木窗绘制女人体",
@@ -243,7 +243,7 @@ window.DRAFTING_LAMP_ARCHIVE = [
  },
  {
   "id": "L08",
-  "img": "./assets/drafting/W03.png",
+  "img": "../../public/assets/drafting/W03.png",
   "title": "《绘浑天仪者》 · Leonardo da Vinci",
   "year": "c.1510",
   "image": "绘制浑天仪的早期透视装置记录",
@@ -252,7 +252,7 @@ window.DRAFTING_LAMP_ARCHIVE = [
  },
  {
   "id": "L09",
-  "img": "./assets/drafting/W04.jpg",
+  "img": "../../public/assets/drafting/W04.jpg",
   "title": "瓦特透视机 · James Watt",
   "year": "c.1765",
   "image": "基于画架的缩放（pantograph）描图机",
@@ -261,7 +261,7 @@ window.DRAFTING_LAMP_ARCHIVE = [
  },
  {
   "id": "L10",
-  "img": "./assets/drafting/W05.jpg",
+  "img": "../../public/assets/drafting/W05.jpg",
   "title": "投影描绘器（Camera Lucida） · William Hyde Wollaston",
   "year": "1807年专利",
   "image": "棱镜支架夹在桌沿，画家边看纸面边看景物",
@@ -270,7 +270,7 @@ window.DRAFTING_LAMP_ARCHIVE = [
  },
  {
   "id": "L11",
-  "img": "./assets/drafting/W06.jpg",
+  "img": "../../public/assets/drafting/W06.jpg",
   "title": "《论绘画》'打开的窗户' · Leon Battista Alberti",
   "year": "1435",
   "image": "把画面定义为'一扇打开的窗户'",
@@ -279,7 +279,7 @@ window.DRAFTING_LAMP_ARCHIVE = [
  },
  {
   "id": "L12",
-  "img": "./assets/drafting/W07.jpg",
+  "img": "../../public/assets/drafting/W07.jpg",
   "title": "塔尔博特的窗户 · William Henry Fox Talbot",
   "year": "1835",
   "image": "最早的底片照片之一：自家窗框",
@@ -291,7 +291,7 @@ window.DRAFTING_LAMP_ARCHIVE = [
 window.DRAFTING_RULER_ARCHIVE = [
  {
   "id": "R01",
-  "img": "./assets/drafting/R01.jpg",
+  "img": "../../public/assets/drafting/R01.jpg",
   "title": "Drawing board · 相关艺术家／机构见出处",
   "year": "见出处",
   "image": "图纸、画板、工具与工作台",
@@ -300,7 +300,7 @@ window.DRAFTING_RULER_ARCHIVE = [
  },
  {
   "id": "R02",
-  "img": "./assets/drafting/R02.jpg",
+  "img": "../../public/assets/drafting/R02.jpg",
   "title": "Drafting machine · 相关艺术家／机构见出处",
   "year": "见出处",
   "image": "图纸、画板、工具与工作台",
@@ -309,7 +309,7 @@ window.DRAFTING_RULER_ARCHIVE = [
  },
  {
   "id": "R03",
-  "img": "./assets/drafting/R03.jpg",
+  "img": "../../public/assets/drafting/R03.jpg",
   "title": "T-square · 相关艺术家／机构见出处",
   "year": "见出处",
   "image": "图纸、画板、工具与工作台",
@@ -318,7 +318,7 @@ window.DRAFTING_RULER_ARCHIVE = [
  },
  {
   "id": "R04",
-  "img": "./assets/drafting/R04.jpg",
+  "img": "../../public/assets/drafting/R04.jpg",
   "title": "Drafter at work · 相关艺术家／机构见出处",
   "year": "见出处",
   "image": "图纸、画板、工具与工作台",
@@ -327,7 +327,7 @@ window.DRAFTING_RULER_ARCHIVE = [
  },
  {
   "id": "R05",
-  "img": "./assets/drafting/R05.jpg",
+  "img": "../../public/assets/drafting/R05.jpg",
   "title": "1960s drafting table hydraulic stand by Domkraft AB NIKE Eskilstuna Sweden · 相关艺术家／机构见出处",
   "year": "见出处",
   "image": "图纸、画板、工具与工作台",
@@ -336,7 +336,7 @@ window.DRAFTING_RULER_ARCHIVE = [
  },
  {
   "id": "R06",
-  "img": "./assets/drafting/R06.jpg",
+  "img": "../../public/assets/drafting/R06.jpg",
   "title": "Billy Ireland Drawing Board Display · 相关艺术家／机构见出处",
   "year": "见出处",
   "image": "图纸、画板、工具与工作台",
@@ -345,7 +345,7 @@ window.DRAFTING_RULER_ARCHIVE = [
  },
  {
   "id": "R07",
-  "img": "./assets/drafting/R07.jpg",
+  "img": "../../public/assets/drafting/R07.jpg",
   "title": "LeoCAD Drawing table with Drafting machine · 相关艺术家／机构见出处",
   "year": "见出处",
   "image": "图纸、画板、工具与工作台",
@@ -354,7 +354,7 @@ window.DRAFTING_RULER_ARCHIVE = [
  },
  {
   "id": "R08",
-  "img": "./assets/drafting/R08.jpg",
+  "img": "../../public/assets/drafting/R08.jpg",
   "title": "Drawing board, technical drawing Fortepan 183 · 相关艺术家／机构见出处",
   "year": "见出处",
   "image": "图纸、画板、工具与工作台",
@@ -363,7 +363,7 @@ window.DRAFTING_RULER_ARCHIVE = [
  },
  {
   "id": "R09",
-  "img": "./assets/drafting/R09.jpg",
+  "img": "../../public/assets/drafting/R09.jpg",
   "title": "Adjustable Cedar Board Drawing Board adjustment mechanism · 相关艺术家／机构见出处",
   "year": "见出处",
   "image": "图纸、画板、工具与工作台",
@@ -372,7 +372,7 @@ window.DRAFTING_RULER_ARCHIVE = [
  },
  {
   "id": "R10",
-  "img": "./assets/drafting/R10.jpg",
+  "img": "../../public/assets/drafting/R10.jpg",
   "title": "Adjustable Cedar Board Drawing Board front view · 相关艺术家／机构见出处",
   "year": "见出处",
   "image": "图纸、画板、工具与工作台",
@@ -381,7 +381,7 @@ window.DRAFTING_RULER_ARCHIVE = [
  },
  {
   "id": "R11",
-  "img": "./assets/drafting/R11.jpg",
+  "img": "../../public/assets/drafting/R11.jpg",
   "title": "Drawing board, designer Fortepan 6593 · 相关艺术家／机构见出处",
   "year": "见出处",
   "image": "图纸、画板、工具与工作台",
@@ -390,7 +390,7 @@ window.DRAFTING_RULER_ARCHIVE = [
  },
  {
   "id": "R12",
-  "img": "./assets/drafting/R12.jpg",
+  "img": "../../public/assets/drafting/R12.jpg",
   "title": "Drawing board, calipers, ruler Fortepan 75861 · 相关艺术家／机构见出处",
   "year": "见出处",
   "image": "图纸、画板、工具与工作台",
@@ -399,7 +399,7 @@ window.DRAFTING_RULER_ARCHIVE = [
  },
  {
   "id": "R13",
-  "img": "./assets/drafting/R13.jpg",
+  "img": "../../public/assets/drafting/R13.jpg",
   "title": "Drawing Board with Drafting Machine for Lego Minifigure · 相关艺术家／机构见出处",
   "year": "见出处",
   "image": "图纸、画板、工具与工作台",
@@ -408,7 +408,7 @@ window.DRAFTING_RULER_ARCHIVE = [
  },
  {
   "id": "R14",
-  "img": "./assets/drafting/R14.jpg",
+  "img": "../../public/assets/drafting/R14.jpg",
   "title": "Smd d018 working position of drawing board and t square · 相关艺术家／机构见出处",
   "year": "见出处",
   "image": "图纸、画板、工具与工作台",
@@ -417,7 +417,7 @@ window.DRAFTING_RULER_ARCHIVE = [
  },
  {
   "id": "R15",
-  "img": "./assets/drafting/W08.jpg",
+  "img": "../../public/assets/drafting/W08.jpg",
   "title": "绘图桌家具形制 · 家具史／行业资料",
   "year": "19世纪至今",
   "image": "桌面0–85°可调的专业绘图桌",
@@ -426,7 +426,7 @@ window.DRAFTING_RULER_ARCHIVE = [
  },
  {
   "id": "R16",
-  "img": "./assets/drafting/W09.jpg",
+  "img": "../../public/assets/drafting/W09.jpg",
   "title": "古董铸铁绘图桌（Hamilton／Frederick Post） · 美国工业家具",
   "year": "1940年代前后",
   "image": "铸铁底座＋可调木面＋手摇曲柄",
@@ -435,7 +435,7 @@ window.DRAFTING_RULER_ARCHIVE = [
  },
  {
   "id": "R17",
-  "img": "./assets/drafting/W10.jpg",
+  "img": "../../public/assets/drafting/W10.jpg",
   "title": "工程制图教室配置体系 · 中国制图教学体系",
   "year": "当代",
   "image": "教师演示台＋学生制图桌＋丁字尺绘图板成套配置",

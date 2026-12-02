@@ -972,7 +972,7 @@ body.pixel-mode * {
 /* 小窗口下桌面可滚动，保证全部条目可达 */
 .desktop {
   overflow: auto;
-  background: url("../../retro-desktop/wallpaper.jpg") center / cover no-repeat #3a6ea5;
+  background: url("../../public/retro-desktop/wallpaper.jpg") center / cover no-repeat #3a6ea5;
 }
 
 .desktop::-webkit-scrollbar {
@@ -2543,7 +2543,7 @@ body {
 }
 
 .desktop {
-  background: url("../../retro-desktop/wallpaper.jpg") center / cover no-repeat #333333;
+  background: url("../../public/retro-desktop/wallpaper.jpg") center / cover no-repeat #333333;
 }
 
 
@@ -2592,7 +2592,7 @@ body {
 .desktop {
   background-image:
     radial-gradient(circle, rgba(0,0,0,0.55) 0.8px, transparent 1.2px),
-    url("../../retro-desktop/wallpaper.jpg");
+    url("../../public/retro-desktop/wallpaper.jpg");
   background-size: 5px 5px, cover;
   background-position: 0 0, center;
 }
@@ -3918,7 +3918,7 @@ input[type="range"]::-moz-range-thumb {
 /* 自托管 Chicago（1990 经典 Macintosh 位图字体，公有领域复刻） */
 @font-face {
   font-family: "ChicagoFLF";
-  src: url("../../retro-desktop/fonts/ChicagoFLF.ttf") format("truetype");
+  src: url("../../public/retro-desktop/fonts/ChicagoFLF.ttf") format("truetype");
   font-weight: normal;
   font-style: normal;
   font-display: swap;

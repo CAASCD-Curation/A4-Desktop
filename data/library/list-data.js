@@ -15,7 +15,7 @@ window.LIST_DATA = [
         "tags": "书案、诗社、集体创作",
         "note": "书案承接书写与集体创作。\n桌面上的书写工具非常直观。",
         "category": "绘图桌",
-        "img": "./assets/reference-images/a-001.jpg",
+        "img": "../../public/assets/reference-images/a-001.jpg",
         "imgAlt": "《红楼梦》书封（作品参考配图）",
         "imgKind": "书封",
         "imgSource": "https://www.guoxuemeng.com/gushuji/459181.html"
@@ -29,7 +29,7 @@ window.LIST_DATA = [
         "tags": "阶层、观看、宴席、喜剧",
         "note": "餐桌成为城乡差异与贵族生活被观看、被表演的装置。",
         "category": "文学意象",
-        "img": "./assets/reference-images/a-001.jpg",
+        "img": "../../public/assets/reference-images/a-001.jpg",
         "imgAlt": "《红楼梦》书封（作品参考配图）",
         "imgKind": "书封",
         "imgSource": "https://www.guoxuemeng.com/gushuji/459181.html"
@@ -43,7 +43,7 @@ window.LIST_DATA = [
         "tags": "欲望、财富、消费、权力",
         "note": "桌面汇集交易、情色与家族权力，是晚明物质生活的切片。",
         "category": "文学意象",
-        "img": "./assets/reference-images/a-003.jpg",
+        "img": "../../public/assets/reference-images/a-003.jpg",
         "imgAlt": "《金瓶梅》书封（作品参考配图）",
         "imgKind": "书封",
         "imgSource": "https://www.jiemian.com/article/932430.html"
@@ -57,7 +57,7 @@ window.LIST_DATA = [
         "tags": "科举、身份跃迁、讽刺、礼制",
         "note": "一张饭桌重新安排社会座次，揭示功名制度对人的改写。",
         "category": "文学意象",
-        "img": "./assets/reference-images/a-004.png",
+        "img": "../../public/assets/reference-images/a-004.png",
         "imgAlt": "《儒林外史》书封（作品参考配图）",
         "imgKind": "书封",
         "imgSource": "https://baike.so.com/gallery/list?eid=5374411&ghid=first&pic_idx=1&sid=10566076"
@@ -71,7 +71,7 @@ window.LIST_DATA = [
         "tags": "乡土、赌博、屈辱、现代性",
         "note": "低矮桌面承载底层男性的短暂自尊、失败和互相伤害。",
         "category": "文学意象",
-        "img": "./assets/reference-images/a-005.jpg",
+        "img": "../../public/assets/reference-images/a-005.jpg",
         "imgAlt": "《阿Q正传》书封（作品参考配图）",
         "imgKind": "书封",
         "imgSource": "https://books.apple.com/tw/book/%E9%98%BFq%E6%AD%A3%E5%82%B3/id887371775"
@@ -85,7 +85,7 @@ window.LIST_DATA = [
         "tags": "祭祀、供桌、礼制",
         "note": "年终祭祀中供桌承载祭品与礼制秩序。\n画面直接出现祭祀供桌，仪式与权力关系清晰。",
         "category": "祭坛",
-        "img": "./assets/reference-images/a-006.jpg",
+        "img": "../../public/assets/reference-images/a-006.jpg",
         "imgAlt": "《祝福》书封（作品参考配图）",
         "imgKind": "书封",
         "imgSource": "https://www.runningls.com/product/10109653197555"
@@ -99,7 +99,7 @@ window.LIST_DATA = [
         "tags": "边地、日常、交流、乡愁",
         "note": "简朴桌面连接陌生人、消息与情感，是小镇公共生活的节点。",
         "category": "文学意象",
-        "img": "./assets/reference-images/a-007.jpg",
+        "img": "../../public/assets/reference-images/a-007.jpg",
         "imgAlt": "《边城》书封（作品参考配图）",
         "imgKind": "书封",
         "imgSource": "https://jinchang.chinagscourt.gov.cn/Wap/Show/99028"
@@ -113,7 +113,7 @@ window.LIST_DATA = [
         "tags": "劳动、男性群体、城市底层",
         "note": "共享饭桌既提供暂时的归属，也映照劳动者脆弱的互助关系。",
         "category": "文学意象",
-        "img": "./assets/reference-images/a-008.jpg",
+        "img": "../../public/assets/reference-images/a-008.jpg",
         "imgAlt": "《骆驼祥子》书封（作品参考配图）",
         "imgKind": "书封",
         "imgSource": "https://zhangye.chinagscourt.gov.cn/Show/98456"
@@ -127,7 +127,7 @@ window.LIST_DATA = [
         "tags": "茶馆、公共交往、方桌",
         "note": "方桌组织信息交换与社会观察。\n桌型与场景都直接。",
         "category": "餐桌",
-        "img": "./assets/reference-images/a-009.jpg",
+        "img": "../../public/assets/reference-images/a-009.jpg",
         "imgAlt": "《茶馆》书封（作品参考配图）",
         "imgKind": "书封",
         "imgSource": "https://wulolife.com/products/%E8%8C%B6%E9%A6%86-%E4%BD%9C%E8%80%85-%E8%80%81%E8%88%8D-%E5%87%BA%E7%89%88%E7%A4%BE-%E5%8D%97%E6%B5%B7%E5%87%BA%E7%89%88%E5%85%AC%E5%8F%B8-%E7%83%AD%E9%97%A8%E4%B8%AD%E5%9B%BD%E6%88%8F%E5%89%A7%E5%9B%BE%E4%B9%A6%E8%B1%86%E7%93%A3%E6%8E%92%E8%A1%8C%E7%89%88-no-1"
@@ -141,7 +141,7 @@ window.LIST_DATA = [
         "tags": "婚恋、知识分子、讽刺、社交",
         "note": "餐桌礼仪被转化为语言战场，显露身份焦虑与亲密关系的失衡。",
         "category": "文学意象",
-        "img": "./assets/reference-images/a-010.jpg",
+        "img": "../../public/assets/reference-images/a-010.jpg",
         "imgAlt": "《围城》书封（作品参考配图）",
         "imgKind": "书封",
         "imgSource": "https://lib.bbgu.edu.cn/info/1014/6147.htm"
@@ -155,7 +155,7 @@ window.LIST_DATA = [
         "tags": "空桌、家庭、衰败",
         "note": "家庭命运通过饭桌的逐渐空荡显现。\n桌面变化可直接视觉化。",
         "category": "废墟桌",
-        "img": "./assets/reference-images/a-011.jpg",
+        "img": "../../public/assets/reference-images/a-011.jpg",
         "imgAlt": "《活着》书封（作品参考配图）",
         "imgKind": "书封",
         "imgSource": "https://item.kongfz.com/book/69622852.html"
@@ -169,7 +169,7 @@ window.LIST_DATA = [
         "tags": "父爱、贫困、身体、消费",
         "note": "食物成为身体价值的替代物，桌面浓缩生存成本与亲情。",
         "category": "文学意象",
-        "img": "./assets/reference-images/a-012.jpg",
+        "img": "../../public/assets/reference-images/a-012.jpg",
         "imgAlt": "《许三观卖血记》书封（作品参考配图）",
         "imgKind": "书封",
         "imgSource": "https://www.hnjs.edu.cn/tsg/info/1422/4832.htm"
@@ -183,7 +183,7 @@ window.LIST_DATA = [
         "tags": "都市女性、日常、怀旧、邻里",
         "note": "桌面是私密家庭生活向弄堂公共空间溢出的界面。",
         "category": "文学意象",
-        "img": "./assets/reference-images/a-013.jpg",
+        "img": "../../public/assets/reference-images/a-013.jpg",
         "imgAlt": "《长恨歌》书封（作品参考配图）",
         "imgKind": "书封",
         "imgSource": "https://ku.artnchina.com/page/opus/literature/literature.html?id=b7ddc5db4f174f9f8858b2318d079320"
@@ -197,7 +197,7 @@ window.LIST_DATA = [
         "tags": "食物、民间、宗教世俗化、温情",
         "note": "斋桌消解神圣与世俗的界线，呈现轻盈而丰饶的生活伦理。",
         "category": "文学意象",
-        "img": "./assets/reference-images/a-014.webp",
+        "img": "../../public/assets/reference-images/a-014.webp",
         "imgAlt": "《受戒》书封（作品参考配图）",
         "imgKind": "书封",
         "imgSource": "https://www.books.com.tw/products/CN17902192"
@@ -211,7 +211,7 @@ window.LIST_DATA = [
         "tags": "离散、怀旧、阶层、迁徙",
         "note": "宴席保存旧大陆的礼制与记忆，同时暴露其不可挽回的消逝。",
         "category": "文学意象",
-        "img": "./assets/reference-images/a-015.jpg",
+        "img": "../../public/assets/reference-images/a-015.jpg",
         "imgAlt": "《台北人》书封（作品参考配图）",
         "imgKind": "书封",
         "imgSource": "https://wapbaike.baidu.com/tashuo/browse/content?id=65ce85314fa533d32f3eeb1c"
@@ -225,7 +225,7 @@ window.LIST_DATA = [
         "tags": "婚姻、家族、性别、凝视",
         "note": "餐桌是女性被评估、被安排，也借语言反击的微型剧场。",
         "category": "文学意象",
-        "img": "./assets/reference-images/a-016.jpg",
+        "img": "../../public/assets/reference-images/a-016.jpg",
         "imgAlt": "《倾城之恋》书封（作品参考配图）",
         "imgKind": "书封",
         "imgSource": "https://book.kongfz.com/1099256/9435007950/"
@@ -239,7 +239,7 @@ window.LIST_DATA = [
         "tags": "家庭压迫、沉默、都市、命运",
         "note": "看似平静的共餐场景积累难以说出的情感债务。",
         "category": "文学意象",
-        "img": "./assets/reference-images/a-017.jpg",
+        "img": "../../public/assets/reference-images/a-017.jpg",
         "imgAlt": "《半生缘》书封（作品参考配图）",
         "imgKind": "书封",
         "imgSource": "https://yuyi.com.sg/products/9787530218648?srsltid=AfmBOoprzjaaye4bPDrbwiiDW2msMidRKwvO3SxcFgKN7kURmeF_PBrq"
@@ -253,7 +253,7 @@ window.LIST_DATA = [
         "tags": "身体、写作、孤独、思辨",
         "note": "书桌不是效率工具，而是身体受限后重新通向世界的接口。",
         "category": "文学意象",
-        "img": "./assets/reference-images/a-018.jpg",
+        "img": "../../public/assets/reference-images/a-018.jpg",
         "imgAlt": "《务虚笔记》书封（作品参考配图）",
         "imgKind": "书封",
         "imgSource": "https://weidubook.com/products/sku010245"
@@ -267,7 +267,7 @@ window.LIST_DATA = [
         "tags": "女性写作、房间、经济独立、知识",
         "note": "桌面与房间共同构成女性拥有时间、收入与创作权的物质条件。",
         "category": "文学意象",
-        "img": "./assets/reference-images/a-019.jpg",
+        "img": "../../public/assets/reference-images/a-019.jpg",
         "imgAlt": "《一间自己的房间》书封（作品参考配图）",
         "imgKind": "书封",
         "imgSource": "https://product.suning.com/0071512627/12441128002.html"
@@ -281,7 +281,7 @@ window.LIST_DATA = [
         "tags": "家庭、晚餐、关系",
         "note": "晚餐把分散人物暂时组织成共同体。\n明确的晚餐桌场景。",
         "category": "餐桌",
-        "img": "./assets/reference-images/a-020.jpg",
+        "img": "../../public/assets/reference-images/a-020.jpg",
         "imgAlt": "《到灯塔去》书封（作品参考配图）",
         "imgKind": "书封",
         "imgSource": "https://book.kongfz.com/780488/7757332522/"
@@ -295,7 +295,7 @@ window.LIST_DATA = [
         "tags": "社交、战争创伤、伦敦、表演",
         "note": "精致桌面遮蔽阶层隔阂与战争后的精神裂缝。",
         "category": "文学意象",
-        "img": "./assets/reference-images/a-021.jpg",
+        "img": "../../public/assets/reference-images/a-021.jpg",
         "imgAlt": "《达洛维夫人》书封（作品参考配图）",
         "imgKind": "书封",
         "imgSource": "https://wulolife.com/en/products/%E8%BE%BE%E6%B4%9B%E7%BB%B4%E5%A4%AB%E4%BA%BA-%E4%BD%9C%E8%80%85-%E8%8B%B1%E5%9B%BD-%E5%BC%97%E5%90%89%E5%B0%BC%E4%BA%9A-%E4%BC%8D%E5%B0%94%E5%A4%AB-%E5%87%BA%E7%89%88%E7%A4%BE-%E5%8D%8E%E4%B8%AD%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%A6%E5%87%BA%E7%89%88%E7%A4%BE"
@@ -309,7 +309,7 @@ window.LIST_DATA = [
         "tags": "异化、家庭、羞耻、排斥",
         "note": "餐桌从家庭团聚的象征，变为“无法共处”的具体证据。",
         "category": "文学意象",
-        "img": "./assets/reference-images/a-022.jpg",
+        "img": "../../public/assets/reference-images/a-022.jpg",
         "imgAlt": "《变形记》书封（作品参考配图）",
         "imgKind": "书封",
         "imgSource": "https://book.kongfz.com/269228/8868189804/"
@@ -323,7 +323,7 @@ window.LIST_DATA = [
         "tags": "官僚、档案、权力、荒诞",
         "note": "桌面上的文件系统把人转化为可登记、可裁决的对象。",
         "category": "文学意象",
-        "img": "./assets/reference-images/a-023.jpg",
+        "img": "../../public/assets/reference-images/a-023.jpg",
         "imgAlt": "《审判》书封（作品参考配图）",
         "imgKind": "书封",
         "imgSource": "https://xinwen.bjd.com.cn/content/s668cae33e4b07fbcccad4832.html"
@@ -337,7 +337,7 @@ window.LIST_DATA = [
         "tags": "荒诞、感官、冷漠、现代城市",
         "note": "对餐桌细节的平静感知，反衬社会对“正常情感”的规训。",
         "category": "文学意象",
-        "img": "./assets/reference-images/a-024.jpg",
+        "img": "../../public/assets/reference-images/a-024.jpg",
         "imgAlt": "《局外人》书封（作品参考配图）",
         "imgKind": "书封",
         "imgSource": "https://books.apple.com/us/book/%E5%B1%80%E5%A4%96%E4%BA%BA/id1029384270"
@@ -351,7 +351,7 @@ window.LIST_DATA = [
         "tags": "空置、疫情、停摆",
         "note": "城市停摆通过无人餐厅显现。\n空桌场景直接。",
         "category": "废墟桌",
-        "img": "./assets/reference-images/a-025.jpg",
+        "img": "../../public/assets/reference-images/a-025.jpg",
         "imgAlt": "《鼠疫》书封（作品参考配图）",
         "imgKind": "书封",
         "imgSource": "https://book.kongfz.com/6699/5673319112/"
@@ -365,7 +365,7 @@ window.LIST_DATA = [
         "tags": "空椅、家族、消亡",
         "note": "空席位把家族消亡转为可见结构。\n长桌和空椅清晰。",
         "category": "废墟桌",
-        "img": "./assets/reference-images/a-026.jpg",
+        "img": "../../public/assets/reference-images/a-026.jpg",
         "imgAlt": "《百年孤独》书封（作品参考配图）",
         "imgKind": "书封",
         "imgSource": "https://www.bookschina.com/7554065.htm"
@@ -379,7 +379,7 @@ window.LIST_DATA = [
         "tags": "等待、爱情、书信、城市",
         "note": "小桌为漫长等待提供固定坐标，私人的时间在此被反复折叠。",
         "category": "文学意象",
-        "img": "./assets/reference-images/a-027.jpg",
+        "img": "../../public/assets/reference-images/a-027.jpg",
         "imgAlt": "《霍乱时期的爱情》书封（作品参考配图）",
         "imgKind": "书封",
         "imgSource": "https://ferrybooks.com/products/%E9%9C%8D%E4%B9%B1%E6%97%B6%E6%9C%9F%E7%9A%84%E7%88%B1%E6%83%85"
@@ -393,7 +393,7 @@ window.LIST_DATA = [
         "tags": "殖民、阶级、欲望、家庭",
         "note": "餐桌上的沉默揭露殖民社会内部的贫困、种族与情感裂隙。",
         "category": "文学意象",
-        "img": "./assets/reference-images/a-028.png",
+        "img": "../../public/assets/reference-images/a-028.png",
         "imgAlt": "《情人》书封（作品参考配图）",
         "imgKind": "书封",
         "imgSource": "https://amomentbooks.com/products/%E5%8A%A0%E6%8B%BF%E5%A4%A7-%E4%B8%AD%E6%96%87%E4%B9%A6%E5%BA%97-%E6%9D%9C%E6%8B%89%E6%96%AF-%E6%83%85%E4%BA%BA"
@@ -407,7 +407,7 @@ window.LIST_DATA = [
         "tags": "记忆、感官、时间、室内",
         "note": "小小茶桌触发非自主记忆，证明日常物可开启庞大的时间结构。",
         "category": "文学意象",
-        "img": "./assets/reference-images/a-029.jpg",
+        "img": "../../public/assets/reference-images/a-029.jpg",
         "imgAlt": "《追忆似水年华》书封（作品参考配图）",
         "imgKind": "书封",
         "imgSource": "https://www.thepaper.cn/newsDetail_forward_8993053"
@@ -421,7 +421,7 @@ window.LIST_DATA = [
         "tags": "都市日常、身体、意识流、都柏林",
         "note": "早餐桌是宏大史诗的低起点，将平凡生活提升为叙事中心。",
         "category": "文学意象",
-        "img": "./assets/reference-images/a-030.jpg",
+        "img": "../../public/assets/reference-images/a-030.jpg",
         "imgAlt": "《尤利西斯》书封（作品参考配图）",
         "imgKind": "书封",
         "imgSource": "https://book.kongfz.com/810477/7624921572/"
@@ -435,7 +435,7 @@ window.LIST_DATA = [
         "tags": "晚宴、生死、记忆",
         "note": "晚宴由热闹转入私人记忆与哀悼。\n宴席桌面具体可视。",
         "category": "餐桌",
-        "img": "./assets/reference-images/a-031.jpg",
+        "img": "../../public/assets/reference-images/a-031.jpg",
         "imgAlt": "《都柏林人》书封（作品参考配图）",
         "imgKind": "书封",
         "imgSource": "https://books.apple.com/us/book/%E9%83%BD%E6%9F%8F%E6%9E%97%E4%BA%BA/id1032840988"
@@ -449,7 +449,7 @@ window.LIST_DATA = [
         "tags": "消费、阶层、美国梦、幻象",
         "note": "桌面上的奢华被用来制造身份幻觉，也暴露财富无法换取归属。",
         "category": "文学意象",
-        "img": "./assets/reference-images/a-032.jpg",
+        "img": "../../public/assets/reference-images/a-032.jpg",
         "imgAlt": "《了不起的盖茨比》书封（作品参考配图）",
         "imgKind": "书封",
         "imgSource": "https://wulolife.com/en/products/%E4%BA%86%E4%B8%8D%E8%B5%B7%E7%9A%84%E7%9B%96%E8%8C%A8%E6%AF%94-%E7%B2%BE%E8%A3%85"
@@ -463,7 +463,7 @@ window.LIST_DATA = [
         "tags": "青少年、疏离、城市、表演",
         "note": "餐桌为少年提供观察成人世界的临时看台。",
         "category": "文学意象",
-        "img": "./assets/reference-images/a-033.jpg",
+        "img": "../../public/assets/reference-images/a-033.jpg",
         "imgAlt": "《麦田里的守望者》书封（作品参考配图）",
         "imgKind": "书封",
         "imgSource": "https://lib.zzjc.edu.cn/info/1035/1627.htm"
@@ -477,7 +477,7 @@ window.LIST_DATA = [
         "tags": "女性困境、消费、抑郁、规训",
         "note": "光鲜餐桌把“理想女性”的商品化脚本具象化。",
         "category": "文学意象",
-        "img": "./assets/reference-images/a-034.jpg",
+        "img": "../../public/assets/reference-images/a-034.jpg",
         "imgAlt": "《钟形罩》书封（作品参考配图）",
         "imgKind": "书封",
         "imgSource": "https://item.jd.com/10139256360091.html"
@@ -491,7 +491,7 @@ window.LIST_DATA = [
         "tags": "女性主义、再生产劳动、家务、日常",
         "note": "桌面是无偿劳动反复发生的场所，可连接性别化空间政治。",
         "category": "文学意象",
-        "img": "./assets/reference-images/a-035.jpg",
+        "img": "../../public/assets/reference-images/a-035.jpg",
         "imgAlt": "《第二性》书封（作品参考配图）",
         "imgKind": "书封",
         "imgSource": "https://motatabooks.com/products/%E7%AC%AC%E4%BA%8C%E6%80%A7"
@@ -505,7 +505,7 @@ window.LIST_DATA = [
         "tags": "婚姻、礼仪、阶级、俄罗斯",
         "note": "座次、目光与谈话使餐桌成为社会道德审判的现场。",
         "category": "文学意象",
-        "img": "./assets/reference-images/a-036.jpg",
+        "img": "../../public/assets/reference-images/a-036.jpg",
         "imgAlt": "《安娜·卡列尼娜》书封（作品参考配图）",
         "imgKind": "书封",
         "imgSource": "https://www.mybookone.com.hk/static/detail_w/YWxsLnNhbGVJZC4xMjM5ODgzNjE1MDYxNTM2NzY5.html"
@@ -519,7 +519,7 @@ window.LIST_DATA = [
         "tags": "家族、历史、共同体、战争",
         "note": "家宴的丰盛与战争的动荡形成对照，显示私人生活的脆弱。",
         "category": "文学意象",
-        "img": "./assets/reference-images/a-037.jpg",
+        "img": "../../public/assets/reference-images/a-037.jpg",
         "imgAlt": "《战争与和平》书封（作品参考配图）",
         "imgKind": "书封",
         "imgSource": "https://books.apple.com/us/book/%E6%88%98%E4%BA%89%E4%B8%8E%E5%92%8C%E5%B9%B3/id670127784"
@@ -533,7 +533,7 @@ window.LIST_DATA = [
         "tags": "贫困、罪责、都市、心理",
         "note": "桌面极度逼仄，成为人物思想、饥饿与道德崩塌的物理尺度。",
         "category": "文学意象",
-        "img": "./assets/reference-images/a-038.jpg",
+        "img": "../../public/assets/reference-images/a-038.jpg",
         "imgAlt": "《罪与罚》书封（作品参考配图）",
         "imgKind": "书封",
         "imgSource": "https://wenxuanbookstore.com/products/9787533955168"
@@ -547,7 +547,7 @@ window.LIST_DATA = [
         "tags": "魔幻、讽刺、权力、狂欢",
         "note": "宴席将现实秩序颠倒，让桌面成为荒诞政治的舞台。",
         "category": "文学意象",
-        "img": "./assets/reference-images/a-039.jpg",
+        "img": "../../public/assets/reference-images/a-039.jpg",
         "imgAlt": "《大师与玛格丽特》书封（作品参考配图）",
         "imgKind": "书封",
         "imgSource": "https://m.bookschina.com/8766133.htm"
@@ -561,7 +561,7 @@ window.LIST_DATA = [
         "tags": "阴谋、权力、毒药、戏剧",
         "note": "宴席桌将私人复仇公开化，最终成为权力系统自我毁灭的现场。",
         "category": "文学意象",
-        "img": "./assets/reference-images/a-040.webp",
+        "img": "../../public/assets/reference-images/a-040.webp",
         "imgAlt": "《哈姆雷特》书封（作品参考配图）",
         "imgKind": "书封",
         "imgSource": "https://tao.hooos.com/goods_NB6aBMbi5tGRxA6ZVkFxZRHRtB-d8ZBBDFpAVYRKKeun.html"
@@ -575,7 +575,7 @@ window.LIST_DATA = [
         "tags": "罪恶、幻觉、权力、失序",
         "note": "“空椅”破坏宴席秩序，使不可见的罪责占据桌面。",
         "category": "文学意象",
-        "img": "./assets/reference-images/a-041.jpg",
+        "img": "../../public/assets/reference-images/a-041.jpg",
         "imgAlt": "《麦克白》书封（作品参考配图）",
         "imgKind": "书封",
         "imgSource": "https://www.lifeweek.com.cn/h5/article/detail?artId=143139"
@@ -589,7 +589,7 @@ window.LIST_DATA = [
         "tags": "地图、分割、权力",
         "note": "国土通过桌面地图被观看与切分。\n桌案与地图行为直接。",
         "category": "绘图桌",
-        "img": "./assets/reference-images/a-042.jpg",
+        "img": "../../public/assets/reference-images/a-042.jpg",
         "imgAlt": "《李尔王》书封（作品参考配图）",
         "imgKind": "书封",
         "imgSource": "https://www.lifeweek.com.cn/h5/article/detail.do?artId=187784"
@@ -603,7 +603,7 @@ window.LIST_DATA = [
         "tags": "战争、礼仪、分配、男性共同体",
         "note": "分食的桌面秩序映照战利品与荣誉如何分配。",
         "category": "文学意象",
-        "img": "./assets/reference-images/a-043.png",
+        "img": "../../public/assets/reference-images/a-043.png",
         "imgAlt": "《伊利亚特》书封（作品参考配图）",
         "imgKind": "书封",
         "imgSource": "https://books.apple.com/us/book/%E4%BC%8A%E5%88%A9%E4%BA%9A%E7%89%B9/id1480661560"
@@ -617,7 +617,7 @@ window.LIST_DATA = [
         "tags": "家园、侵占、等待、性别权力",
         "note": "被持续消耗的家宴表现家园遭占据，也让“餐桌”成为政治领土。",
         "category": "文学意象",
-        "img": "./assets/reference-images/a-044.jpg",
+        "img": "../../public/assets/reference-images/a-044.jpg",
         "imgAlt": "《奥德赛》书封（作品参考配图）",
         "imgKind": "书封",
         "imgSource": "https://www.mybookone.com.hk/static/detail_w/YWxsLnNhbGVJZC4xMjQ1MzE4MDU1ODU0MTkwNTk0.html"
@@ -631,7 +631,7 @@ window.LIST_DATA = [
         "tags": "宗教、审判、救赎、象征",
         "note": "可作为桌面与宗教仪式、身体共享、道德秩序之间关系的延伸入口。",
         "category": "文学意象",
-        "img": "./assets/reference-images/a-045.jpg",
+        "img": "../../public/assets/reference-images/a-045.jpg",
         "imgAlt": "《神曲》书封（作品参考配图）",
         "imgKind": "书封",
         "imgSource": "https://product.suning.com/0070067633/10565855064.html"
@@ -645,7 +645,7 @@ window.LIST_DATA = [
         "tags": "仪式、背叛、共同体、图像母题",
         "note": "西方视觉文化中最具扩散力的桌面原型之一，适合连接绘画档案。",
         "category": "文学意象",
-        "img": "./assets/reference-images/a-046.jpg",
+        "img": "../../public/assets/reference-images/a-046.jpg",
         "imgAlt": "达·芬奇《最后的晚餐》，作为《圣经》最后的晚餐叙事的绘画参考。",
         "imgKind": "绘画场景参考",
         "imgSource": "https://lastatalenews.unimi.it/restauro-cenacolo-vinciano-milano-ricostruzione"
@@ -659,7 +659,7 @@ window.LIST_DATA = [
         "tags": "宫廷、季节、恋爱、物哀",
         "note": "低矮几案与书写、饮食、赠诗交织，呈现东亚室内空间的细腻秩序。",
         "category": "文学意象",
-        "img": "./assets/reference-images/a-047.png",
+        "img": "../../public/assets/reference-images/a-047.png",
         "imgAlt": "《源氏物语》书封（作品参考配图）",
         "imgKind": "书封",
         "imgSource": "https://books.apple.com/br/book/%E6%BA%90%E6%B0%8F%E7%89%A9%E8%AA%9E/id1086555869"
@@ -673,7 +673,7 @@ window.LIST_DATA = [
         "tags": "女性书写、清单、感官、宫廷",
         "note": "桌案是分类世界、记录趣味与建构自我观看方式的媒介。",
         "category": "文学意象",
-        "img": "./assets/reference-images/a-048.jpg",
+        "img": "../../public/assets/reference-images/a-048.jpg",
         "imgAlt": "《枕草子》书封（作品参考配图）",
         "imgKind": "书封",
         "imgSource": "https://pifa.bookuu.com/detail.php?id=31972857"
@@ -687,7 +687,7 @@ window.LIST_DATA = [
         "tags": "现代日本、知识分子、讽刺、观察",
         "note": "猫的视角让桌面成为审视人类虚荣、谈论与日常秩序的观察台。",
         "category": "文学意象",
-        "img": "./assets/reference-images/a-049.jpg",
+        "img": "../../public/assets/reference-images/a-049.jpg",
         "imgAlt": "《我是猫》书封（作品参考配图）",
         "imgKind": "书封",
         "imgSource": "https://www.thepaper.cn/newsDetail_forward_8807893"
@@ -701,7 +701,7 @@ window.LIST_DATA = [
         "tags": "哀伤、疗愈、独居、食物",
         "note": "餐桌是失亲者重建生活节奏的核心，连接烹饪、陪伴与自我修复。",
         "category": "文学意象",
-        "img": "./assets/reference-images/a-050.jpg",
+        "img": "../../public/assets/reference-images/a-050.jpg",
         "imgAlt": "《厨房》书封（作品参考配图）",
         "imgKind": "书封",
         "imgSource": "https://lotengbookstore.easy.co/products/260122037"
@@ -722,7 +722,7 @@ window.LIST_DATA = [
         "tags": "共食、仪式、长桌",
         "note": "长桌组织人物、餐具与戏剧性反应。\n餐桌形态与共同进餐一眼可辨。",
         "category": "餐桌",
-        "img": "./assets/records/503257af92a6612dc855.jpeg"
+        "img": "../../public/assets/records/503257af92a6612dc855.jpeg"
       },
       {
         "id": "B-002",
@@ -733,7 +733,7 @@ window.LIST_DATA = [
         "tags": "厨房、食物、日常",
         "note": "室内桌面承接准备食物的日常劳动。\n食物和桌面关系直接。",
         "category": "餐桌",
-        "img": "./assets/records/134c261dc34dfcde405f.jpeg"
+        "img": "../../public/assets/records/134c261dc34dfcde405f.jpeg"
       },
       {
         "id": "B-003",
@@ -744,7 +744,7 @@ window.LIST_DATA = [
         "tags": "倾斜／多视点／桌沿",
         "note": "篮子、苹果、瓶子、饼干盘与白布排列在桌上。遮挡物两侧的桌沿难以按单一视点接续，器物倾斜与布褶共同形成空间张力。 桌沿、遮挡与器物倾斜共同组织画面，多个局部之间的空间关系并不服从统一视点。 参考：Art Institute of Chicago学术作品目录：https://www.artic.edu/digital-publications/47/cezanne-paintings-and-watercolors-at-the-art-institute-of-chicago/351/cat-10-the-basket-of-apples-c-1893(https://www.artic.edu/digital-publications/47/cezanne-paintings-and-watercolors-at-the-art-institute-of-chicago/351/cat-10-the-basket-of-apples-c-1893)\n桌面不仅承托静物，也参与绘画空间的构成，可与立体主义静物和摄影拼贴并置观看。",
         "category": "经典艺术档案",
-        "img": "./retro-desktop/photos/art-004.jpg"
+        "img": "../../public/retro-desktop/photos/art-004.jpg"
       },
       {
         "id": "B-004",
@@ -755,7 +755,7 @@ window.LIST_DATA = [
         "tags": "平面化／花纹／空间合并",
         "note": "红色桌布和红色墙面有相近的植物纹样，水平面与垂直面在视觉上连续，水果、容器与人物仍提示室内活动。 桌布与墙面的色彩、花纹相互延续，家具边界在装饰图案中变得不明显。\n水平桌面与垂直墙面在画中形成连续平面，呈现色彩和纹样如何改变空间深度。",
         "category": "经典艺术档案",
-        "img": "./retro-desktop/photos/art-005.jpg"
+        "img": "../../public/retro-desktop/photos/art-005.jpg"
       },
       {
         "id": "B-005",
@@ -766,7 +766,7 @@ window.LIST_DATA = [
         "tags": "便携祭坛、供奉、仪式",
         "note": "书本／桌面尺度，可随身体移动",
         "category": "祭坛 / 餐桌",
-        "img": "./assets/records/33467e4a62936b1e4e6b.png"
+        "img": "../../public/assets/records/33467e4a62936b1e4e6b.png"
       },
       {
         "id": "B-006",
@@ -777,7 +777,7 @@ window.LIST_DATA = [
         "tags": "书写、研究、书桌",
         "note": "桌面组织阅读、书写与知识生产。\n工作姿态和桌面明确。",
         "category": "绘图桌",
-        "img": "./assets/records/a58599422a49446539e7.jpeg"
+        "img": "../../public/assets/records/a58599422a49446539e7.jpeg"
       },
       {
         "id": "B-007",
@@ -788,7 +788,7 @@ window.LIST_DATA = [
         "tags": "陈列／知识／身份",
         "note": "两名人物之间有两层木制陈列架，架上集中展示天文、测量、阅读和音乐相关器物，器物有明确层次与位置。知识通过可见的物件秩序展示。器物按层次排列，测量、音乐与阅读的线索与两位人物并置。 艺术史学者Susan Foister指出，器物的分层排列是：“具体而精确，而非随机”。（https://www.nationalgallery.org.uk/paintings/catalogues/foister-2024/the-ambassadors）(https://www.nationalgallery.org.uk/paintings/catalogues/foister-2024/the-ambassadors）)\n双层陈列架提供物件展示的平面，使知识器物及其位置成为观看内容。",
         "category": "经典艺术档案",
-        "img": "./retro-desktop/photos/art-008.jpg"
+        "img": "../../public/retro-desktop/photos/art-008.jpg"
       },
       {
         "id": "B-008",
@@ -799,7 +799,7 @@ window.LIST_DATA = [
         "tags": "拼贴／材质／图像与实物",
         "note": "椭圆画面结合绘画片段、印有藤编纹样的油布与实际绳框。藤编是印刷图像，油布和绳索才是实物材料。 印刷纹样、绘画片段和实物材料在同一椭圆构图中交错。\n作品连接桌边静物的图像线索与材料拼贴，呈现再现图像和真实材料之间的关系。",
         "category": "经典艺术档案",
-        "img": "./retro-desktop/photos/art-009.jpg"
+        "img": "../../public/retro-desktop/photos/art-009.jpg"
       },
       {
         "id": "B-009",
@@ -810,7 +810,7 @@ window.LIST_DATA = [
         "tags": "宴饮、座次、礼仪",
         "note": "宴饮场景展开社会关系与座次。\n宴饮画面直观。",
         "category": "祭坛 / 餐桌",
-        "img": "./assets/records/5d88339341be6bccf5eb.jpeg"
+        "img": "../../public/assets/records/5d88339341be6bccf5eb.jpeg"
       },
       {
         "id": "B-010",
@@ -821,7 +821,7 @@ window.LIST_DATA = [
         "tags": "对弈／围坐／规则",
         "note": "棋盘把参与者的观看和动作收束到共同平面。人物围绕棋盘观看和落子，案面提供共同操作平面，层叠屏风又构成观看空间。对弈活动与宫廷人物关系同时入画。 棋盘将参与者的目光与落子动作集中到同一平面。 共同棋盘上的落子与观看，可与改变桌形、重新制定玩法的互动作品并置。 参考：李松，故宫学术讲坛“形式的深意”：https://www.dpm.org.cn/learing_detail/251957.html(https://www.dpm.org.cn/learing_detail/251957.html)\n案面支撑共同操作，棋盘、人物和屏风共同构成对弈与观看的空间。",
         "category": "经典艺术档案",
-        "img": "./retro-desktop/photos/art-011.jpg"
+        "img": "../../public/retro-desktop/photos/art-011.jpg"
       },
       {
         "id": "B-011",
@@ -832,7 +832,7 @@ window.LIST_DATA = [
         "tags": "雅集、共食、文人",
         "note": "餐桌同时组织共食与文人交往。\n圆桌、食物、围坐人物清晰。",
         "category": "餐桌",
-        "img": "./assets/records/08a22ff61a8df249ac15.jpeg"
+        "img": "../../public/assets/records/08a22ff61a8df249ac15.jpeg"
       },
       {
         "id": "B-012",
@@ -843,7 +843,7 @@ window.LIST_DATA = [
         "tags": "餐桌、宗教、手势",
         "note": "餐桌把宗教叙事压缩为面对面的瞬间。\n桌体和进餐场景直接。",
         "category": "餐桌",
-        "img": "./assets/records/72629cff026a7176c883.jpeg"
+        "img": "../../public/assets/records/72629cff026a7176c883.jpeg"
       },
       {
         "id": "B-013",
@@ -854,7 +854,7 @@ window.LIST_DATA = [
         "tags": "放大／进入／桌下",
         "note": "放大的桌椅将普通家具变成可进入的装置，观者能走到桌下，身体与桌腿、椅背及台面之间的比例发生变化。 放大的尺寸改变人与家具的比例，桌下空间从日常空隙变为可以穿行的环境。\n桌子通过尺度变化成为身体可以进入的空间，台面、桌腿与观者之间的关系随之改变。",
         "category": "经典艺术档案",
-        "img": "./retro-desktop/photos/art-014.jpg"
+        "img": "../../public/retro-desktop/photos/art-014.jpg"
       },
       {
         "id": "B-014",
@@ -865,7 +865,7 @@ window.LIST_DATA = [
         "tags": "女性史、宴席、装置",
         "note": "以宴席桌重写女性历史。\n桌型与席位是作品核心。",
         "category": "餐桌",
-        "img": "./assets/records/ec1ade3df8895399a65f.jpeg"
+        "img": "../../public/assets/records/ec1ade3df8895399a65f.jpeg"
       },
       {
         "id": "B-015",
@@ -876,7 +876,7 @@ window.LIST_DATA = [
         "tags": "家庭、身份、摄影",
         "note": "同一餐桌承载亲密、冲突与身份变化。\n餐桌始终作为画面中心。",
         "category": "餐桌",
-        "img": "./assets/records/ef1fbafc24a0f84565e3.jpeg"
+        "img": "../../public/assets/records/ef1fbafc24a0f84565e3.jpeg"
       },
       {
         "id": "B-016",
@@ -887,7 +887,7 @@ window.LIST_DATA = [
         "tags": "悬浮／循环／静物复活",
         "note": "果实在烛光周围环绕运动，盘子、桌布和桌面仍提示静物环境，稳定承托面与悬浮物之间形成异常关系。 静物环境中的果实被赋予运动状态，承托与悬浮形成并置。\n桌面保持稳定，器物却偏离通常的摆放方式，日常静物由此转为运动场景。适合讨论稳定承托面上的不稳定物体。归入超现实主义语境。",
         "category": "经典艺术档案",
-        "img": "./retro-desktop/photos/art-017.jpg"
+        "img": "../../public/retro-desktop/photos/art-017.jpg"
       },
       {
         "id": "B-017",
@@ -898,7 +898,7 @@ window.LIST_DATA = [
         "tags": "家庭、共食、代际",
         "note": "家庭关系在反复出现的团圆饭中展开。\n典型家庭餐桌，识别度高。",
         "category": "餐桌",
-        "img": "./assets/records/bd103f557779d685f8c7.jpeg"
+        "img": "../../public/assets/records/bd103f557779d685f8c7.jpeg"
       },
       {
         "id": "B-018",
@@ -909,7 +909,7 @@ window.LIST_DATA = [
         "tags": "共享、烹饪、参与",
         "note": "以免费供餐把展览转为共同进餐。\n真实发生的用餐桌面。",
         "category": "餐桌",
-        "img": "./assets/records/ddc1470350e9bb77fab5.jpeg"
+        "img": "../../public/assets/records/ddc1470350e9bb77fab5.jpeg"
       },
       {
         "id": "B-019",
@@ -920,7 +920,7 @@ window.LIST_DATA = [
         "tags": "操作台／工具／性别",
         "note": "录像借用烹饪示范形式，Rosler命名厨房工具并以偏离正常用途的动作展示，操作台、工具与身体组成语言表演。 工具名称与身体动作共同构成表演，熟悉的厨房操作被重新编排。 Rosler谈到这件作品时说：“当女人说话时，她说出了自身所受压迫的名称”。（https://www.museoreinasofia.es/en/collections/artwork/semiotics-kitchen/）(https://www.museoreinasofia.es/en/collections/artwork/semiotics-kitchen/）) 厨房工具按字母顺序逐一出现，命名与动作共同构成录像的结构。\n操作台连接器物、语言与身体动作，使厨房劳动的表达成为观看内容。",
         "category": "经典艺术档案",
-        "img": "./retro-desktop/photos/art-020.jpg"
+        "img": "../../public/retro-desktop/photos/art-020.jpg"
       },
       {
         "id": "B-020",
@@ -931,7 +931,7 @@ window.LIST_DATA = [
         "tags": "残余、冻结、餐后",
         "note": "把一次早餐后的桌面原样冻结并转立。\n真实桌面残余，最直观。",
         "category": "废墟桌",
-        "img": "./assets/records/faa5a6aee935fcfcc301.jpeg"
+        "img": "../../public/assets/records/faa5a6aee935fcfcc301.jpeg"
       },
       {
         "id": "B-021",
@@ -942,7 +942,7 @@ window.LIST_DATA = [
         "tags": "共餐、对话、参与",
         "note": "以共餐建立陌生人之间的交流。\n一对一餐桌关系非常直观。",
         "category": "餐桌",
-        "img": "./assets/records/555d374b2fce7636b3c3.jpeg"
+        "img": "../../public/assets/records/555d374b2fce7636b3c3.jpeg"
       },
       {
         "id": "B-022",
@@ -953,7 +953,7 @@ window.LIST_DATA = [
         "tags": "相对而坐／距离／社交",
         "note": "军官与女子坐在窗边交谈，前景军官的背面姿态和较大的体量与较远女子形成空间差异，桌边与酒杯标示社交场景。 桌边的交谈与人物体量差异共同呈现社交场景的空间关系。\n桌子与酒杯连接两位人物，围坐关系在画中与视点、距离共同组织观看。",
         "category": "经典艺术档案",
-        "img": "./retro-desktop/photos/art-023.jpg"
+        "img": "../../public/retro-desktop/photos/art-023.jpg"
       },
       {
         "id": "B-023",
@@ -964,7 +964,7 @@ window.LIST_DATA = [
         "tags": "建筑、图纸、模型",
         "note": "建筑思考通过桌面上的图纸和模型发生。\n绘图劳动与桌面关系直接。",
         "category": "绘图桌",
-        "img": "./assets/records/a9fe1851cbc92780b5d9.jpeg"
+        "img": "../../public/assets/records/a9fe1851cbc92780b5d9.jpeg"
       },
       {
         "id": "B-024",
@@ -975,7 +975,7 @@ window.LIST_DATA = [
         "tags": "重组／早餐／几何",
         "note": "以蓬皮杜1915年油画版为对象，早餐器物和文字被组织在几何化空间中，重叠形体使桌面需通过画面关系辨认。 早餐器物在几何化空间中重叠，日常题材与画面结构相互结合。 参考：蓬皮杜1915年作品档案：https://www.centrepompidou.fr/fr/ressources/oeuvre/cqpxgk(https://www.centrepompidou.fr/fr/ressources/oeuvre/cqpxgk)\n桌面通过形体关系被辨认，早餐场景呈现立体主义对器物和空间的组织方式。",
         "category": "经典艺术档案",
-        "img": "./retro-desktop/photos/art-025.jpg"
+        "img": "../../public/retro-desktop/photos/art-025.jpg"
       },
       {
         "id": "B-025",
@@ -986,7 +986,7 @@ window.LIST_DATA = [
         "tags": "夜间、吧台、孤独",
         "note": "吧台和座位组织陌生人的近距离疏离。\n餐饮台面与人物清晰。",
         "category": "餐桌",
-        "img": "./assets/records/791816ecd71a387e7b92.jpeg"
+        "img": "../../public/assets/records/791816ecd71a387e7b92.jpeg"
       },
       {
         "id": "B-026",
@@ -997,7 +997,7 @@ window.LIST_DATA = [
         "tags": "家庭、节庆、长桌",
         "note": "家庭在节庆餐桌上建立共同体形象。\n典型家庭宴席。",
         "category": "餐桌",
-        "img": "./assets/records/44d872843efad72f8f06.jpeg"
+        "img": "../../public/assets/records/44d872843efad72f8f06.jpeg"
       },
       {
         "id": "B-027",
@@ -1008,7 +1008,7 @@ window.LIST_DATA = [
         "tags": "桌与建筑／开孔／身体",
         "note": "作者先以不依赖图纸的方式建造亭体，再以家具尺度精确复制形状制作桌子，建筑和桌外形相同而方法不同。 相同形态分别以建筑和家具尺度出现，制作方法也在自发建造与精确复制之间变化。 Wexler在作品说明中写道：“两种形态相同，但尺度不同”。（https://www.allanwexlerstudio.com/projects/dining-building-matching-table）(https://www.allanwexlerstudio.com/projects/dining-building-matching-table）)\n桌子与亭体通过外形对应，连接家具尺度、建筑尺度及两种制作过程。",
         "category": "经典艺术档案",
-        "img": "./retro-desktop/photos/art-028.jpg"
+        "img": "../../public/retro-desktop/photos/art-028.jpg"
       },
       {
         "id": "B-028",
@@ -1019,7 +1019,7 @@ window.LIST_DATA = [
         "tags": "单人／公共餐饮／边界",
         "note": "一名女子在公共餐饮空间的单人桌旁就座，杯子、空椅及窗上灯光反射构成她周围的环境。 单人桌、杯子和空椅在公共室内划出独自就座的位置。 参考：Des Moines Art Center教育资料：https://desmoinesartcenter.org/wp-content/uploads/2022/04/cc-hopper.pdf(https://desmoinesartcenter.org/wp-content/uploads/2022/04/cc-hopper.pdf)\n小桌使公共餐饮空间出现个人使用的区域，呈现独处与周围环境的关系。",
         "category": "经典艺术档案",
-        "img": "./retro-desktop/photos/art-029.jpg"
+        "img": "../../public/retro-desktop/photos/art-029.jpg"
       },
       {
         "id": "B-029",
@@ -1030,7 +1030,7 @@ window.LIST_DATA = [
         "tags": "食物／身体替代／性别观看",
         "note": "煎蛋、烤肉串与桌面上的部件按特定位置排列，普通家具与食物组成带有身体指涉和性意味的观看对象。 食物与家具通过位置组合产生身体指涉。 评论者Sue Hubbard将它解读为：“一件批判女性被性商品化的作品”。（https://artlyst.com/two-fried-eggs-and-a-kebab-1992-sarah-lucas-significant-works-sue-hubbard/）(https://artlyst.com/two-fried-eggs-and-a-kebab-1992-sarah-lucas-significant-works-sue-hubbard/）)\n桌面成为身体替代物的排列空间，普通食物与器物由此进入性别观看的讨论。",
         "category": "经典艺术档案",
-        "img": "./retro-desktop/photos/art-030.jpg"
+        "img": "../../public/retro-desktop/photos/art-030.jpg"
       },
       {
         "id": "B-030",
@@ -1041,7 +1041,7 @@ window.LIST_DATA = [
         "tags": "长桌／支配／暴力",
         "note": "电影餐厅长桌承载进餐、命令、羞辱和服务，人物位置、发言及侍者动作共同呈现支配关系。 进餐、命令和服务发生在同一餐厅空间，人物行为呈现支配关系。\n长桌连接食物、席位与服务动作，电影通过桌边行为展开人物关系。",
         "category": "经典艺术档案",
-        "img": "./retro-desktop/photos/art-031.jpg"
+        "img": "../../public/retro-desktop/photos/art-031.jpg"
       },
       {
         "id": "B-031",
@@ -1052,7 +1052,7 @@ window.LIST_DATA = [
         "tags": "覆盖／照片转绘／桌面图像",
         "note": "可辨认的桌子形象与中央涂抹痕迹并置，桌面图像部分被覆盖，再现物体与笔触遮蔽同时可见。 可辨认的桌子与覆盖图像的笔触并置，再现和涂抹同时留在画面中。 参考：艺术家官网目录Table 1962 编号1：https://www.gerhard-richter.com/fr/exhibitions/gerhard-richter(https://www.gerhard-richter.com/fr/exhibitions/gerhard-richter)\n桌子作为图像对象经历描绘与遮蔽，呈现物体形象和绘画过程之间的关系。",
         "category": "经典艺术档案",
-        "img": "./retro-desktop/photos/art-032.jpg"
+        "img": "../../public/retro-desktop/photos/art-032.jpg"
       },
       {
         "id": "B-032",
@@ -1063,7 +1063,7 @@ window.LIST_DATA = [
         "tags": "异形／超现实／家具与雕塑",
         "note": "1933年石膏桌形雕塑结合不同桌腿、头、手与物件，属于超现实主义阶段，同时有家具委托和走廊摆放背景。 家具形态与身体部件在同一雕塑中结合。 Giacometti曾把作品称作：“一张用于走廊的桌子”。（https://www.centrepompidou.fr/en/ressources/oeuvre/aeyYHsY）(https://www.centrepompidou.fr/en/ressources/oeuvre/aeyYHsY）)\n桌子同时关联家具用途与雕塑观看，作品使两种形式在同一对象中相遇。",
         "category": "经典艺术档案",
-        "img": "./retro-desktop/photos/art-033.jpg"
+        "img": "../../public/retro-desktop/photos/art-033.jpg"
       },
       {
         "id": "B-033",
@@ -1074,7 +1074,7 @@ window.LIST_DATA = [
         "tags": "断裂、缝合、记忆",
         "note": "桌体像受伤的身体，承载暴力记忆。\n破损桌体直接可见。",
         "category": "废墟桌",
-        "img": "./assets/records/30273d2725460b083fbe.jpeg"
+        "img": "../../public/assets/records/30273d2725460b083fbe.jpeg"
       },
       {
         "id": "B-034",
@@ -1085,7 +1085,7 @@ window.LIST_DATA = [
         "tags": "倒置、棺椁、纪念",
         "note": "大量倒置桌体构成坟墓般的排列。\n桌与废墟／死亡意象直接。",
         "category": "废墟桌",
-        "img": "./assets/records/e32e70c5fb804645832e.jpeg"
+        "img": "../../public/assets/records/e32e70c5fb804645832e.jpeg"
       },
       {
         "id": "B-035",
@@ -1096,7 +1096,7 @@ window.LIST_DATA = [
         "tags": "改造、失用、破坏",
         "note": "桌子被改造到无法使用。\n物理形态明显失效。",
         "category": "废墟桌",
-        "img": "./assets/records/81a8b18af2034986cde1.jpeg"
+        "img": "../../public/assets/records/81a8b18af2034986cde1.jpeg"
       },
       {
         "id": "B-036",
@@ -1107,7 +1107,7 @@ window.LIST_DATA = [
         "tags": "负空间／铸造／桌下",
         "note": "石膏铸造桌子下方的空间，将原本容纳腿部或储物的空处变成可见实体，作品保留原桌位置留下的凹槽。 桌下的空处通过铸造变成实体，原本不可见的空间获得体积与表面。 Whiteread谈及桌下空间时说：“有时它只是空在那里，让你把腿放到下面”。（https://www.metmuseum.org/perspectives/immaterial-space-art）(https://www.metmuseum.org/perspectives/immaterial-space-art）)\n作品把注意力从桌面转向桌下，呈现家具与腿部活动空间的关系。",
         "category": "经典艺术档案",
-        "img": "./retro-desktop/photos/art-037.jpg"
+        "img": "../../public/retro-desktop/photos/art-037.jpg"
       },
       {
         "id": "B-037",
@@ -1118,7 +1118,7 @@ window.LIST_DATA = [
         "tags": "电线／厨房工具／危险",
         "note": "Home把厨房工具排列在工业桌上，电流、灯光和放大的声音改变器物感知，绷紧钢丝阻隔观者进入。 声音、电流和阻隔改变厨房器物的感知方式。 Artpace的展览文字指出，器物：“通过声音而变得具有威胁性”。（https://artpace.org/exhibitions/mona-hatoum/）(https://artpace.org/exhibitions/mona-hatoum/）)\n日常操作台被置于带有威胁感的环境中，器物的熟悉用途与装置条件形成张力。",
         "category": "经典艺术档案",
-        "img": "./retro-desktop/photos/art-038.jpg"
+        "img": "../../public/retro-desktop/photos/art-038.jpg"
       },
       {
         "id": "B-038",
@@ -1129,7 +1129,7 @@ window.LIST_DATA = [
         "tags": "拼接／游戏／协商",
         "note": "乒乓球桌被拼接扩大，中央池塘取代球网，观者可使用球和球拍，常规玩法与新形态不再完全匹配。 扩大的桌面与中央池塘改变了常规乒乓球活动的空间条件。 洛杉矶当代艺术博物馆的说明指出：“每组玩家必须发明新的规则和策略”。（https://www.moca.org/artworks/ping-pond-table-mesa-de-ping-pong-con-estanque）(https://www.moca.org/artworks/ping-pond-table-mesa-de-ping-pong-con-estanque）)\n共同操作的平面发生变化，玩家需要围绕新的形态调整规则与策略。",
         "category": "经典艺术档案",
-        "img": "./retro-desktop/photos/art-039.jpg"
+        "img": "../../public/retro-desktop/photos/art-039.jpg"
       },
       {
         "id": "B-039",
@@ -1140,7 +1140,7 @@ window.LIST_DATA = [
         "tags": "污迹、堆积、时间",
         "note": "污渍与材料沉积记录长期工作过程。\n残留物与桌面直接。",
         "category": "废墟桌",
-        "img": "./assets/records/4378611b1d443955f828.jpeg"
+        "img": "../../public/assets/records/4378611b1d443955f828.jpeg"
       },
       {
         "id": "B-040",
@@ -1151,7 +1151,7 @@ window.LIST_DATA = [
         "tags": "堆积／沙／短暂性",
         "note": "摄影呈现沙滩上桌子承托近似金字塔形的沙堆，桌腿和沙地使临时构造的环境清晰可见。 沙堆暂时在桌面上保持形状，摄影记录了这一临时构造。 大都会艺术博物馆将作品联系到：“我们所取得成就随时间而显露的脆弱性”。（https://www.metmuseum.org/art/collection/search/267140）(https://www.metmuseum.org/art/collection/search/267140）)\n桌面承托松散材料，连接短暂的形态、材料的脆弱性与摄影的保存方式。",
         "category": "经典艺术档案",
-        "img": "./retro-desktop/photos/art-041.jpg"
+        "img": "../../public/retro-desktop/photos/art-041.jpg"
       },
       {
         "id": "B-041",
@@ -1162,7 +1162,7 @@ window.LIST_DATA = [
         "tags": "办公室、废弃、纸张",
         "note": "桌面保留主体撤离后的运行痕迹。\n“人不在、痕迹仍在”非常直观。",
         "category": "废墟桌",
-        "img": "./assets/records/a5947a0b1ff89fb0e015.jpeg"
+        "img": "../../public/assets/records/a5947a0b1ff89fb0e015.jpeg"
       },
       {
         "id": "B-042",
@@ -1173,7 +1173,7 @@ window.LIST_DATA = [
         "tags": "颜色／菜单／日程",
         "note": "成组摄影与菜单按颜色组织每日食物，餐具、食物和文字形成序列，关联作者回应Paul Auster小说人物的行为规则。 食物、色彩和菜单按日程形成序列，生活行为与文学规则相互对应。 七幅照片与七份菜单把每日进餐组织成可比较的色彩序列。 参考：Perrotin作品档案：https://www.perrotin.com/fr/artists/Sophie_Calle/1/the-chromatic-diet/14386(https://www.perrotin.com/fr/artists/Sophie_Calle/1/the-chromatic-diet/14386)\n桌面上的食物编排把颜色和时间组织成可比较的图像。",
         "category": "经典艺术档案",
-        "img": "./retro-desktop/photos/art-043.jpg"
+        "img": "../../public/retro-desktop/photos/art-043.jpg"
       },
       {
         "id": "B-043",
@@ -1184,7 +1184,7 @@ window.LIST_DATA = [
         "tags": "圆桌／空席／纪念",
         "note": "石质圆桌与周围12个石凳位于特尔古日乌纪念建筑群，空着的围坐位置与整体纪念语境共同形成空间经验。 空着的圆桌与石凳构成可以围坐的结构，并与纪念建筑群相联系。 它属于纪念第一次世界大战死者的建筑群。 参考：UNESCO纪念建筑群说明：https://whc.unesco.org/en/list/1473/(https://whc.unesco.org/en/list/1473/)\n桌形结构在纪念语境中连接空席、围坐与沉思。",
         "category": "经典艺术档案",
-        "img": "./retro-desktop/photos/art-044.jpg"
+        "img": "../../public/retro-desktop/photos/art-044.jpg"
       },
       {
         "id": "B-044",
@@ -1195,7 +1195,7 @@ window.LIST_DATA = [
         "tags": "餐厅／合作／艺术生活",
         "note": "1972年影片记录艺术家餐厅FOOD的准备和餐饮活动，餐厅创办于1971年，工作台和就餐空间关联创作及劳动。 准备食物与餐饮服务成为艺术家协作的日常活动。 参考：MoMA影片档案：https://www.moma.org/collection/works/122018(https://www.moma.org/collection/works/122018)\n工作台与就餐区域连接制作、服务和共同用餐，呈现艺术实践中的餐饮劳动。",
         "category": "经典艺术档案",
-        "img": "./retro-desktop/photos/art-045.jpg"
+        "img": "../../public/retro-desktop/photos/art-045.jpg"
       },
       {
         "id": "B-045",
@@ -1206,7 +1206,7 @@ window.LIST_DATA = [
         "tags": "公共空间／共享／招待",
         "note": "2017年雅典广场的彩色帐篷提供共同用餐空间，合作机构制作食物，棚体形式参考巴基斯坦传统婚礼帐篷。 公共用餐把帐篷、食物和参与者联系起来，供餐也依赖合作机构的劳动。 学者Sevie Tsampalla从供餐分工出发提出：“它难以被解读为共同空间”。（https://tidsskrift.dk/passepartout/article/download/123384/170422）(https://tidsskrift.dk/passepartout/article/download/123384/170422）)\n共餐空间通过招待、食物制作和用餐组织形成，参与关系包含不同角色的分工。",
         "category": "经典艺术档案",
-        "img": "./retro-desktop/photos/art-046.jpg"
+        "img": "../../public/retro-desktop/photos/art-046.jpg"
       },
       {
         "id": "B-046",
@@ -1217,7 +1217,7 @@ window.LIST_DATA = [
         "tags": "网络／女性／电报",
         "note": "1979年项目邀请各地区女性举办晚宴，再以电报与地图联系分散聚会。 分散的晚宴通过电报与地图发生联系。 分散的女性晚宴与具名纪念餐位呈现两种以桌边位置连接参与者的方式。 参考：Suzanne Lacy项目档案：https://www.suzannelacy.com/international-dinner-party/(https://www.suzannelacy.com/international-dinner-party/)\n桌边聚会与通信手段共同构成跨地域的组织网络，连接各地参与者。",
         "category": "经典艺术档案",
-        "img": "./retro-desktop/photos/art-047.jpg"
+        "img": "../../public/retro-desktop/photos/art-047.jpg"
       },
       {
         "id": "B-047",
@@ -1228,7 +1228,7 @@ window.LIST_DATA = [
         "tags": "相对而坐／凝视／时间",
         "note": "2010年行为作品邀请观众与艺术家相对而坐、安静凝视。前两个月有桌子，最后一个月撤桌，只剩两把椅子。 对坐关系在有桌和撤桌两个阶段持续展开，家具配置随作品进程变化。 Abramović在采访中回忆：“最后一个月，我确实撤掉了桌子，只留下两把椅子”。（https://www.artmonthly.co.uk/magazine/site/article/marina-abramovic-interviewed-by-iwona-blazwick-september-2011）(https://www.artmonthly.co.uk/magazine/site/article/marina-abramovic-interviewed-by-iwona-blazwick-september-2011）)\n桌子设置初期的相对位置，撤桌后的两把椅子呈现另一种身体与观看关系。",
         "category": "经典艺术档案",
-        "img": "./retro-desktop/photos/art-048.jpg"
+        "img": "../../public/retro-desktop/photos/art-048.jpg"
       },
       {
         "id": "B-048",
@@ -1239,7 +1239,7 @@ window.LIST_DATA = [
         "tags": "工具选择／授权／暴力",
         "note": "观众可以从桌上72件物品中选择工具作用于静止的艺术家，指令规定许可条件。1974年事件与1974／1994摄影版须区分。 物品的选择与使用受到行为指令的许可，观众行动成为作品过程的一部分。 参考：MoMA摄影版档案：https://www.moma.org/collection/works/126441(https://www.moma.org/collection/works/126441)\n桌面集中陈列行动工具，物件、许可与观众选择共同构成参与条件。",
         "category": "经典艺术档案",
-        "img": "./retro-desktop/photos/art-049.jpg"
+        "img": "../../public/retro-desktop/photos/art-049.jpg"
       },
       {
         "id": "B-049",
@@ -1250,7 +1250,7 @@ window.LIST_DATA = [
         "tags": "连接／能量／装置",
         "note": "木桌上的蓄能器以线路连接地面黏土块，桌上与桌下器物形成能量主题的组合，采用1958–1985年木与黏土版本。 线路把桌上器物与地面材料连接为一个整体。 苏格兰国家美术馆的介绍指出：“能量是Beuys作品的中心主题之一”。（https://www.nationalgalleries.org/art-and-artists/93723）(https://www.nationalgalleries.org/art-and-artists/93723）)\n桌子组织自然材料、技术器物及其连接关系，形成围绕能量展开的艺术表达。",
         "category": "经典艺术档案",
-        "img": "./retro-desktop/photos/art-050.jpg"
+        "img": "../../public/retro-desktop/photos/art-050.jpg"
       },
       {
         "id": "B-050",
@@ -1261,7 +1261,7 @@ window.LIST_DATA = [
         "tags": "工作台、绘画、拼贴",
         "note": "艺术家的桌面被作为创作现场呈现。\n可见真实工作桌与材料。",
         "category": "绘图桌",
-        "img": "./assets/records/c375e8ddf83b6c0c3fe3.jpeg"
+        "img": "../../public/assets/records/c375e8ddf83b6c0c3fe3.jpeg"
       }
     ]
   },
@@ -1279,7 +1279,7 @@ window.LIST_DATA = [
         "tags": "外卖骑手 手机 车把手 工作界面",
         "note": "Uber Eats 骑手\n把“桌面”从固定平面扩大成移动工作界面。",
         "category": "社会素材",
-        "img": "./retro-desktop/photos/soc-004.jpg"
+        "img": "../../public/retro-desktop/photos/soc-004.jpg"
       },
       {
         "id": "C-002",
@@ -1290,7 +1290,7 @@ window.LIST_DATA = [
         "tags": "建筑工地 临时桌 木板 工人",
         "note": "Sebastião Salgado《Workers》\n不是“办公桌”，但木板、材料箱、临时搭台承担了桌面的功能。",
         "category": "社会素材",
-        "img": "./retro-desktop/photos/soc-005.jpg"
+        "img": "../../public/retro-desktop/photos/soc-005.jpg"
       },
       {
         "id": "C-003",
@@ -1301,7 +1301,7 @@ window.LIST_DATA = [
         "tags": "值班室 折叠床 病历 水杯",
         "note": "COVID-19 ICU护士工作站\n桌边休息——值班劳动中的“半工作状态”",
         "category": "社会素材",
-        "img": "./retro-desktop/photos/soc-006.jpg"
+        "img": "../../public/retro-desktop/photos/soc-006.jpg"
       },
       {
         "id": "C-004",
@@ -1312,7 +1312,7 @@ window.LIST_DATA = [
         "tags": "刻字、涂鸦、使用痕迹",
         "note": "学生在标准课桌上留下个体痕迹。\n画面直接是课桌表面。",
         "category": "课桌",
-        "img": "./retro-desktop/photos/soc-007.webp"
+        "img": "../../public/retro-desktop/photos/soc-007.webp"
       },
       {
         "id": "C-005",
@@ -1323,7 +1323,7 @@ window.LIST_DATA = [
         "tags": "高管办公室 空桌 一壶茶 一本书",
         "note": "Steve Jobs早期办公室\n普通人的桌面靠“物”证明自己，高管的桌面反而靠“无物”证明权力。",
         "category": "社会素材",
-        "img": "./retro-desktop/photos/soc-008.webp"
+        "img": "../../public/retro-desktop/photos/soc-008.webp"
       },
       {
         "id": "C-006",
@@ -1334,7 +1334,7 @@ window.LIST_DATA = [
         "tags": "共享办公 工位 房产中介",
         "note": "WeWork\n“数字佃农”在平台资本主义下的高强度多任务现场。",
         "category": "社会素材",
-        "img": "./retro-desktop/photos/soc-009.jpg"
+        "img": "../../public/retro-desktop/photos/soc-009.jpg"
       },
       {
         "id": "C-007",
@@ -1345,7 +1345,7 @@ window.LIST_DATA = [
         "tags": "个人物品 家人照片 零钱罐",
         "note": "台湾“佛系的士”车内摆满佛像、佛珠\n移动狭小空间内的精神寄托与家庭责任重压。",
         "category": "社会素材",
-        "img": "./retro-desktop/photos/soc-010.png"
+        "img": "../../public/retro-desktop/photos/soc-010.png"
       },
       {
         "id": "C-008",
@@ -1356,7 +1356,7 @@ window.LIST_DATA = [
         "tags": "流水线 工位 操作台 工人",
         "note": "Toyota Andon System\n泰勒主义“科学管理”对人的物化，桌面即“刑具”。",
         "category": "社会素材",
-        "img": "./retro-desktop/photos/soc-011.jpg"
+        "img": "../../public/retro-desktop/photos/soc-011.jpg"
       },
       {
         "id": "C-009",
@@ -1367,7 +1367,7 @@ window.LIST_DATA = [
         "tags": "窗口、文件、混乱",
         "note": "数字桌面复制并放大实体桌面的堆积。\n画面直观。",
         "category": "电脑桌面",
-        "img": "./assets/records/9223260225c403858c4b.png"
+        "img": "../../public/assets/records/9223260225c403858c4b.png"
       },
       {
         "id": "C-010",
@@ -1378,7 +1378,7 @@ window.LIST_DATA = [
         "tags": "协作、任务、远程办公",
         "note": "办公行为被平台界面持续延伸。\n直接展示电脑桌面工作。",
         "category": "电脑桌面",
-        "img": "./assets/records/260ae4f673092341caca.jpeg"
+        "img": "../../public/assets/records/260ae4f673092341caca.jpeg"
       },
       {
         "id": "C-011",
@@ -1389,7 +1389,7 @@ window.LIST_DATA = [
         "tags": "多屏、夜班、审核",
         "note": "劳动被压缩进多屏桌面。\n实物电脑桌与屏幕明确。",
         "category": "电脑桌面",
-        "img": "./assets/reference-images/c-011.jpg",
+        "img": "../../public/assets/reference-images/c-011.jpg",
         "imgAlt": "纪录片《The Cleaners》（2018）中的内容审核工作场景，作为该资料的相关配图。",
         "imgKind": "纪录片工作场景",
         "imgSource": "https://www.deutschlandfunkkultur.de/film-der-woche-the-cleaners-sie-putzen-das-internet-100.html"
@@ -1403,7 +1403,7 @@ window.LIST_DATA = [
         "tags": "云端 文件同步 网络断开 账号",
         "note": "Dropbox / Google Drive\n数字鸿沟的另一面：基础设施依赖带来的脆弱性。",
         "category": "社会素材",
-        "img": "./retro-desktop/photos/soc-016.jpg"
+        "img": "../../public/retro-desktop/photos/soc-016.jpg"
       },
       {
         "id": "C-013",
@@ -1414,7 +1414,7 @@ window.LIST_DATA = [
         "tags": "移动端、窗口、通知",
         "note": "桌面从电脑迁移到掌上界面。\n界面非常直观。",
         "category": "电脑桌面",
-        "img": "./assets/records/563d78d0966a93d7abd4.jpeg"
+        "img": "../../public/assets/records/563d78d0966a93d7abd4.jpeg"
       },
       {
         "id": "C-014",
@@ -1425,7 +1425,7 @@ window.LIST_DATA = [
         "tags": "居家客服 耳麦 双屏 孩子房门",
         "note": "阿里/京东云客服居家岗位报道\n服务业的情绪劳动被打包进家庭空间，下班只剩物理闭眼。",
         "category": "社会素材",
-        "img": "./retro-desktop/photos/soc-018.png"
+        "img": "../../public/retro-desktop/photos/soc-018.png"
       },
       {
         "id": "C-015",
@@ -1436,7 +1436,7 @@ window.LIST_DATA = [
         "tags": "摄像头、补光、弹幕",
         "note": "屏幕与实体设备共同构成直播工作桌。\n桌面设备链清楚。",
         "category": "电脑桌面",
-        "img": "./retro-desktop/photos/soc-019.webp"
+        "img": "../../public/retro-desktop/photos/soc-019.webp"
       },
       {
         "id": "C-016",
@@ -1447,7 +1447,7 @@ window.LIST_DATA = [
         "tags": "个人爱好用品",
         "note": "Labubu工位收藏\n“悦己消费”作为对抗职场PUA的最后精神堡垒。",
         "category": "社会素材",
-        "img": "./retro-desktop/photos/soc-021.jpg"
+        "img": "../../public/retro-desktop/photos/soc-021.jpg"
       },
       {
         "id": "C-017",
@@ -1458,7 +1458,7 @@ window.LIST_DATA = [
         "tags": "人体工学椅  廉价塑料凳",
         "note": "Herman Miller Aeron\n身体政治：企业对员工脊椎的“投资”等级即人的等级。",
         "category": "社会素材",
-        "img": "./retro-desktop/photos/soc-022.webp"
+        "img": "../../public/retro-desktop/photos/soc-022.webp"
       },
       {
         "id": "C-018",
@@ -1469,7 +1469,7 @@ window.LIST_DATA = [
         "tags": "logo笔记本 + 电脑 + 咖啡 + 工位",
         "note": "Moleskine\n凡勃仑效应”在办\n公场景的延伸，身\n份区隔的社交货币\n。",
         "category": "社会素材",
-        "img": "./retro-desktop/photos/soc-023.jpg"
+        "img": "../../public/retro-desktop/photos/soc-023.jpg"
       },
       {
         "id": "C-019",
@@ -1480,7 +1480,7 @@ window.LIST_DATA = [
         "tags": "养生 办公桌",
         "note": "Stanley Quencher\n风险社会下中产对\n猝死恐惧的“仪式\n性抵抗”。",
         "category": "社会素材",
-        "img": "./retro-desktop/photos/soc-024.jpg"
+        "img": "../../public/retro-desktop/photos/soc-024.jpg"
       },
       {
         "id": "C-020",
@@ -1491,7 +1491,7 @@ window.LIST_DATA = [
         "tags": "二手平台 企业礼物",
         "note": "公司文化的强制馈赠与消费符号的流通贬值。",
         "category": "社会素材",
-        "img": "./retro-desktop/photos/soc-025.jpg"
+        "img": "../../public/retro-desktop/photos/soc-025.jpg"
       },
       {
         "id": "C-021",
@@ -1502,7 +1502,7 @@ window.LIST_DATA = [
         "tags": "手冲壶 咖啡杯 键盘 笔记本",
         "note": "Starbucks第三空间\n职场鄙视链与“布尔迪厄”所说的趣味区隔。",
         "category": "社会素材",
-        "img": "./retro-desktop/photos/soc-026.png"
+        "img": "../../public/retro-desktop/photos/soc-026.png"
       },
       {
         "id": "C-022",
@@ -1513,7 +1513,7 @@ window.LIST_DATA = [
         "tags": "客制化 机械键盘 键帽 轴体",
         "note": "客制化键盘圈层/键帽团购\nZ世代用高昂小众爱好，对抗千篇一律的企业VI视觉系统。",
         "category": "社会素材",
-        "img": "./retro-desktop/photos/soc-027.jpg"
+        "img": "../../public/retro-desktop/photos/soc-027.jpg"
       },
       {
         "id": "C-023",
@@ -1524,7 +1524,7 @@ window.LIST_DATA = [
         "tags": "指纹打卡 工牌 水杯 晨会",
         "note": "制造业/连锁门店考勤机旁置物台\n桌面不是工作本身，而是进入劳动纪律前的‘安检口’。",
         "category": "社会素材",
-        "img": "./retro-desktop/photos/soc-029.png"
+        "img": "../../public/retro-desktop/photos/soc-029.png"
       },
       {
         "id": "C-024",
@@ -1535,7 +1535,7 @@ window.LIST_DATA = [
         "tags": "高隔断 低隔断 开放办公",
         "note": "Herman Miller Action Office\n企业管理哲学从“封闭专注”向“监控协作”的权力技术转向。",
         "category": "社会素材",
-        "img": "./retro-desktop/photos/soc-030.jpg"
+        "img": "../../public/retro-desktop/photos/soc-030.jpg"
       },
       {
         "id": "C-025",
@@ -1546,7 +1546,7 @@ window.LIST_DATA = [
         "tags": "空座、撤离、残留",
         "note": "主体退出后，日常运行痕迹仍留在桌面。\n现实照片即可直观呈现。",
         "category": "废墟桌",
-        "img": "./retro-desktop/photos/soc-031.webp"
+        "img": "../../public/retro-desktop/photos/soc-031.webp"
       },
       {
         "id": "C-026",
@@ -1557,7 +1557,7 @@ window.LIST_DATA = [
         "tags": "杯具、纸张、会后残余",
         "note": "会后残留构成一次集体活动的废墟。\n桌面残余具体。",
         "category": "废墟桌",
-        "img": "./assets/records/f3edd10132ff545e66c3.png"
+        "img": "../../public/assets/records/f3edd10132ff545e66c3.png"
       },
       {
         "id": "C-027",
@@ -1568,7 +1568,7 @@ window.LIST_DATA = [
         "tags": "最小化窗口 合本子 摆正键盘",
         "note": "开放式办公室‘老板巡视’动线\n被观看预期改变物的摆放，桌面成为顺从的界面。",
         "category": "社会素材",
-        "img": "./retro-desktop/photos/soc-033.png"
+        "img": "../../public/retro-desktop/photos/soc-033.png"
       },
       {
         "id": "C-028",
@@ -1579,7 +1579,7 @@ window.LIST_DATA = [
         "tags": "值班电话 登记簿 监控屏 保温杯",
         "note": "电力/医院值班室与写字楼门岗监控台\n‘不离线’的前数字与监控版本：人守在桌边等事故。",
         "category": "社会素材",
-        "img": "./retro-desktop/photos/soc-034.webp"
+        "img": "../../public/retro-desktop/photos/soc-034.webp"
       },
       {
         "id": "C-029",
@@ -1590,7 +1590,7 @@ window.LIST_DATA = [
         "tags": "家人照片 工位 异地 候鸟",
         "note": "Google员工/家庭办公桌\n“候鸟式家庭”的情感代偿，空间距离的物化体现。",
         "category": "社会素材",
-        "img": "./retro-desktop/photos/soc-036.jpg"
+        "img": "../../public/retro-desktop/photos/soc-036.jpg"
       },
       {
         "id": "C-030",
@@ -1601,7 +1601,7 @@ window.LIST_DATA = [
         "tags": "零食盒 拼单 下午茶 工位",
         "note": "办公室拼单/共享零食角\n原子化办公下仅存的“礼物经济”与人际黏合剂。",
         "category": "社会素材",
-        "img": "./retro-desktop/photos/soc-037.png"
+        "img": "../../public/retro-desktop/photos/soc-037.png"
       },
       {
         "id": "C-031",
@@ -1612,7 +1612,7 @@ window.LIST_DATA = [
         "tags": "便签 电脑边缘",
         "note": "3M Post-it\n桌面边缘的私人记忆",
         "category": "社会素材",
-        "img": "./retro-desktop/photos/soc-038.png"
+        "img": "../../public/retro-desktop/photos/soc-038.png"
       },
       {
         "id": "C-032",
@@ -1623,7 +1623,7 @@ window.LIST_DATA = [
         "tags": "灰尘、纸张、堆积",
         "note": "时间通过灰尘和物件堆积变得可见。\n视觉直接、非抽象。",
         "category": "废墟桌",
-        "img": "./assets/records/815fb18f8aabc8847f27.jpeg"
+        "img": "../../public/assets/records/815fb18f8aabc8847f27.jpeg"
       },
       {
         "id": "C-033",
@@ -1634,7 +1634,7 @@ window.LIST_DATA = [
         "tags": "毯子 抱枕 拖鞋 午睡",
         "note": "办公室午睡文化/工位软装\n在高流动性雇佣里，柔软物提供最低限度的可归属性。",
         "category": "社会素材",
-        "img": "./retro-desktop/photos/soc-040.webp"
+        "img": "../../public/retro-desktop/photos/soc-040.webp"
       },
       {
         "id": "C-034",
@@ -1645,7 +1645,7 @@ window.LIST_DATA = [
         "tags": "遗物、记忆、缺席",
         "note": "人物缺席后桌面成为遗留信息。\n物件与缺席关系直接。",
         "category": "废墟桌",
-        "img": "./assets/records/dbdc8d7cfbec0495f818.png"
+        "img": "../../public/assets/records/dbdc8d7cfbec0495f818.png"
       },
       {
         "id": "C-035",
@@ -1656,7 +1656,7 @@ window.LIST_DATA = [
         "tags": "容貌焦虑 化妆 补妆 职场凝视",
         "note": "女性职场着装/容貌管理讨论\n职场“容貌焦虑”与性别凝视下的身体维护时间成本。",
         "category": "社会素材",
-        "img": "./retro-desktop/photos/soc-043.jpg"
+        "img": "../../public/retro-desktop/photos/soc-043.jpg"
       },
       {
         "id": "C-036",
@@ -1667,7 +1667,7 @@ window.LIST_DATA = [
         "tags": "老花镜 大字号 放大镜 适老",
         "note": "银发再就业/大龄文职适老化\n数字界面默认年轻眼睛，老龄化劳动者自行加装补丁。",
         "category": "社会素材",
-        "img": "./retro-desktop/photos/soc-044.jpg"
+        "img": "../../public/retro-desktop/photos/soc-044.jpg"
       },
       {
         "id": "C-037",
@@ -1678,7 +1678,7 @@ window.LIST_DATA = [
         "tags": "吧唧 痛包 立牌 动漫周边",
         "note": "Anime / ita-bag / fandom desk\n“亚文化”对严肃职场秩序的戏谑与消解。",
         "category": "社会素材",
-        "img": "./retro-desktop/photos/soc-045.webp"
+        "img": "../../public/retro-desktop/photos/soc-045.webp"
       },
       {
         "id": "C-038",
@@ -1689,7 +1689,7 @@ window.LIST_DATA = [
         "tags": "红木 茶台 领导办公室 字画",
         "note": "中式老板办公室/单位大板台\n传统宗法等级文化与现代管理制度的碰撞。",
         "category": "社会素材",
-        "img": "./retro-desktop/photos/soc-046.png"
+        "img": "../../public/retro-desktop/photos/soc-046.png"
       },
       {
         "id": "C-039",
@@ -1700,7 +1700,7 @@ window.LIST_DATA = [
         "tags": "轮椅 升降桌 读屏 宽通道",
         "note": "无障碍办公改造/读屏软件工位\n‘标准人’假设暴露后，桌面成为制度修复现场。",
         "category": "社会素材",
-        "img": "./retro-desktop/photos/soc-047.webp"
+        "img": "../../public/retro-desktop/photos/soc-047.webp"
       },
       {
         "id": "C-040",
@@ -1711,7 +1711,7 @@ window.LIST_DATA = [
         "tags": "自习、占座、公共资源",
         "note": "学习桌面成为公共资源分配的现场。\n桌面、书本、座位关系清晰。",
         "category": "课桌",
-        "img": "./assets/records/1e5de8f3f505ca8486f6.jpeg"
+        "img": "../../public/assets/records/1e5de8f3f505ca8486f6.jpeg"
       },
       {
         "id": "C-041",
@@ -1722,7 +1722,7 @@ window.LIST_DATA = [
         "tags": "笔记本、Wi‑Fi、插座",
         "note": "实体餐桌临时转化为电脑办公桌。\n人物、电脑与桌面一眼可辨。",
         "category": "电脑桌面",
-        "img": "./assets/records/60a4c966f93c5f083bc9.png"
+        "img": "../../public/assets/records/60a4c966f93c5f083bc9.png"
       },
       {
         "id": "C-042",
@@ -1733,7 +1733,7 @@ window.LIST_DATA = [
         "tags": "核酸亭 改造 杂物 堆放",
         "note": "核酸亭再利用报道\n应急社会遗迹向日常空间的转型困境。",
         "category": "社会素材",
-        "img": "./retro-desktop/photos/soc-051.png"
+        "img": "../../public/retro-desktop/photos/soc-051.png"
       },
       {
         "id": "C-043",
@@ -1744,7 +1744,7 @@ window.LIST_DATA = [
         "tags": "高铁站 自助扫码 台面 取餐柜",
         "note": "自助出库机\n电商社会毛细血管末端的超负荷运转。",
         "category": "社会素材",
-        "img": "./retro-desktop/photos/soc-052.jpg"
+        "img": "../../public/retro-desktop/photos/soc-052.jpg"
       },
       {
         "id": "C-044",
@@ -1755,7 +1755,7 @@ window.LIST_DATA = [
         "tags": "城中村 既是饭桌也是书桌",
         "note": "深圳/广州城中村微型居住空间\n蜗居生活下“功能重叠”的空间贫困。",
         "category": "社会素材",
-        "img": "./retro-desktop/photos/soc-053.jpg"
+        "img": "../../public/retro-desktop/photos/soc-053.jpg"
       },
       {
         "id": "C-045",
@@ -1766,7 +1766,7 @@ window.LIST_DATA = [
         "tags": "临终关怀 床头桌 水杯 药瓶",
         "note": "安宁疗护病房场景\n生命末期尊严与社会支持系统的物象。",
         "category": "社会素材",
-        "img": "./retro-desktop/photos/soc-055.png"
+        "img": "../../public/retro-desktop/photos/soc-055.png"
       },
       {
         "id": "C-046",
@@ -1777,7 +1777,7 @@ window.LIST_DATA = [
         "tags": "法庭 话筒 无物 去人格化",
         "note": "现代司法制度/庭审席位布置\n法律威严对个体身份剥夺的象征性“去人格化”。",
         "category": "社会素材",
-        "img": "./retro-desktop/photos/soc-056.png"
+        "img": "../../public/retro-desktop/photos/soc-056.png"
       },
       {
         "id": "C-047",
@@ -1788,7 +1788,7 @@ window.LIST_DATA = [
         "tags": "遗物 旧照片 存折 钥匙 灰尘",
         "note": "遗物整理师/孤独死现场整理\n死亡之后，物品失去主人却继续审问亲属。",
         "category": "社会素材",
-        "img": "./retro-desktop/photos/soc-057.webp"
+        "img": "../../public/retro-desktop/photos/soc-057.webp"
       },
       {
         "id": "C-048",
@@ -1799,7 +1799,7 @@ window.LIST_DATA = [
         "tags": "方便面 蜡烛 安置点 课桌",
         "note": "地震/洪水安置点临时学校与登记桌\n突发社会风险下的临时秩序与底层韧性。",
         "category": "社会素材",
-        "img": "./retro-desktop/photos/soc-058.jpg"
+        "img": "../../public/retro-desktop/photos/soc-058.jpg"
       },
       {
         "id": "C-049",
@@ -1810,7 +1810,7 @@ window.LIST_DATA = [
         "tags": "准考证 身份证 桌面 手机袋 监考",
         "note": "高考/公务员考试考场桌面规范\n社会选拔机制（高考/考公）对个体命运的物理性“裁决”点。",
         "category": "社会素材",
-        "img": "./retro-desktop/photos/soc-059.jpg"
+        "img": "../../public/retro-desktop/photos/soc-059.jpg"
       },
       {
         "id": "C-050",
@@ -1821,7 +1821,7 @@ window.LIST_DATA = [
         "tags": "失物招领 丢失物品 城市流动",
         "note": "地铁/机场失物招领处\n城市流动人口中“被遗忘的身份”与断连者。",
         "category": "社会素材",
-        "img": "./retro-desktop/photos/soc-060.jpg"
+        "img": "../../public/retro-desktop/photos/soc-060.jpg"
       }
     ]
   },
@@ -1839,7 +1839,7 @@ window.LIST_DATA = [
         "tags": "文房、留白、木作、水平面",
         "note": "简洁大平面适合发展为“阅读／书写／陈列共用”的展台。",
         "category": "形式灵感",
-        "img": "./retro-desktop/photos/form-003.png"
+        "img": "../../public/retro-desktop/photos/form-003.png"
       },
       {
         "id": "D-002",
@@ -1850,7 +1850,7 @@ window.LIST_DATA = [
         "tags": "方桌、共食、座次",
         "note": "桌形直接规定围坐关系。\n餐桌原型明确。",
         "category": "餐桌",
-        "img": "./retro-desktop/photos/form-004.png"
+        "img": "../../public/retro-desktop/photos/form-004.png"
       },
       {
         "id": "D-003",
@@ -1861,7 +1861,7 @@ window.LIST_DATA = [
         "tags": "线性、展示、边界、东方家具",
         "note": "可用作网站横向时间轴或展厅周边陈列结构。",
         "category": "形式灵感",
-        "img": "./retro-desktop/photos/form-005.png"
+        "img": "../../public/retro-desktop/photos/form-005.png"
       },
       {
         "id": "D-004",
@@ -1872,7 +1872,7 @@ window.LIST_DATA = [
         "tags": "折叠、低坐、临时、亲密",
         "note": "提供“坐地使用”的身体尺度与临时性。",
         "category": "形式灵感",
-        "img": "./retro-desktop/photos/form-006.png"
+        "img": "../../public/retro-desktop/photos/form-006.png"
       },
       {
         "id": "D-005",
@@ -1883,7 +1883,7 @@ window.LIST_DATA = [
         "tags": "低桌、独食、席地",
         "note": "个体化进餐尺度清楚。\n饭桌功能与形态直接。",
         "category": "餐桌",
-        "img": "./retro-desktop/photos/form-007.png"
+        "img": "../../public/retro-desktop/photos/form-007.png"
       },
       {
         "id": "D-006",
@@ -1894,7 +1894,7 @@ window.LIST_DATA = [
         "tags": "书写、低坐、收纳、仪式",
         "note": "适合连接阅读、手写和案头工具的布局。",
         "category": "形式灵感",
-        "img": "./retro-desktop/photos/form-008.png"
+        "img": "../../public/retro-desktop/photos/form-008.png"
       },
       {
         "id": "D-007",
@@ -1905,7 +1905,7 @@ window.LIST_DATA = [
         "tags": "分层、食物、容器、节庆",
         "note": "可作为“逐层展开”信息架构的原型。",
         "category": "形式灵感",
-        "img": "./retro-desktop/photos/form-009.png"
+        "img": "../../public/retro-desktop/photos/form-009.png"
       },
       {
         "id": "D-008",
@@ -1916,7 +1916,7 @@ window.LIST_DATA = [
         "tags": "曲线、轻量、便携、食物",
         "note": "用柔和边界替代硬性网格，适合移动式展陈。",
         "category": "形式灵感",
-        "img": "./retro-desktop/photos/form-010.png"
+        "img": "../../public/retro-desktop/photos/form-010.png"
       },
       {
         "id": "D-009",
@@ -1927,7 +1927,7 @@ window.LIST_DATA = [
         "tags": "极简、劳动、折叠、日常",
         "note": "将“闲置状态”也纳入桌面的设计。",
         "category": "形式灵感",
-        "img": "./retro-desktop/photos/form-011.png"
+        "img": "../../public/retro-desktop/photos/form-011.png"
       },
       {
         "id": "D-010",
@@ -1938,7 +1938,7 @@ window.LIST_DATA = [
         "tags": "折叠、家庭、节省空间",
         "note": "桌面随人数与空间变化。\n明确属于餐桌设计。",
         "category": "餐桌",
-        "img": "./retro-desktop/photos/form-012.png"
+        "img": "../../public/retro-desktop/photos/form-012.png"
       },
       {
         "id": "D-011",
@@ -1949,7 +1949,7 @@ window.LIST_DATA = [
         "tags": "临时、施工、DIY、开放结构",
         "note": "最直接地展示桌面由“台面＋支撑”构成。",
         "category": "形式灵感",
-        "img": "./retro-desktop/photos/form-013.png"
+        "img": "../../public/retro-desktop/photos/form-013.png"
       },
       {
         "id": "D-012",
@@ -1960,7 +1960,7 @@ window.LIST_DATA = [
         "tags": "制作、劳动、工具、痕迹",
         "note": "适合强调桌面不是成品展示台，而是生产现场。",
         "category": "形式灵感",
-        "img": "./retro-desktop/photos/form-014.png"
+        "img": "../../public/retro-desktop/photos/form-014.png"
       },
       {
         "id": "D-013",
@@ -1971,7 +1971,7 @@ window.LIST_DATA = [
         "tags": "课桌、排布、规训",
         "note": "固定朝向与间距组织教学和监视。\n最直接的课桌原型。",
         "category": "课桌",
-        "img": "./retro-desktop/photos/form-015.png"
+        "img": "../../public/retro-desktop/photos/form-015.png"
       },
       {
         "id": "D-014",
@@ -1982,7 +1982,7 @@ window.LIST_DATA = [
         "tags": "倾斜、测绘、制图",
         "note": "倾斜桌面服务制图与测量。\n最直接的绘图桌原型。",
         "category": "绘图桌",
-        "img": "./retro-desktop/photos/form-016.png"
+        "img": "../../public/retro-desktop/photos/form-016.png"
       },
       {
         "id": "D-015",
@@ -1993,7 +1993,7 @@ window.LIST_DATA = [
         "tags": "嵌套、轻量、现代主义、移动",
         "note": "同一桌面以不同尺度互相收纳、随时拆分。",
         "category": "形式灵感",
-        "img": "./retro-desktop/photos/form-017.png"
+        "img": "../../public/retro-desktop/photos/form-017.png"
       },
       {
         "id": "D-016",
@@ -2004,7 +2004,7 @@ window.LIST_DATA = [
         "tags": "圆形、自然材料、模块、北欧",
         "note": "可拼合成更大平面，适合建立灵活的群组关系。",
         "category": "形式灵感",
-        "img": "./retro-desktop/photos/form-018.png"
+        "img": "../../public/retro-desktop/photos/form-018.png"
       },
       {
         "id": "D-017",
@@ -2015,7 +2015,7 @@ window.LIST_DATA = [
         "tags": "平台、节奏、陈列、轻盈",
         "note": "桌面可被理解为有节奏的“透气平面”。",
         "category": "形式灵感",
-        "img": "./retro-desktop/photos/form-019.png"
+        "img": "../../public/retro-desktop/photos/form-019.png"
       },
       {
         "id": "D-018",
@@ -2026,7 +2026,7 @@ window.LIST_DATA = [
         "tags": "轻量、客厅、边桌、工业",
         "note": "适合做低密度、可随手移动的展签平台。",
         "category": "形式灵感",
-        "img": "./retro-desktop/photos/form-020.png"
+        "img": "../../public/retro-desktop/photos/form-020.png"
       },
       {
         "id": "D-019",
@@ -2037,7 +2037,7 @@ window.LIST_DATA = [
         "tags": "透明、有机曲线、雕塑性、支撑",
         "note": "让桌下结构、人的腿部与地面都进入观看范围。",
         "category": "形式灵感",
-        "img": "./retro-desktop/photos/form-021.png"
+        "img": "../../public/retro-desktop/photos/form-021.png"
       },
       {
         "id": "D-020",
@@ -2048,7 +2048,7 @@ window.LIST_DATA = [
         "tags": "中心、流动、未来主义、聚集",
         "note": "消除桌腿对座位的限制，形成自由环绕的交流面。",
         "category": "形式灵感",
-        "img": "./retro-desktop/photos/form-022.png"
+        "img": "../../public/retro-desktop/photos/form-022.png"
       },
       {
         "id": "D-021",
@@ -2059,7 +2059,7 @@ window.LIST_DATA = [
         "tags": "结构、工程、力学、学校",
         "note": "将支撑逻辑外显，适合发展成视觉骨架。",
         "category": "形式灵感",
-        "img": "./retro-desktop/photos/form-023.png"
+        "img": "../../public/retro-desktop/photos/form-023.png"
       },
       {
         "id": "D-022",
@@ -2070,7 +2070,7 @@ window.LIST_DATA = [
         "tags": "节点、模块、收纳、系统",
         "note": "其节点语言可直接用于数据库关系图和展架。",
         "category": "形式灵感",
-        "img": "./retro-desktop/photos/form-024.png"
+        "img": "../../public/retro-desktop/photos/form-024.png"
       },
       {
         "id": "D-023",
@@ -2081,7 +2081,7 @@ window.LIST_DATA = [
         "tags": "线框、壁面、轻盈、收纳",
         "note": "将桌面物件延展至墙面，形成纵向信息场。",
         "category": "形式灵感",
-        "img": "./retro-desktop/photos/form-025.png"
+        "img": "../../public/retro-desktop/photos/form-025.png"
       },
       {
         "id": "D-024",
@@ -2092,7 +2092,7 @@ window.LIST_DATA = [
         "tags": "网格、理性、升级、秩序",
         "note": "适合建立可不断添加与替换内容的展陈机制。",
         "category": "形式灵感",
-        "img": "./retro-desktop/photos/form-026.png"
+        "img": "../../public/retro-desktop/photos/form-026.png"
       },
       {
         "id": "D-025",
@@ -2103,7 +2103,7 @@ window.LIST_DATA = [
         "tags": "圆角、塑料、模块、收纳",
         "note": "可把资料按“抽取—放回”的循环方式组织。",
         "category": "形式灵感",
-        "img": "./retro-desktop/photos/form-027.png"
+        "img": "../../public/retro-desktop/photos/form-027.png"
       },
       {
         "id": "D-026",
@@ -2114,7 +2114,7 @@ window.LIST_DATA = [
         "tags": "分类、工具、垂直面、办公",
         "note": "将原本杂乱的桌面物件变成一眼可读的界面。",
         "category": "形式灵感",
-        "img": "./retro-desktop/photos/form-028.png"
+        "img": "../../public/retro-desktop/photos/form-028.png"
       },
       {
         "id": "D-027",
@@ -2125,7 +2125,7 @@ window.LIST_DATA = [
         "tags": "移动、工作流、工具、模块",
         "note": "桌面外围可成为可移动的“功能卫星”。",
         "category": "形式灵感",
-        "img": "./retro-desktop/photos/form-029.png"
+        "img": "../../public/retro-desktop/photos/form-029.png"
       },
       {
         "id": "D-028",
@@ -2136,7 +2136,7 @@ window.LIST_DATA = [
         "tags": "开放、经济、DIY、可变",
         "note": "强调低门槛、持续生长的空间结构。",
         "category": "形式灵感",
-        "img": "./retro-desktop/photos/form-030.png"
+        "img": "../../public/retro-desktop/photos/form-030.png"
       },
       {
         "id": "D-029",
@@ -2147,7 +2147,7 @@ window.LIST_DATA = [
         "tags": "平价、标准化、消费、日常",
         "note": "可作为“人人拥有的桌面”的大众消费样本。",
         "category": "形式灵感",
-        "img": "./retro-desktop/photos/form-031.png"
+        "img": "../../public/retro-desktop/photos/form-031.png"
       },
       {
         "id": "D-030",
@@ -2158,7 +2158,7 @@ window.LIST_DATA = [
         "tags": "半透明、归档、日常、克制",
         "note": "适合发展“可见但不完全暴露”的档案系统。",
         "category": "形式灵感",
-        "img": "./retro-desktop/photos/form-032.png"
+        "img": "../../public/retro-desktop/photos/form-032.png"
       },
       {
         "id": "D-031",
@@ -2169,7 +2169,7 @@ window.LIST_DATA = [
         "tags": "挂置、网格、可变、工具",
         "note": "可让图像、标签、物件被观众自行重新排列。",
         "category": "形式灵感",
-        "img": "./retro-desktop/photos/form-033.png"
+        "img": "../../public/retro-desktop/photos/form-033.png"
       },
       {
         "id": "D-032",
@@ -2180,7 +2180,7 @@ window.LIST_DATA = [
         "tags": "低成本、纸材、临时、折叠",
         "note": "适合快闪展、工作坊及可回收的桌面模块。",
         "category": "形式灵感",
-        "img": "./retro-desktop/photos/form-034.png"
+        "img": "../../public/retro-desktop/photos/form-034.png"
       },
       {
         "id": "D-033",
@@ -2191,7 +2191,7 @@ window.LIST_DATA = [
         "tags": "拼接、游戏、参与、网格",
         "note": "可将每条词条设计为可被拼接、挪动的模块。",
         "category": "形式灵感",
-        "img": "./retro-desktop/photos/form-035.png"
+        "img": "../../public/retro-desktop/photos/form-035.png"
       },
       {
         "id": "D-034",
@@ -2202,7 +2202,7 @@ window.LIST_DATA = [
         "tags": "卫生、劳动、厨房、反光",
         "note": "以“准备”而非“展示”为桌面的核心功能。",
         "category": "形式灵感",
-        "img": "./retro-desktop/photos/form-036.png"
+        "img": "../../public/retro-desktop/photos/form-036.png"
       },
       {
         "id": "D-035",
@@ -2213,7 +2213,7 @@ window.LIST_DATA = [
         "tags": "服务、观看、手艺、线性",
         "note": "制作者与观看者隔着同一张桌面进行交流。",
         "category": "形式灵感",
-        "img": "./retro-desktop/photos/form-037.png"
+        "img": "../../public/retro-desktop/photos/form-037.png"
       },
       {
         "id": "D-036",
@@ -2224,7 +2224,7 @@ window.LIST_DATA = [
         "tags": "选择、流动、公共、供应",
         "note": "适合转化成“自助浏览”的档案陈列逻辑。",
         "category": "形式灵感",
-        "img": "./retro-desktop/photos/form-038.png"
+        "img": "../../public/retro-desktop/photos/form-038.png"
       },
       {
         "id": "D-037",
@@ -2235,7 +2235,7 @@ window.LIST_DATA = [
         "tags": "分类、剂量、档案、索引",
         "note": "体现将大量微小信息精确定位的桌面管理方式。",
         "category": "形式灵感",
-        "img": "./retro-desktop/photos/form-039.png"
+        "img": "../../public/retro-desktop/photos/form-039.png"
       },
       {
         "id": "D-038",
@@ -2246,7 +2246,7 @@ window.LIST_DATA = [
         "tags": "语言、索引、生产、网格",
         "note": "字词被物化为可抓取、排列与重组的桌面单位。",
         "category": "形式灵感",
-        "img": "./retro-desktop/photos/form-040.png"
+        "img": "../../public/retro-desktop/photos/form-040.png"
       },
       {
         "id": "D-039",
@@ -2257,7 +2257,7 @@ window.LIST_DATA = [
         "tags": "采样、自然史、分类、观看",
         "note": "适合发展为“平置、编号、逐格阅读”的展示方式。",
         "category": "形式灵感",
-        "img": "./retro-desktop/photos/form-041.png"
+        "img": "../../public/retro-desktop/photos/form-041.png"
       },
       {
         "id": "D-040",
@@ -2268,7 +2268,7 @@ window.LIST_DATA = [
         "tags": "色彩、比较、标准、材料",
         "note": "可将桌面上不同材料、情绪或议题转换为颜色编码。",
         "category": "形式灵感",
-        "img": "./retro-desktop/photos/form-042.png"
+        "img": "../../public/retro-desktop/photos/form-042.png"
       },
       {
         "id": "D-041",
@@ -2279,7 +2279,7 @@ window.LIST_DATA = [
         "tags": "蓝图、复制、测绘",
         "note": "绘图桌延伸为可复制的工程图像系统。\n图纸与制图台关系明确。",
         "category": "绘图桌",
-        "img": "./retro-desktop/photos/form-043.png"
+        "img": "../../public/retro-desktop/photos/form-043.png"
       },
       {
         "id": "D-042",
@@ -2290,7 +2290,7 @@ window.LIST_DATA = [
         "tags": "网格、尺度、坐标",
         "note": "网格帮助桌面将世界转译为比例和坐标。\n虽是工具，但与绘图行为直接相连。",
         "category": "绘图桌",
-        "img": "./retro-desktop/photos/form-044.png"
+        "img": "../../public/retro-desktop/photos/form-044.png"
       },
       {
         "id": "D-043",
@@ -2301,7 +2301,7 @@ window.LIST_DATA = [
         "tags": "流程、协作、状态、可视化",
         "note": "将资料库从静态存放转为可见的工作进度。",
         "category": "形式灵感",
-        "img": "./retro-desktop/photos/form-045.png"
+        "img": "../../public/retro-desktop/photos/form-045.png"
       },
       {
         "id": "D-044",
@@ -2312,7 +2312,7 @@ window.LIST_DATA = [
         "tags": "时间、信息、动态、公共",
         "note": "可将词条更新设计成有节奏的翻页或切换。",
         "category": "形式灵感",
-        "img": "./retro-desktop/photos/form-046.png"
+        "img": "../../public/retro-desktop/photos/form-046.png"
       },
       {
         "id": "D-045",
@@ -2323,7 +2323,7 @@ window.LIST_DATA = [
         "tags": "图标、导视、标准化、身体",
         "note": "可为桌面动作建立直观的标签图标，如拿取、书写、摆放。",
         "category": "形式灵感",
-        "img": "./retro-desktop/photos/form-047.png"
+        "img": "../../public/retro-desktop/photos/form-047.png"
       },
       {
         "id": "D-046",
@@ -2334,7 +2334,7 @@ window.LIST_DATA = [
         "tags": "版式、网格、秩序、信息",
         "note": "适用于网站、标签卡与展览导视的统一版式。",
         "category": "形式灵感",
-        "img": "./retro-desktop/photos/form-048.png"
+        "img": "../../public/retro-desktop/photos/form-048.png"
       },
       {
         "id": "D-047",
@@ -2345,7 +2345,7 @@ window.LIST_DATA = [
         "tags": "单元格、计算、界面",
         "note": "桌面被转化为可计算的信息网格。\n界面本身直观可见。",
         "category": "电脑桌面",
-        "img": "./retro-desktop/photos/form-049.png"
+        "img": "../../public/retro-desktop/photos/form-049.png"
       },
       {
         "id": "D-048",
@@ -2356,7 +2356,7 @@ window.LIST_DATA = [
         "tags": "图标、文件、桌面隐喻",
         "note": "文件和文件夹被组织为虚拟桌面。\n“桌面”隐喻非常直接。",
         "category": "电脑桌面",
-        "img": "./retro-desktop/photos/form-050.png"
+        "img": "../../public/retro-desktop/photos/form-050.png"
       },
       {
         "id": "D-049",
@@ -2367,7 +2367,7 @@ window.LIST_DATA = [
         "tags": "任务栏、窗口、回收站",
         "note": "开始菜单、任务栏与回收站构成大众化桌面范式。\n视觉识别度高。",
         "category": "电脑桌面",
-        "img": "./retro-desktop/photos/form-051.png"
+        "img": "../../public/retro-desktop/photos/form-051.png"
       },
       {
         "id": "D-050",
@@ -2378,7 +2378,7 @@ window.LIST_DATA = [
         "tags": "协作、无限画布、界面",
         "note": "工作桌面扩展为多人同时编辑的无限平面。\n数字工作台清晰。",
         "category": "电脑桌面",
-        "img": "./retro-desktop/photos/form-052.png"
+        "img": "../../public/retro-desktop/photos/form-052.png"
       }
     ]
   }

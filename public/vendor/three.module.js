@@ -45435,7 +45435,7 @@ class LoaderUtils {
 
 		const index = url.lastIndexOf( '/' );
 
-		if ( index === - 1 ) return './';
+		if ( index === - 1 ) return "../public/vendor/";
 
 		return url.slice( 0, index + 1 );
 

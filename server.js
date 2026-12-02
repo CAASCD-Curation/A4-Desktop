@@ -15,6 +15,7 @@ function argValue(name, fallback) {
 const port = parseInt(argValue('port', process.env.PORT || '7100'), 10);
 const host = argValue('host', process.env.HOST || '127.0.0.1');
 const root = __dirname;
+const legacyRoutes = JSON.parse(fs.readFileSync(path.join(root, 'data', 'page-routes.json'), 'utf8'));
 
 const MIME = {
   '.html': 'text/html; charset=utf-8',
@@ -41,13 +42,21 @@ const server = http.createServer((req, res) => {
   let urlPath;
   try { urlPath = decodeURIComponent(req.url.split('?')[0]); }
   catch { res.writeHead(400); res.end('Bad request'); return; }
+  const legacyTarget = legacyRoutes[urlPath.replace(/^\/+|\/+$/g, '')];
+  if (legacyTarget) {
+    const query = req.url.includes('?') ? req.url.slice(req.url.indexOf('?')) : '';
+    res.writeHead(302, { Location: '/' + legacyTarget + query }); res.end(); return;
+  }
   let file = path.resolve(root, '.' + urlPath);
   const relative = path.relative(root, file);
   if (relative === '..' || relative.startsWith('..' + path.sep) || path.isAbsolute(relative) || relative.split(path.sep).some(part => part.startsWith('.'))) {
     res.writeHead(403); res.end('Forbidden'); return;
   }
   fs.stat(file, (statError, stat) => {
-    if (statError) { res.writeHead(404); res.end('Not found'); return; }
+    if (statError) {
+      res.writeHead(404, { 'Content-Type': 'text/html; charset=utf-8' });
+      res.end(fs.readFileSync(path.join(root, '404.html'))); return;
+    }
     if (stat.isDirectory()) {
       if (!urlPath.endsWith('/')) {
         res.writeHead(302, { Location: urlPath + '/' }); res.end(); return;

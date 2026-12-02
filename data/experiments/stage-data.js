@@ -6,7 +6,7 @@ window.STAGE_ARCHIVE = {
    "year": "1974–1979",
    "tags": "设席／女性历史／纪念",
    "note": "巨大的三角桌安排39个具名餐位，地面999个名字扩大纪念范围，织物、陶瓷和研究资料共同构成女性历史装置。 具名餐位将纪念对象转化为桌边的具体位置，材料与名字共同构成历史叙述。 布鲁克林博物馆描述了：“39个精心制作的餐位被仔细安排在巨大的三角桌边”。（https://opencollection.brooklynmuseum.org/exhibitions/2675）(https://opencollection.brooklynmuseum.org/exhibitions/2675）)",
-   "img": "images/A014.jpg"
+   "img": "../../public/images/A014.jpg"
   },
   {
    "id": "A015",
@@ -14,7 +14,7 @@ window.STAGE_ARCHIVE = {
    "year": "1990",
    "tags": "固定桌面／亲密／角色",
    "note": "摄影系列在同一厨房桌和悬灯下展开，中心人物与伴侣、孩子、朋友或独处状态形成不同关系，作品还包括文字叙事。 固定的厨房桌与悬灯形成反复出现的场景，不同人物关系在其中展开。 布朗大学的展览介绍关注主人公的：“她的多种不同社会角色”。（https://bell.brown.edu/exhibition/carrie-mae-weems-kitchen-table-series）(https://bell.brown.edu/exhibition/carrie-mae-weems-kitchen-table-series）)",
-   "img": "images/A015.jpg"
+   "img": "../../public/images/A015.jpg"
   },
   {
    "id": "A027",
@@ -22,7 +22,7 @@ window.STAGE_ARCHIVE = {
    "year": "1981",
    "tags": "桌与建筑／开孔／身体",
    "note": "作者先以不依赖图纸的方式建造亭体，再以家具尺度精确复制形状制作桌子，建筑和桌外形相同而方法不同。 相同形态分别以建筑和家具尺度出现，制作方法也在自发建造与精确复制之间变化。 Wexler在作品说明中写道：“两种形态相同，但尺度不同”。（https://www.allanwexlerstudio.com/projects/dining-building-matching-table）(https://www.allanwexlerstudio.com/projects/dining-building-matching-table）)",
-   "img": "images/A027.jpg"
+   "img": "../../public/images/A027.jpg"
   },
   {
    "id": "A032",
@@ -30,7 +30,7 @@ window.STAGE_ARCHIVE = {
    "year": "1933",
    "tags": "异形／超现实／家具与雕塑",
    "note": "1933年石膏桌形雕塑结合不同桌腿、头、手与物件，属于超现实主义阶段，同时有家具委托和走廊摆放背景。 家具形态与身体部件在同一雕塑中结合。 Giacometti曾把作品称作：“一张用于走廊的桌子”。（https://www.centrepompidou.fr/en/ressources/oeuvre/aeyYHsY）(https://www.centrepompidou.fr/en/ressources/oeuvre/aeyYHsY）)",
-   "img": "images/A032.jpg"
+   "img": "../../public/images/A032.jpg"
   },
   {
    "id": "A036",
@@ -38,7 +38,7 @@ window.STAGE_ARCHIVE = {
    "year": "1995／1996",
    "tags": "负空间／铸造／桌下",
    "note": "石膏铸造桌子下方的空间，将原本容纳腿部或储物的空处变成可见实体，作品保留原桌位置留下的凹槽。 桌下的空处通过铸造变成实体，原本不可见的空间获得体积与表面。 Whiteread谈及桌下空间时说：“有时它只是空在那里，让你把腿放到下面”。（https://www.metmuseum.org/perspectives/immaterial-space-art）(https://www.metmuseum.org/perspectives/immaterial-space-art）)",
-   "img": "images/A036.jpg"
+   "img": "../../public/images/A036.jpg"
   },
   {
    "id": "A045",
@@ -46,7 +46,7 @@ window.STAGE_ARCHIVE = {
    "year": "2016—2017",
    "tags": "公共空间／共享／招待",
    "note": "2017年雅典广场的彩色帐篷提供共同用餐空间，合作机构制作食物，棚体形式参考巴基斯坦传统婚礼帐篷。 公共用餐把帐篷、食物和参与者联系起来，供餐也依赖合作机构的劳动。 学者Sevie Tsampalla从供餐分工出发提出：“它难以被解读为共同空间”。（https://tidsskrift.dk/passepartout/article/download/123384/170422）(https://tidsskrift.dk/passepartout/article/download/123384/170422）)",
-   "img": "images/A045.jpg"
+   "img": "../../public/images/A045.jpg"
   },
   {
    "id": "B001",
@@ -154,7 +154,7 @@ window.STAGE_ARCHIVE = {
    "year": "北宋",
    "tags": "雅集／茶事／服务",
    "note": "围坐人物、主案与备茶操作区构成雅集场景，交流与准备茶饮发生在不同位置，器物与服务过程同时可见。 围坐交流与备茶操作分别发生在主案和操作区。 主案的围坐交流与备茶区的操作、服务形成不同的活动位置。",
-   "img": "images/A011.jpg"
+   "img": "../../public/images/A011.jpg"
   },
   {
    "id": "A017",
@@ -162,7 +162,7 @@ window.STAGE_ARCHIVE = {
    "year": "1994",
    "tags": "家庭仪式／宣布／代际",
    "note": "影片反复以家庭晚餐作为宣布生活变化的场合，烹饪、就座、发言与离席共同构成父女关系的叙事过程。 反复出现的晚餐连接烹饪、就座与人物发言，成为家庭叙事的组成部分。",
-   "img": "images/A017.jpg"
+   "img": "../../public/images/A017.jpg"
   },
   {
    "id": "B004",
@@ -221,7 +221,7 @@ window.STAGE_ARCHIVE = {
    "year": "1495-1498年",
    "tags": "共享／仪式／长桌",
    "note": "画面表现基督宣布背叛事件时，门徒围绕同一长桌产生不同反应。餐具、手势与人物被集中在横向展开的共同空间中。 长桌将人物、手势与餐具连接在一起，进餐场景也成为群体反应展开的空间。",
-   "img": "images/A001.jpg"
+   "img": "../../public/images/A001.jpg"
   },
   {
    "id": "A002",
@@ -229,7 +229,7 @@ window.STAGE_ARCHIVE = {
    "year": "约1660",
    "tags": "操作／家务／厨房",
    "note": "桌边持续的倾倒动作和食物准备使劳动成为可见主题。女仆在桌边向容器倾倒牛奶，面包、篮子与陶器组成食物准备环境。动作集中在手、壶口与容器之间。 静止的器物围绕倾倒牛奶的动作排列，桌面连接食物、工具与家务劳动。 荷兰国立博物馆的馆藏介绍将这一瞬间描述为：“除了牛奶流动之外，其余一切都是静止的”。（https://www.rijksmuseum.nl/en/collection/object/The-Milkmaid--42dd0e658c2979aec8e144d2357c55c0）(https://www.rijksmuseum.nl/en/collection/object/The-Milkmaid--42dd0e658c2979aec8e144d2357c55c0）)",
-   "img": "images/A002.jpg"
+   "img": "../../public/images/A002.jpg"
   },
   {
    "id": "A003",
@@ -237,7 +237,7 @@ window.STAGE_ARCHIVE = {
    "year": "约1893",
    "tags": "倾斜／多视点／桌沿",
    "note": "篮子、苹果、瓶子、饼干盘与白布排列在桌上。遮挡物两侧的桌沿难以按单一视点接续，器物倾斜与布褶共同形成空间张力。 桌沿、遮挡与器物倾斜共同组织画面，多个局部之间的空间关系并不服从统一视点。 参考：Art Institute of Chicago学术作品目录：https://www.artic.edu/digital-publications/47/cezanne-paintings-and-watercolors-at-the-art-institute-of-chicago/351/cat-10-the-basket-of-apples-c-1893(https://www.artic.edu/digital-publications/47/cezanne-paintings-and-watercolors-at-the-art-institute-of-chicago/351/cat-10-the-basket-of-apples-c-1893)",
-   "img": "images/A003.jpg"
+   "img": "../../public/images/A003.jpg"
   },
   {
    "id": "A004",
@@ -245,7 +245,7 @@ window.STAGE_ARCHIVE = {
    "year": "1908",
    "tags": "平面化／花纹／空间合并",
    "note": "红色桌布和红色墙面有相近的植物纹样，水平面与垂直面在视觉上连续，水果、容器与人物仍提示室内活动。 桌布与墙面的色彩、花纹相互延续，家具边界在装饰图案中变得不明显。",
-   "img": "images/A004.jpg"
+   "img": "../../public/images/A004.jpg"
   },
   {
    "id": "A005",
@@ -253,7 +253,7 @@ window.STAGE_ARCHIVE = {
    "year": "1740",
    "tags": "家庭／祈祷／规训",
    "note": "母亲和孩子在餐前祈祷，桌边位置、食物和餐具标示家庭进餐情境，姿态与动作呈现人物关系。 餐前的祈祷把食物、姿态与家庭成员联系起来。 桌边的祈祷也呈现礼仪在家庭生活中的传递。",
-   "img": "images/A005.jpg"
+   "img": "../../public/images/A005.jpg"
   },
   {
    "id": "A006",
@@ -261,7 +261,7 @@ window.STAGE_ARCHIVE = {
    "year": "约1475",
    "tags": "阅读／书台／有序",
    "note": "圣杰罗姆坐在专用书台中阅读，书桌、搁板和抬高的平台嵌入较大的建筑室内，集中出独立的学习空间。 书台、搁板和平台围合出阅读的位置，使书桌与建筑空间相互嵌合。家具将阅读活动安置在独立空间中，使精神劳动获得可见的空间形式。",
-   "img": "images/A006.jpg"
+   "img": "../../public/images/A006.jpg"
   },
   {
    "id": "A007",
@@ -269,7 +269,7 @@ window.STAGE_ARCHIVE = {
    "year": "1533",
    "tags": "陈列／知识／身份",
    "note": "两名人物之间有两层木制陈列架，架上集中展示天文、测量、阅读和音乐相关器物，器物有明确层次与位置。知识通过可见的物件秩序展示。器物按层次排列，测量、音乐与阅读的线索与两位人物并置。 艺术史学者Susan Foister指出，器物的分层排列是：“具体而精确，而非随机”。（https://www.nationalgallery.org.uk/paintings/catalogues/foister-2024/the-ambassadors）(https://www.nationalgallery.org.uk/paintings/catalogues/foister-2024/the-ambassadors）)",
-   "img": "images/A007.jpg"
+   "img": "../../public/images/A007.jpg"
   },
   {
    "id": "A008",
@@ -277,7 +277,7 @@ window.STAGE_ARCHIVE = {
    "year": "1912",
    "tags": "拼贴／材质／图像与实物",
    "note": "椭圆画面结合绘画片段、印有藤编纹样的油布与实际绳框。藤编是印刷图像，油布和绳索才是实物材料。 印刷纹样、绘画片段和实物材料在同一椭圆构图中交错。",
-   "img": "images/A008.jpg"
+   "img": "../../public/images/A008.jpg"
   },
   {
    "id": "A009",
@@ -285,7 +285,7 @@ window.STAGE_ARCHIVE = {
    "year": "五代（摹本宋代）",
    "tags": "宴饮／观看／服务",
    "note": "手卷连续描写宴饮、表演与宾客活动，桌案、坐具和屏风连接并分隔场景。 桌案与屏风配合人物活动，连接宴饮、表演和招待的不同场景。宴饮器物与人物活动共同构成招待、表演和服务关系。 参考：故宫博物院作品说明：https://www.dpm.org.cn/collection/paint/228200.html(https://www.dpm.org.cn/collection/paint/228200.html)",
-   "img": "images/A009.jpg"
+   "img": "../../public/images/A009.jpg"
   },
   {
    "id": "A010",
@@ -293,7 +293,7 @@ window.STAGE_ARCHIVE = {
    "year": "五代",
    "tags": "对弈／围坐／规则",
    "note": "棋盘把参与者的观看和动作收束到共同平面。人物围绕棋盘观看和落子，案面提供共同操作平面，层叠屏风又构成观看空间。对弈活动与宫廷人物关系同时入画。 棋盘将参与者的目光与落子动作集中到同一平面。 共同棋盘上的落子与观看，可与改变桌形、重新制定玩法的互动作品并置。 参考：李松，故宫学术讲坛“形式的深意”：https://www.dpm.org.cn/learing_detail/251957.html(https://www.dpm.org.cn/learing_detail/251957.html)",
-   "img": "images/A010.jpg"
+   "img": "../../public/images/A010.jpg"
   },
   {
    "id": "A012",
@@ -301,7 +301,7 @@ window.STAGE_ARCHIVE = {
    "year": "1601",
    "tags": "共享／认出／桌沿",
    "note": "1601年伦敦版表现进餐中认出基督的瞬间，伸展手势与靠近桌沿的果篮增强画面向观者空间推进的效果。 伸展的手势与临近桌沿的果篮，使进餐事件向观者所在空间展开。 英国国家美术馆特别提到：“一个在桌沿危险地摇摇欲坠的果篮”。（https://www.nationalgallery.org.uk/paintings/michelangelo-merisi-da-caravaggio-the-supper-at-emmaus）(https://www.nationalgallery.org.uk/paintings/michelangelo-merisi-da-caravaggio-the-supper-at-emmaus）)",
-   "img": "images/A012.jpg"
+   "img": "../../public/images/A012.jpg"
   },
   {
    "id": "A013",
@@ -309,7 +309,7 @@ window.STAGE_ARCHIVE = {
    "year": "1994",
    "tags": "放大／进入／桌下",
    "note": "放大的桌椅将普通家具变成可进入的装置，观者能走到桌下，身体与桌腿、椅背及台面之间的比例发生变化。 放大的尺寸改变人与家具的比例，桌下空间从日常空隙变为可以穿行的环境。",
-   "img": "images/A013.jpg"
+   "img": "../../public/images/A013.jpg"
   },
   {
    "id": "A018",
@@ -317,7 +317,7 @@ window.STAGE_ARCHIVE = {
    "year": "1992",
    "tags": "免费／共享／参与",
    "note": "1992年艺术家把画廊变成供餐与交流场所，提供米饭与泰式咖喱，家具和食物需要参与者实际使用。 展览空间通过食物、家具和实际使用转变为供餐与交流的场所。 MoMA post的一篇评论转述Janet Kraynak的讨论，将赠予关系联系到：“相互义务的体系”。（https://post.moma.org/what-we-cannot-carry/）(https://post.moma.org/what-we-cannot-carry/）)",
-   "img": "images/A018.jpg"
+   "img": "../../public/images/A018.jpg"
   },
   {
    "id": "A019",
@@ -325,7 +325,7 @@ window.STAGE_ARCHIVE = {
    "year": "1975",
    "tags": "操作台／工具／性别",
    "note": "录像借用烹饪示范形式，Rosler命名厨房工具并以偏离正常用途的动作展示，操作台、工具与身体组成语言表演。 工具名称与身体动作共同构成表演，熟悉的厨房操作被重新编排。 Rosler谈到这件作品时说：“当女人说话时，她说出了自身所受压迫的名称”。（https://www.museoreinasofia.es/en/collections/artwork/semiotics-kitchen/）(https://www.museoreinasofia.es/en/collections/artwork/semiotics-kitchen/）) 厨房工具按字母顺序逐一出现，命名与动作共同构成录像的结构。",
-   "img": "images/A019.jpg"
+   "img": "../../public/images/A019.jpg"
   },
   {
    "id": "A021",
@@ -333,7 +333,7 @@ window.STAGE_ARCHIVE = {
    "year": "1997起",
    "tags": "一对一／邀请／对话",
    "note": "李明维邀请参与者与自己共进晚餐，面对面相处与交谈构成项目，各次实施的展示年不同于项目起始年。 共进晚餐为艺术家与参与者提供面对面交谈的时间和位置。",
-   "img": "images/A021.jpg"
+   "img": "../../public/images/A021.jpg"
   },
   {
    "id": "A022",
@@ -341,7 +341,7 @@ window.STAGE_ARCHIVE = {
    "year": "约1657–1658",
    "tags": "相对而坐／距离／社交",
    "note": "军官与女子坐在窗边交谈，前景军官的背面姿态和较大的体量与较远女子形成空间差异，桌边与酒杯标示社交场景。 桌边的交谈与人物体量差异共同呈现社交场景的空间关系。",
-   "img": "images/A022.jpg"
+   "img": "../../public/images/A022.jpg"
   },
   {
    "id": "A023",
@@ -349,7 +349,7 @@ window.STAGE_ARCHIVE = {
    "year": "1912年初",
    "tags": "碎片／文字／多视点",
    "note": "曲尺、瓶、杯、烟斗、乐谱及Stein名片的线索分布在椭圆构图中，小块切面和有限色彩使器物难以一次辨认。 器物与文字线索散布在切面之间，辨认过程需要在局部形状与整体构图之间移动。 MoMA的馆藏介绍以桌面物件作比：“像桌面上的物件一样”。（https://www.moma.org/collection/works/80280）(https://www.moma.org/collection/works/80280）)",
-   "img": "images/A023.jpg"
+   "img": "../../public/images/A023.jpg"
   },
   {
    "id": "A025",
@@ -357,7 +357,7 @@ window.STAGE_ARCHIVE = {
    "year": "1942",
    "tags": "吧台／共处／距离",
    "note": "顾客和店员被连续吧台、玻璃与灯光组织在同一夜间餐饮室内，人物接近但姿态与观看方向并未形成热烈交谈。 连续吧台把不同人物置于同一室内，而各自姿态和视线保留了距离。 Hopper在谈及画作时说：“无意识地，也许，我画的是一座大城市的孤独”。（https://archive.artic.edu/hopper/artwork/111628）(https://archive.artic.edu/hopper/artwork/111628）)",
-   "img": "images/A025.jpg"
+   "img": "../../public/images/A025.jpg"
   },
   {
    "id": "A026",
@@ -365,7 +365,7 @@ window.STAGE_ARCHIVE = {
    "year": "1943",
    "tags": "家庭理想／富足／宣传",
    "note": "家庭成员围绕节庆餐桌，长者把火鸡送到桌上，作品属于“四大自由”图像计划，把进餐表现为免于匮乏的理想形象。 家庭进餐被纳入“四大自由”的公共图像叙事。 参考：Norman Rockwell Museum作品导览：https://audiotour.nrm.org/freedom-from-want/(https://audiotour.nrm.org/freedom-from-want/)",
-   "img": "images/A026.jpg"
+   "img": "../../public/images/A026.jpg"
   },
   {
    "id": "A028",
@@ -373,7 +373,7 @@ window.STAGE_ARCHIVE = {
    "year": "1927",
    "tags": "单人／公共餐饮／边界",
    "note": "一名女子在公共餐饮空间的单人桌旁就座，杯子、空椅及窗上灯光反射构成她周围的环境。 单人桌、杯子和空椅在公共室内划出独自就座的位置。 参考：Des Moines Art Center教育资料：https://desmoinesartcenter.org/wp-content/uploads/2022/04/cc-hopper.pdf(https://desmoinesartcenter.org/wp-content/uploads/2022/04/cc-hopper.pdf)",
-   "img": "images/A028.jpg"
+   "img": "../../public/images/A028.jpg"
   },
   {
    "id": "A029",
@@ -381,7 +381,7 @@ window.STAGE_ARCHIVE = {
    "year": "1992",
    "tags": "食物／身体替代／性别观看",
    "note": "煎蛋、烤肉串与桌面上的部件按特定位置排列，普通家具与食物组成带有身体指涉和性意味的观看对象。 食物与家具通过位置组合产生身体指涉。 评论者Sue Hubbard将它解读为：“一件批判女性被性商品化的作品”。（https://artlyst.com/two-fried-eggs-and-a-kebab-1992-sarah-lucas-significant-works-sue-hubbard/）(https://artlyst.com/two-fried-eggs-and-a-kebab-1992-sarah-lucas-significant-works-sue-hubbard/）)",
-   "img": "images/A029.jpg"
+   "img": "../../public/images/A029.jpg"
   },
   {
    "id": "A030",
@@ -389,7 +389,7 @@ window.STAGE_ARCHIVE = {
    "year": "1989",
    "tags": "长桌／支配／暴力",
    "note": "电影餐厅长桌承载进餐、命令、羞辱和服务，人物位置、发言及侍者动作共同呈现支配关系。 进餐、命令和服务发生在同一餐厅空间，人物行为呈现支配关系。",
-   "img": "images/A030.jpg"
+   "img": "../../public/images/A030.jpg"
   },
   {
    "id": "A037",
@@ -397,7 +397,7 @@ window.STAGE_ARCHIVE = {
    "year": "1999",
    "tags": "电线／厨房工具／危险",
    "note": "Home把厨房工具排列在工业桌上，电流、灯光和放大的声音改变器物感知，绷紧钢丝阻隔观者进入。 声音、电流和阻隔改变厨房器物的感知方式。 Artpace的展览文字指出，器物：“通过声音而变得具有威胁性”。（https://artpace.org/exhibitions/mona-hatoum/）(https://artpace.org/exhibitions/mona-hatoum/）)",
-   "img": "images/A037.jpg"
+   "img": "../../public/images/A037.jpg"
   },
   {
    "id": "A038",
@@ -405,7 +405,7 @@ window.STAGE_ARCHIVE = {
    "year": "1998",
    "tags": "拼接／游戏／协商",
    "note": "乒乓球桌被拼接扩大，中央池塘取代球网，观者可使用球和球拍，常规玩法与新形态不再完全匹配。 扩大的桌面与中央池塘改变了常规乒乓球活动的空间条件。 洛杉矶当代艺术博物馆的说明指出：“每组玩家必须发明新的规则和策略”。（https://www.moca.org/artworks/ping-pond-table-mesa-de-ping-pong-con-estanque）(https://www.moca.org/artworks/ping-pond-table-mesa-de-ping-pong-con-estanque）)",
-   "img": "images/A038.jpg"
+   "img": "../../public/images/A038.jpg"
   },
   {
    "id": "A047",
@@ -413,7 +413,7 @@ window.STAGE_ARCHIVE = {
    "year": "2010",
    "tags": "相对而坐／凝视／时间",
    "note": "2010年行为作品邀请观众与艺术家相对而坐、安静凝视。前两个月有桌子，最后一个月撤桌，只剩两把椅子。 对坐关系在有桌和撤桌两个阶段持续展开，家具配置随作品进程变化。 Abramović在采访中回忆：“最后一个月，我确实撤掉了桌子，只留下两把椅子”。（https://www.artmonthly.co.uk/magazine/site/article/marina-abramovic-interviewed-by-iwona-blazwick-september-2011）(https://www.artmonthly.co.uk/magazine/site/article/marina-abramovic-interviewed-by-iwona-blazwick-september-2011）)",
-   "img": "images/A047.jpg"
+   "img": "../../public/images/A047.jpg"
   },
   {
    "id": "A049",
@@ -421,7 +421,7 @@ window.STAGE_ARCHIVE = {
    "year": "1958—1985",
    "tags": "连接／能量／装置",
    "note": "木桌上的蓄能器以线路连接地面黏土块，桌上与桌下器物形成能量主题的组合，采用1958–1985年木与黏土版本。 线路把桌上器物与地面材料连接为一个整体。 苏格兰国家美术馆的介绍指出：“能量是Beuys作品的中心主题之一”。（https://www.nationalgalleries.org/art-and-artists/93723）(https://www.nationalgalleries.org/art-and-artists/93723）)",
-   "img": "images/A049.jpg"
+   "img": "../../public/images/A049.jpg"
   },
   {
    "id": "A050",
@@ -429,7 +429,7 @@ window.STAGE_ARCHIVE = {
    "year": "1984",
    "tags": "摄影拼贴／多视点／时间",
    "note": "多张照片拼成同一书桌的图像，各局部角度、大小和边界并不完全统一，日常器物通过分段观看被重组。 分段拍摄的局部在拼贴中并置，使多个观看位置共同出现在一幅图像里。 参考：Lightroom展览指南：https://lightroom.uk/hockney-guide/(https://lightroom.uk/hockney-guide/)",
-   "img": "images/A050.jpg"
+   "img": "../../public/images/A050.jpg"
   },
   {
    "id": "B002",
@@ -661,7 +661,7 @@ window.STAGE_ARCHIVE = {
    "year": "2014—2020s",
    "tags": "外卖骑手 手机 车把手 工作界面",
    "note": "把“桌面”从固定平面扩大成移动工作界面。",
-   "img": "images/C001.jpg"
+   "img": "../../public/images/C001.jpg"
   },
   {
    "id": "C002",
@@ -669,7 +669,7 @@ window.STAGE_ARCHIVE = {
    "year": "1986—1992",
    "tags": "建筑工地 临时桌 木板 工人",
    "note": "不是“办公桌”，但木板、材料箱、临时搭台承担了桌面的功能。",
-   "img": "images/C002.jpg"
+   "img": "../../public/images/C002.jpg"
   },
   {
    "id": "C003",
@@ -677,7 +677,7 @@ window.STAGE_ARCHIVE = {
    "year": "2020",
    "tags": "值班床 + 桌 + 电脑 + 水杯 + 医疗文件",
    "note": "桌边休息——值班劳动中的“半工作状态”",
-   "img": "images/C003.jpg"
+   "img": "../../public/images/C003.jpg"
   },
   {
    "id": "C005",
@@ -685,7 +685,7 @@ window.STAGE_ARCHIVE = {
    "year": "1980s",
    "tags": "仅一壶茶／一本书",
    "note": "普通人的桌面靠“物”证明自己，高管的桌面反而靠“无物”证明权力。",
-   "img": "images/C005.jpg"
+   "img": "../../public/images/C005.jpg"
   },
   {
    "id": "C006",
@@ -693,7 +693,7 @@ window.STAGE_ARCHIVE = {
    "year": "2010",
    "tags": "共享办公 工位 房产中介",
    "note": "“数字佃农”在平台资本主义下的高强度多任务现场。",
-   "img": "images/C006.jpg"
+   "img": "../../public/images/C006.jpg"
   },
   {
    "id": "C007",
@@ -701,7 +701,7 @@ window.STAGE_ARCHIVE = {
    "year": "2010—2015",
    "tags": "个人物品 家人照片 零钱罐",
    "note": "移动狭小空间内的精神寄托与家庭责任重压。",
-   "img": "images/C007.jpg"
+   "img": "../../public/images/C007.jpg"
   },
   {
    "id": "C008",
@@ -709,7 +709,7 @@ window.STAGE_ARCHIVE = {
    "year": "1950 / 1966",
    "tags": "流水线 工位 操作台 工人",
    "note": "泰勒主义“科学管理”对人的物化，桌面即“刑具”。",
-   "img": "images/C008.jpg"
+   "img": "../../public/images/C008.jpg"
   },
   {
    "id": "C009",
@@ -717,7 +717,7 @@ window.STAGE_ARCHIVE = {
    "year": "1995",
    "tags": "软件 文件 回收站",
    "note": "实体桌面上的杂物，被迁移成屏幕里的文件、图标和窗口。",
-   "img": "images/C009.jpg"
+   "img": "../../public/images/C009.jpg"
   },
   {
    "id": "C010",
@@ -725,7 +725,7 @@ window.STAGE_ARCHIVE = {
    "year": "2015",
    "tags": "@所有人未读",
    "note": "传统桌面有下班时间，数字桌面没有。",
-   "img": "images/C010.jpg"
+   "img": "../../public/images/C010.jpg"
   },
   {
    "id": "C011",
@@ -733,7 +733,7 @@ window.STAGE_ARCHIVE = {
    "year": "2020",
    "tags": "书房变总裁办公室",
    "note": "后疫情时代“表演性劳作”与隐私边界的消解。",
-   "img": "images/C011.jpg"
+   "img": "../../public/images/C011.jpg"
   },
   {
    "id": "C012",
@@ -741,7 +741,7 @@ window.STAGE_ARCHIVE = {
    "year": "2007 / 2012",
    "tags": "笔记本 云端界面 文件同步 网络断开",
    "note": "数字鸿沟的另一面：基础设施依赖带来的脆弱性。",
-   "img": "images/C012.jpg"
+   "img": "../../public/images/C012.jpg"
   },
   {
    "id": "C013",
@@ -749,7 +749,7 @@ window.STAGE_ARCHIVE = {
    "year": "2012—2016",
    "tags": "左屏看剧／右屏回工作消息",
    "note": "注意力经济下“脑内多线程”的社会性内耗。",
-   "img": "images/C013.jpg"
+   "img": "../../public/images/C013.jpg"
   },
   {
    "id": "C014",
@@ -757,7 +757,7 @@ window.STAGE_ARCHIVE = {
    "year": "2011",
    "tags": "二维码 收银台 桌面 手机扫码 支付 台面",
    "note": "桌面上的物质减少",
-   "img": "images/C014.jpg"
+   "img": "../../public/images/C014.jpg"
   },
   {
    "id": "C015",
@@ -765,7 +765,7 @@ window.STAGE_ARCHIVE = {
    "year": "2011",
    "tags": "主播直播桌 面板 显示器",
    "note": "情感劳动”的具象化，微笑面具下的体力透支。",
-   "img": "images/C015.jpg"
+   "img": "../../public/images/C015.jpg"
   },
   {
    "id": "C016",
@@ -773,7 +773,7 @@ window.STAGE_ARCHIVE = {
    "year": "2015 / 2024",
    "tags": "个人爱好用品",
    "note": "“悦己消费”作为对抗职场PUA的最后精神堡垒。",
-   "img": "images/C016.jpg"
+   "img": "../../public/images/C016.jpg"
   },
   {
    "id": "C017",
@@ -781,7 +781,7 @@ window.STAGE_ARCHIVE = {
    "year": "1994",
    "tags": "人体工学椅 廉价塑料凳",
    "note": "身体政治：企业对员工脊椎的“投资”等级即人的等级。",
-   "img": "images/C017.jpg"
+   "img": "../../public/images/C017.jpg"
   },
   {
    "id": "C018",
@@ -789,7 +789,7 @@ window.STAGE_ARCHIVE = {
    "year": "2010s—2020s",
    "tags": "logo笔记本 + 电脑 + 咖啡 + 工位",
    "note": "凡勃仑效应”在办 公场景的延伸，身 份区隔的社交货币 。",
-   "img": "images/C018.jpg"
+   "img": "../../public/images/C018.jpg"
   },
   {
    "id": "C019",
@@ -797,7 +797,7 @@ window.STAGE_ARCHIVE = {
    "year": "2010s—2020s",
    "tags": "养生 办公桌",
    "note": "风险社会下中产对 猝死恐惧的“仪式 性抵抗”。",
-   "img": "images/C019.jpg"
+   "img": "../../public/images/C019.jpg"
   },
   {
    "id": "C020",
@@ -805,7 +805,7 @@ window.STAGE_ARCHIVE = {
    "year": "2010s—2020s",
    "tags": "二手平台 企业礼物",
    "note": "公司文化的强制馈赠与消费符号的流通贬值。",
-   "img": "images/C020.jpg"
+   "img": "../../public/images/C020.jpg"
   },
   {
    "id": "C021",
@@ -813,7 +813,7 @@ window.STAGE_ARCHIVE = {
    "year": "2010s",
    "tags": "手冲壶 咖啡杯 键盘 笔记本",
    "note": "职场鄙视链与“布尔迪厄”所说的趣味区隔。",
-   "img": "images/C021.jpg"
+   "img": "../../public/images/C021.jpg"
   },
   {
    "id": "C022",
@@ -821,7 +821,7 @@ window.STAGE_ARCHIVE = {
    "year": "2010s—2020s",
    "tags": "客制化",
    "note": "Z世代用高昂小众爱好，对抗千篇一律的企业VI视觉系统。",
-   "img": "images/C022.jpg"
+   "img": "../../public/images/C022.jpg"
   },
   {
    "id": "C024",
@@ -829,7 +829,7 @@ window.STAGE_ARCHIVE = {
    "year": "1960s",
    "tags": "从高隔断到低隔断",
    "note": "企业管理哲学从“封闭专注”向“监控协作”的权力技术转向。",
-   "img": "images/C024.jpg"
+   "img": "../../public/images/C024.jpg"
   },
   {
    "id": "C025",
@@ -844,7 +844,7 @@ window.STAGE_ARCHIVE = {
    "year": "2000s—2020s",
    "tags": "尤其异地务工者",
    "note": "“候鸟式家庭”的情感代偿，空间距离的物化体现。",
-   "img": "images/C029.jpg"
+   "img": "../../public/images/C029.jpg"
   },
   {
    "id": "C030",
@@ -852,7 +852,7 @@ window.STAGE_ARCHIVE = {
    "year": "2000s—2020s",
    "tags": "—",
    "note": "原子化办公下仅存的“礼物经济”与人际黏合剂。",
-   "img": "images/C030.jpg"
+   "img": "../../public/images/C030.jpg"
   },
   {
    "id": "C032",
@@ -860,7 +860,7 @@ window.STAGE_ARCHIVE = {
    "year": "2000s—2020s",
    "tags": "—",
    "note": "对“日复一日无意义感”的实体化堆积。",
-   "img": "images/C032.jpg"
+   "img": "../../public/images/C032.jpg"
   },
   {
    "id": "C033",
@@ -868,7 +868,7 @@ window.STAGE_ARCHIVE = {
    "year": "2000s—2020s",
    "tags": "打印纸 黑笔 键盘 文件夹",
    "note": "个体在生存压力与精神自由间的临界挣扎。",
-   "img": "images/C033.jpg"
+   "img": "../../public/images/C033.jpg"
   },
   {
    "id": "C036",
@@ -883,7 +883,7 @@ window.STAGE_ARCHIVE = {
    "year": "2020s",
    "tags": "挂满吧唧",
    "note": "“亚文化”对严肃职场秩序的戏谑与消解。",
-   "img": "images/C037.jpg"
+   "img": "../../public/images/C037.jpg"
   },
   {
    "id": "C038",
@@ -891,7 +891,7 @@ window.STAGE_ARCHIVE = {
    "year": "1980s—2000s",
    "tags": "—",
    "note": "传统宗法等级文化与现代管理制度的碰撞。",
-   "img": "images/C038.jpg"
+   "img": "../../public/images/C038.jpg"
   },
   {
    "id": "C039",
@@ -899,7 +899,7 @@ window.STAGE_ARCHIVE = {
    "year": "2020s",
    "tags": "—",
    "note": "母职惩罚在物理空间的显性化，以及隐性歧视的“关怀”。",
-   "img": "images/C039.jpg"
+   "img": "../../public/images/C039.jpg"
   },
   {
    "id": "C040",
@@ -907,7 +907,7 @@ window.STAGE_ARCHIVE = {
    "year": "2020s",
    "tags": "—",
    "note": "公共资源挤兑下的“公地悲剧”与大学生精致利己。",
-   "img": "images/C040.jpg"
+   "img": "../../public/images/C040.jpg"
   },
   {
    "id": "C041",
@@ -915,7 +915,7 @@ window.STAGE_ARCHIVE = {
    "year": "2002—2010",
    "tags": "—",
    "note": "“数字游民”背后的城市公共空间私有化与第三空间变质。",
-   "img": "images/C041.jpg"
+   "img": "../../public/images/C041.jpg"
   },
   {
    "id": "C042",
@@ -923,7 +923,7 @@ window.STAGE_ARCHIVE = {
    "year": "2020—2022",
    "tags": "堆满杂物",
    "note": "应急社会遗迹向日常空间的转型困境。",
-   "img": "images/C042.jpg"
+   "img": "../../public/images/C042.jpg"
   },
   {
    "id": "C043",
@@ -931,7 +931,7 @@ window.STAGE_ARCHIVE = {
    "year": "2010s—2020s",
    "tags": "高铁站 自助扫码 台面",
    "note": "电商社会毛细血管末端的超负荷运转。",
-   "img": "images/C043.jpg"
+   "img": "../../public/images/C043.jpg"
   },
   {
    "id": "C044",
@@ -939,7 +939,7 @@ window.STAGE_ARCHIVE = {
    "year": "2020s",
    "tags": "既是饭桌也是书桌",
    "note": "蜗居生活下“功能重叠”的空间贫困。",
-   "img": "images/C044.jpg"
+   "img": "../../public/images/C044.jpg"
   },
   {
    "id": "C045",
@@ -947,7 +947,7 @@ window.STAGE_ARCHIVE = {
    "year": "2020s",
    "tags": "水杯与药瓶",
    "note": "生命末期尊严与社会支持系统的物象。",
-   "img": "images/C045.jpg"
+   "img": "../../public/images/C045.jpg"
   },
   {
    "id": "C046",
@@ -955,7 +955,7 @@ window.STAGE_ARCHIVE = {
    "year": "现代司法制度 / 20世纪",
    "tags": "无任何物品／仅有话筒",
    "note": "法律威严对个体身份剥夺的象征性“去人格化”。",
-   "img": "images/C046.jpg"
+   "img": "../../public/images/C046.jpg"
   },
   {
    "id": "C047",
@@ -963,7 +963,7 @@ window.STAGE_ARCHIVE = {
    "year": "2010s—2020s",
    "tags": "虚拟礼物滚动",
    "note": "情感商品化与拜金主义对真实社交的异化。",
-   "img": "images/C047.jpg"
+   "img": "../../public/images/C047.jpg"
   },
   {
    "id": "C048",
@@ -971,7 +971,7 @@ window.STAGE_ARCHIVE = {
    "year": "2020s",
    "tags": "方便面+蜡烛",
    "note": "突发社会风险下的临时秩序与底层韧性。",
-   "img": "images/C048.jpg"
+   "img": "../../public/images/C048.jpg"
   },
   {
    "id": "C049",
@@ -979,7 +979,7 @@ window.STAGE_ARCHIVE = {
    "year": "2010s—2020s",
    "tags": "准考证 身份证 桌面 手机袋／监考人员",
    "note": "社会选拔机制（高考/考公）对个体命运的物理性“裁决”点。",
-   "img": "images/C049.jpg"
+   "img": "../../public/images/C049.jpg"
   },
   {
    "id": "D002",
@@ -1143,7 +1143,7 @@ window.STAGE_ARCHIVE = {
    "year": "2020s",
    "tags": "—",
    "note": "职场“容貌焦虑”与性别凝视下的身体维护时间成本。",
-   "img": "images/C035.jpg"
+   "img": "../../public/images/C035.jpg"
   },
   {
    "id": "D006",
@@ -1216,7 +1216,7 @@ window.STAGE_ARCHIVE = {
    "year": "2020s",
    "tags": "—",
    "note": "形式主义会议文化的物证：人走了，问题还在。",
-   "img": "images/C026.jpg"
+   "img": "../../public/images/C026.jpg"
   },
   {
    "id": "C050",
@@ -1224,7 +1224,7 @@ window.STAGE_ARCHIVE = {
    "year": "2020s",
    "tags": "丢失物品",
    "note": "城市流动人口中“被遗忘的身份”与断连者。",
-   "img": "images/C050.jpg"
+   "img": "../../public/images/C050.jpg"
   }
  ],
  "yanxu": [
@@ -1234,7 +1234,7 @@ window.STAGE_ARCHIVE = {
    "year": "1963",
    "tags": "悬浮／循环／静物复活",
    "note": "果实在烛光周围环绕运动，盘子、桌布和桌面仍提示静物环境，稳定承托面与悬浮物之间形成异常关系。 静物环境中的果实被赋予运动状态，承托与悬浮形成并置。",
-   "img": "images/A016.jpg"
+   "img": "../../public/images/A016.jpg"
   },
   {
    "id": "A020",
@@ -1242,7 +1242,7 @@ window.STAGE_ARCHIVE = {
    "year": "1960",
    "tags": "固定／翻转／早餐残余",
    "note": "早餐剩余的餐具、食物和烟蒂被固定在小椅子与木板组成的结构上，偶然、短暂的使用状态成为可展示组合。 早餐遗留物被粘合固定，短暂的使用状态转化为持续可见的组合。 Spoerri回忆作品的制作：“我把当天早晨碰巧还留在那里的早餐粘合起来”。（https://www.moma.org/collection/works/81430）(https://www.moma.org/collection/works/81430）) 组合被悬挂在墙面，进餐时的摆放关系转为面对观者的观看关系。",
-   "img": "images/A020.jpg"
+   "img": "../../public/images/A020.jpg"
   },
   {
    "id": "A024",
@@ -1250,7 +1250,7 @@ window.STAGE_ARCHIVE = {
    "year": "1915",
    "tags": "重组／早餐／几何",
    "note": "以蓬皮杜1915年油画版为对象，早餐器物和文字被组织在几何化空间中，重叠形体使桌面需通过画面关系辨认。 早餐器物在几何化空间中重叠，日常题材与画面结构相互结合。 参考：蓬皮杜1915年作品档案：https://www.centrepompidou.fr/fr/ressources/oeuvre/cqpxgk(https://www.centrepompidou.fr/fr/ressources/oeuvre/cqpxgk)",
-   "img": "images/A024.jpg"
+   "img": "../../public/images/A024.jpg"
   },
   {
    "id": "A031",
@@ -1258,7 +1258,7 @@ window.STAGE_ARCHIVE = {
    "year": "1962",
    "tags": "覆盖／照片转绘／桌面图像",
    "note": "可辨认的桌子形象与中央涂抹痕迹并置，桌面图像部分被覆盖，再现物体与笔触遮蔽同时可见。 可辨认的桌子与覆盖图像的笔触并置，再现和涂抹同时留在画面中。 参考：艺术家官网目录Table 1962 编号1：https://www.gerhard-richter.com/fr/exhibitions/gerhard-richter(https://www.gerhard-richter.com/fr/exhibitions/gerhard-richter)",
-   "img": "images/A031.jpg"
+   "img": "../../public/images/A031.jpg"
   },
   {
    "id": "A033",
@@ -1266,7 +1266,7 @@ window.STAGE_ARCHIVE = {
    "year": "1995—1998",
    "tags": "缝合／头发／创伤",
    "note": "不匹配的两段桌体结合，木、布、金属和头发形成表面，小型床形结构属于此版本特征，作品关联政治暴力后的记忆。 不同桌体、材料和缝合表面把生活器物与失所的记忆联系起来。 Salcedo在访谈中说：“记忆当然是我作品的本质”。（https://www.sfmoma.org/artwork/98.530/）(https://www.sfmoma.org/artwork/98.530/）)",
-   "img": "images/A033.jpg"
+   "img": "../../public/images/A033.jpg"
   },
   {
    "id": "A034",
@@ -1274,7 +1274,7 @@ window.STAGE_ARCHIVE = {
    "year": "2008—2010",
    "tags": "倒置／草／哀悼",
    "note": "单元由桌子、矿物材料、金属与草构成，倒置结构改变家具用途，桌体接近标准棺木形状，草从结构间生长。 倒置的桌体与生长的草共同构成纪念空间。 Salcedo谈到作品时表达了这样的愿望：“我希望，尽管有这一切，即使在困难条件下，生命也可能占据上风”。（https://www.sfmoma.org/artwork/2014.33.1-16/）(https://www.sfmoma.org/artwork/2014.33.1-16/）)",
-   "img": "images/A034.jpg"
+   "img": "../../public/images/A034.jpg"
   },
   {
    "id": "A035",
@@ -1282,7 +1282,7 @@ window.STAGE_ARCHIVE = {
    "year": "1997",
    "tags": "折转／墙面／功能失效",
    "note": "旧式木桌被切割与重新接合，台面折成直角，两腿接地，另外两腿朝向墙面，惯常承托结构被重新安排。 切割与接合重新安排台面和桌腿的位置。 参考：M+1997年馆藏档案：https://www.mplus.org.hk/en/collection/objects/table-with-two-legs-on-the-wall-201248/(https://www.mplus.org.hk/en/collection/objects/table-with-two-legs-on-the-wall-201248/)",
-   "img": "images/A035.jpg"
+   "img": "../../public/images/A035.jpg"
   },
   {
    "id": "A039",
@@ -1290,7 +1290,7 @@ window.STAGE_ARCHIVE = {
    "year": "1988–1989；Jumex馆藏版本",
    "tags": "污渍／累积／工作台",
    "note": "桌垫表面保留纸片、污渍、图像与黏附物，工作中的积累痕迹进入作品。 纸片、污渍与黏附物使工作过程留下的痕迹积聚在表面。",
-   "img": "images/A039.jpg"
+   "img": "../../public/images/A039.jpg"
   },
   {
    "id": "A040",
@@ -1298,7 +1298,7 @@ window.STAGE_ARCHIVE = {
    "year": "1992—1993",
    "tags": "堆积／沙／短暂性",
    "note": "摄影呈现沙滩上桌子承托近似金字塔形的沙堆，桌腿和沙地使临时构造的环境清晰可见。 沙堆暂时在桌面上保持形状，摄影记录了这一临时构造。 大都会艺术博物馆将作品联系到：“我们所取得成就随时间而显露的脆弱性”。（https://www.metmuseum.org/art/collection/search/267140）(https://www.metmuseum.org/art/collection/search/267140）)",
-   "img": "images/A040.jpg"
+   "img": "../../public/images/A040.jpg"
   },
   {
    "id": "A041",
@@ -1306,7 +1306,7 @@ window.STAGE_ARCHIVE = {
    "year": "1995（所引馆藏标1995／2007）",
    "tags": "文件／重建／摄影可信度",
    "note": "作者依据1990年东德国家安全机关办公室被闯入后的新闻照片，以纸和纸板真实比例重建再摄影，混乱文件由人工制作。 人工重建的纸制场景通过摄影呈现，文件与办公室的图像经过制作过程。 施泰德博物馆的说明提出了对以下问题的关注：“我们的知觉与摄影的可信度”。（https://sammlung.staedelmuseum.de/en/work/buero）(https://sammlung.staedelmuseum.de/en/work/buero）)",
-   "img": "images/A041.jpg"
+   "img": "../../public/images/A041.jpg"
   },
   {
    "id": "A042",
@@ -1314,7 +1314,7 @@ window.STAGE_ARCHIVE = {
    "year": "1997",
    "tags": "颜色／菜单／日程",
    "note": "成组摄影与菜单按颜色组织每日食物，餐具、食物和文字形成序列，关联作者回应Paul Auster小说人物的行为规则。 食物、色彩和菜单按日程形成序列，生活行为与文学规则相互对应。 七幅照片与七份菜单把每日进餐组织成可比较的色彩序列。 参考：Perrotin作品档案：https://www.perrotin.com/fr/artists/Sophie_Calle/1/the-chromatic-diet/14386(https://www.perrotin.com/fr/artists/Sophie_Calle/1/the-chromatic-diet/14386)",
-   "img": "images/A042.jpg"
+   "img": "../../public/images/A042.jpg"
   },
   {
    "id": "A043",
@@ -1322,7 +1322,7 @@ window.STAGE_ARCHIVE = {
    "year": "1937—1938",
    "tags": "圆桌／空席／纪念",
    "note": "石质圆桌与周围12个石凳位于特尔古日乌纪念建筑群，空着的围坐位置与整体纪念语境共同形成空间经验。 空着的圆桌与石凳构成可以围坐的结构，并与纪念建筑群相联系。 它属于纪念第一次世界大战死者的建筑群。 参考：UNESCO纪念建筑群说明：https://whc.unesco.org/en/list/1473/(https://whc.unesco.org/en/list/1473/)",
-   "img": "images/A043.jpg"
+   "img": "../../public/images/A043.jpg"
   },
   {
    "id": "A044",
@@ -1330,7 +1330,7 @@ window.STAGE_ARCHIVE = {
    "year": "1972",
    "tags": "餐厅／合作／艺术生活",
    "note": "1972年影片记录艺术家餐厅FOOD的准备和餐饮活动，餐厅创办于1971年，工作台和就餐空间关联创作及劳动。 准备食物与餐饮服务成为艺术家协作的日常活动。 参考：MoMA影片档案：https://www.moma.org/collection/works/122018(https://www.moma.org/collection/works/122018)",
-   "img": "images/A044.jpg"
+   "img": "../../public/images/A044.jpg"
   },
   {
    "id": "A046",
@@ -1338,7 +1338,7 @@ window.STAGE_ARCHIVE = {
    "year": "1979",
    "tags": "网络／女性／电报",
    "note": "1979年项目邀请各地区女性举办晚宴，再以电报与地图联系分散聚会。 分散的晚宴通过电报与地图发生联系。 分散的女性晚宴与具名纪念餐位呈现两种以桌边位置连接参与者的方式。 参考：Suzanne Lacy项目档案：https://www.suzannelacy.com/international-dinner-party/(https://www.suzannelacy.com/international-dinner-party/)",
-   "img": "images/A046.jpg"
+   "img": "../../public/images/A046.jpg"
   },
   {
    "id": "A048",
@@ -1346,7 +1346,7 @@ window.STAGE_ARCHIVE = {
    "year": "1974（所引摄影版1974／1994）",
    "tags": "工具选择／授权／暴力",
    "note": "观众可以从桌上72件物品中选择工具作用于静止的艺术家，指令规定许可条件。1974年事件与1974／1994摄影版须区分。 物品的选择与使用受到行为指令的许可，观众行动成为作品过程的一部分。 参考：MoMA摄影版档案：https://www.moma.org/collection/works/126441(https://www.moma.org/collection/works/126441)",
-   "img": "images/A048.jpg"
+   "img": "../../public/images/A048.jpg"
   },
   {
    "id": "B009",
@@ -1410,7 +1410,7 @@ window.STAGE_ARCHIVE = {
    "year": "1920s—1930s",
    "tags": "“早”字与“三八线”",
    "note": "学生无法拥有教室，却可以通过刻字在桌面留下“我曾经在这里”。",
-   "img": "images/C004.jpg"
+   "img": "../../public/images/C004.jpg"
   },
   {
    "id": "C031",
@@ -1418,7 +1418,7 @@ window.STAGE_ARCHIVE = {
    "year": "1980",
    "tags": "便签 电脑边缘",
    "note": "桌面边缘的私人记忆",
-   "img": "images/C031.jpg"
+   "img": "../../public/images/C031.jpg"
   },
   {
    "id": "C034",
@@ -1426,7 +1426,7 @@ window.STAGE_ARCHIVE = {
    "year": "2000s—2020s",
    "tags": "—",
    "note": "工位的“记忆痕迹”与空间借用者的短暂共生。",
-   "img": "images/C034.jpg"
+   "img": "../../public/images/C034.jpg"
   },
   {
    "id": "D005",

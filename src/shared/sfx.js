@@ -1,7 +1,7 @@
 /* Shared interaction sounds. Existing SFX.play/go/toggle calls remain supported. */
 (function(){
  'use strict';
- var script=document.currentScript,base=new URL('../../assets/sfx/',script&&script.src||location.href).href;
+ var script=document.currentScript,base=new URL("../../public/assets/sfx/",script&&script.src||location.href).href;
  var files={click:'click.mp3',drawer:'drawer.mp3',boot:'boot.mp3',toggle:'toggle.mp3',book:'book.mp3'};
  var volume={click:.2,drawer:.85,boot:.8,toggle:.17,book:.8};
  var delay={click:90,toggle:90,drawer:480,boot:550,book:380};

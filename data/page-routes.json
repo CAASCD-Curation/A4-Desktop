@@ -1,0 +1,21 @@
+{
+  "about/index.html": "pages/about/index.html",
+  "about": "pages/about/index.html",
+  "about/": "pages/about/index.html",
+  "desktop.html": "pages/library/index.html",
+  "coordinates/index.html": "pages/coordinates/index.html",
+  "coordinates": "pages/coordinates/index.html",
+  "coordinates/": "pages/coordinates/index.html",
+  "book-wall/index.html": "pages/book-wall/index.html",
+  "book-wall": "pages/book-wall/index.html",
+  "book-wall/": "pages/book-wall/index.html",
+  "retro-desktop/index.html": "pages/retro-desktop/index.html",
+  "retro-desktop": "pages/retro-desktop/index.html",
+  "retro-desktop/": "pages/retro-desktop/index.html",
+  "exhibit-scene/index.html": "pages/exhibit-scene/index.html",
+  "exhibit-scene": "pages/exhibit-scene/index.html",
+  "exhibit-scene/": "pages/exhibit-scene/index.html",
+  "card-index.html": "pages/experiments/card-index.html",
+  "scatter.html": "pages/experiments/scatter.html",
+  "stage.html": "pages/experiments/stage.html"
+}

@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>桌面档案 · 页面导航</title></head>
+<body><p id="message">正在查找新版页面…</p><a id="home" href="./">返回桌面档案</a>
+<script>
+(async()=>{
+ const parts=location.pathname.split('/').filter(Boolean);
+ const project=location.hostname.endsWith('.github.io')||parts[0]==='A4-Desktop'||parts[0]==='desk-archive-1m';
+ const base=project?'/'+parts.shift()+'/':'/';
+ document.getElementById('home').href=base;
+ try{const response=await fetch(base+'data/page-routes.json');if(!response.ok)throw Error();const routes=await response.json();const old=decodeURIComponent(parts.join('/'));const page=routes[old]||routes[old+'/'];if(page){location.replace(base+page+location.search+location.hash);return;}}catch{}
+ document.getElementById('message').textContent='页面不存在，请从项目入口访问。';
+})();
+</script></body></html>

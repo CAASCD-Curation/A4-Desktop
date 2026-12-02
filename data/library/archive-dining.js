@@ -11,7 +11,7 @@ window.DINING_PLATE_ARCHIVE = [
  },
  {
   "id": "PL02",
-  "img": "./assets/dining/PL02.jpg",
+  "img": "../../public/assets/dining/PL02.jpg",
   "title": "The Milkmaid · Johannes Vermeer",
   "year": "c.1658–1660",
   "image": "桌面食物与倒牛奶动作",
@@ -28,7 +28,7 @@ window.DINING_PLATE_ARCHIVE = [
  },
  {
   "id": "PL04",
-  "img": "./assets/dining/PL04.jpg",
+  "img": "../../public/assets/dining/PL04.jpg",
   "title": "The Dinner Party · Judy Chicago",
   "year": "1974–1979",
   "image": "三角宴席长桌与餐具",
@@ -37,7 +37,7 @@ window.DINING_PLATE_ARCHIVE = [
  },
  {
   "id": "PL05",
-  "img": "./assets/dining/PL05.jpg",
+  "img": "../../public/assets/dining/PL05.jpg",
   "title": "Kitchen Table Series · Carrie Mae Weems",
   "year": "1990",
   "image": "固定厨房桌与人物",
@@ -46,7 +46,7 @@ window.DINING_PLATE_ARCHIVE = [
  },
  {
   "id": "PL06",
-  "img": "./assets/dining/PL06.jpg",
+  "img": "../../public/assets/dining/PL06.jpg",
   "title": "《饮食男女》 · 李安",
   "year": "1994",
   "image": "家庭圆桌与菜肴",
@@ -55,7 +55,7 @@ window.DINING_PLATE_ARCHIVE = [
  },
  {
   "id": "PL07",
-  "img": "./assets/dining/PL07.jpg",
+  "img": "../../public/assets/dining/PL07.jpg",
   "title": "free／still · Rirkrit Tiravanija",
   "year": "1992",
   "image": "展厅临时厨房与共餐桌",
@@ -64,7 +64,7 @@ window.DINING_PLATE_ARCHIVE = [
  },
  {
   "id": "PL08",
-  "img": "./assets/dining/PL08.jpg",
+  "img": "../../public/assets/dining/PL08.jpg",
   "title": "The Dining Project · Lee Mingwei",
   "year": "1997–ongoing",
   "image": "一桌两人共餐",
@@ -73,7 +73,7 @@ window.DINING_PLATE_ARCHIVE = [
  },
  {
   "id": "PL09",
-  "img": "./assets/dining/PL09.jpg",
+  "img": "../../public/assets/dining/PL09.jpg",
   "title": "Freedom from Want · Norman Rockwell",
   "year": "1943",
   "image": "感恩节长桌",
@@ -138,7 +138,7 @@ window.DINING_PLATE_ARCHIVE = [
  },
  {
   "id": "PL01",
-  "img": "./assets/dining/PL01.jpg",
+  "img": "../../public/assets/dining/PL01.jpg",
   "title": "The Last Supper (Leonardo) · 相关艺术家／机构见出处",
   "year": "1495–1498",
   "image": "餐桌、食物、座次与围坐人物",
@@ -163,7 +163,7 @@ window.DINING_PLATE_ARCHIVE = [
  },
  {
   "id": "PL03",
-  "img": "./assets/dining/PL03.jpg",
+  "img": "../../public/assets/dining/PL03.jpg",
   "title": "Supper at Emmaus (Caravaggio, Milan) · 相关艺术家／机构见出处",
   "year": "1606",
   "image": "餐桌、食物、座次与围坐人物",
@@ -260,7 +260,7 @@ window.DINING_PLATE_ARCHIVE = [
  },
  {
   "id": "PL44",
-  "img": "./assets/dining/W07.jpg",
+  "img": "../../public/assets/dining/W07.jpg",
   "title": "《加拉的晚宴》（Les Dîners de Gala） · Salvador Dalí",
   "year": "1973",
   "image": "超现实主义食谱书中的豪华宴席摆台",
@@ -269,7 +269,7 @@ window.DINING_PLATE_ARCHIVE = [
  },
  {
   "id": "PL45",
-  "img": "./assets/dining/W08.jpg",
+  "img": "../../public/assets/dining/W08.jpg",
   "title": "四季蔬果肖像系列 · Giuseppe Arcimboldo",
   "year": "16世纪",
   "image": "蔬果花卉谷物组成的人脸肖像",
@@ -278,7 +278,7 @@ window.DINING_PLATE_ARCHIVE = [
  },
  {
   "id": "PL46",
-  "img": "./assets/dining/W09.jpg",
+  "img": "../../public/assets/dining/W09.jpg",
   "title": "《农民的婚礼》 · Pieter Bruegel the Elder",
   "year": "1567",
   "image": "谷仓婚礼长桌，众人围坐分食",
@@ -287,7 +287,7 @@ window.DINING_PLATE_ARCHIVE = [
  },
  {
   "id": "PL47",
-  "img": "./assets/dining/W10.jpg",
+  "img": "../../public/assets/dining/W10.jpg",
   "title": "《生命之树与最后的晚餐》 · Taddeo Gaddi",
   "year": "c.1345–1350",
   "image": "修道院食堂墙上的巨型壁画",
@@ -296,7 +296,7 @@ window.DINING_PLATE_ARCHIVE = [
  },
  {
   "id": "PL13",
-  "img": "./assets/dining/PL13.jpg",
+  "img": "../../public/assets/dining/PL13.jpg",
   "title": "《餐桌》 · 亨利·马蒂斯（Henri Matisse）",
   "year": "1896–1897",
   "image": "桌面摆满器皿、水果与花，女子俯身整理",
@@ -305,7 +305,7 @@ window.DINING_PLATE_ARCHIVE = [
  },
  {
   "id": "PL14",
-  "img": "./assets/dining/PL14.jpg",
+  "img": "../../public/assets/dining/PL14.jpg",
   "title": "昭和家庭围坐茶几（茶袱台）用餐 · 昭和时期日本家庭（生活史影像）",
   "year": "1954",
   "image": "一家席地围坐低矮圆桌，矮桌上摆满饭菜",
@@ -314,7 +314,7 @@ window.DINING_PLATE_ARCHIVE = [
  },
  {
   "id": "PL15",
-  "img": "./assets/dining/PL15.jpg",
+  "img": "../../public/assets/dining/PL15.jpg",
   "title": "《基什卡的早餐 I》 · 丹尼尔·斯波埃里（Daniel Spoerri）",
   "year": "1960",
   "image": "竖立的桌面上固定着刀叉、餐盘与食物残渣",
@@ -323,7 +323,7 @@ window.DINING_PLATE_ARCHIVE = [
  },
  {
   "id": "PL16",
-  "img": "./assets/dining/PL16.jpg",
+  "img": "../../public/assets/dining/PL16.jpg",
   "title": "《公民凯恩》早餐桌蒙太奇 · 奥逊·威尔斯（Orson Welles）",
   "year": "1941",
   "image": "同一餐桌在蒙太奇中越拉越长，夫妇间距渐远",
@@ -332,7 +332,7 @@ window.DINING_PLATE_ARCHIVE = [
  },
  {
   "id": "PL17",
-  "img": "./assets/dining/PL17.jpg",
+  "img": "../../public/assets/dining/PL17.jpg",
   "title": "《狂宴》餐厅盛宴 · 坎贝尔·斯科特、斯坦利·图齐",
   "year": "1996",
   "image": "餐厅长桌摆满倾其所有准备的大餐，众人屏息期待",
@@ -341,7 +341,7 @@ window.DINING_PLATE_ARCHIVE = [
  },
  {
   "id": "PL18",
-  "img": "./assets/dining/PL18.jpg",
+  "img": "../../public/assets/dining/PL18.jpg",
   "title": "斯德哥尔摩民众学校食堂 · 斯德哥尔摩民众学校（历史影像）",
   "year": "约1900",
   "image": "成排长桌旁坐满整齐进餐的儿童",
@@ -350,7 +350,7 @@ window.DINING_PLATE_ARCHIVE = [
  },
  {
   "id": "PL19",
-  "img": "./assets/dining/PL19.jpg",
+  "img": "../../public/assets/dining/PL19.jpg",
   "title": "《两个煎蛋和一个烤肉卷》 · 莎拉·卢卡斯（Sarah Lucas）",
   "year": "1992",
   "image": "桌上两枚煎蛋与烤肉卷拼成女性身体",
@@ -359,7 +359,7 @@ window.DINING_PLATE_ARCHIVE = [
  },
  {
   "id": "PL20",
-  "img": "./assets/dining/PL20.jpg",
+  "img": "../../public/assets/dining/PL20.jpg",
   "title": "《东京物语》家庭围桌 · 小津安二郎",
   "year": "1953",
   "image": "低视角下家庭成员围坐矮桌用餐",
@@ -368,7 +368,7 @@ window.DINING_PLATE_ARCHIVE = [
  },
  {
   "id": "PL21",
-  "img": "./assets/dining/PL21.jpg",
+  "img": "../../public/assets/dining/PL21.jpg",
   "title": "《游戏时间》皇家花园餐厅 · 雅克·塔蒂（Jacques Tati）",
   "year": "1967",
   "image": "现代餐厅内重复排列的餐桌与制服服务员",
@@ -377,7 +377,7 @@ window.DINING_PLATE_ARCHIVE = [
  },
  {
   "id": "PL22",
-  "img": "./assets/dining/PL22.jpg",
+  "img": "../../public/assets/dining/PL22.jpg",
   "title": "《长桌》 · 洛伊丝·韦弗（Lois Weaver）",
   "year": "2003–至今",
   "image": "铺着桌布的长桌，观众随时入座交谈",
@@ -386,7 +386,7 @@ window.DINING_PLATE_ARCHIVE = [
  },
  {
   "id": "PL23",
-  "img": "./assets/dining/PL23.jpg",
+  "img": "../../public/assets/dining/PL23.jpg",
   "title": "《熊家餐馆》“Fishes”圣诞餐桌 · 《熊家餐馆》剧组（FX 电视剧）",
   "year": "2023",
   "image": "拥挤的圣诞餐桌，家人连环对话与冲突",
@@ -395,7 +395,7 @@ window.DINING_PLATE_ARCHIVE = [
  },
  {
   "id": "PL24",
-  "img": "./assets/dining/PL24.jpg",
+  "img": "../../public/assets/dining/PL24.jpg",
   "title": "《步履不停》纪念餐 · 是枝裕和",
   "year": "2008",
   "image": "日式家庭每年夏日围坐矮桌准备冷面",
@@ -407,7 +407,7 @@ window.DINING_PLATE_ARCHIVE = [
 window.DINING_CUTLERY_ARCHIVE = [
  {
   "id": "CU01",
-  "img": "./assets/dining/CU01.jpg",
+  "img": "../../public/assets/dining/CU01.jpg",
   "title": "The Prayer Before Meal · Jean-Baptiste-Siméon Chardin",
   "year": "1744",
   "image": "母子围桌、餐具",
@@ -424,7 +424,7 @@ window.DINING_CUTLERY_ARCHIVE = [
  },
  {
   "id": "CU11",
-  "img": "./assets/dining/W01.jpg",
+  "img": "../../public/assets/dining/W01.jpg",
   "title": "《吃城市》（Eating the City） · 宋冬",
   "year": "2003年起",
   "image": "饼干与糖果搭建的城市模型被观众分食",
@@ -433,7 +433,7 @@ window.DINING_CUTLERY_ARCHIVE = [
  },
  {
   "id": "CU12",
-  "img": "./assets/dining/W02.jpg",
+  "img": "../../public/assets/dining/W02.jpg",
   "title": "untitled 1990 (pad thai) · Rirkrit Tiravanija",
   "year": "1990",
   "image": "画廊现场烹煮并免费分发泰式炒粉",
@@ -442,7 +442,7 @@ window.DINING_CUTLERY_ARCHIVE = [
  },
  {
   "id": "CU13",
-  "img": "./assets/dining/W03.jpg",
+  "img": "../../public/assets/dining/W03.jpg",
   "title": "untitled 1992 (free/still) · Rirkrit Tiravanija",
   "year": "1992/1995/2007/2011",
   "image": "画廊办公室被腾空变成厨房，咖喱免费供应",
@@ -451,7 +451,7 @@ window.DINING_CUTLERY_ARCHIVE = [
  },
  {
   "id": "CU14",
-  "img": "./assets/dining/W04.jpg",
+  "img": "../../public/assets/dining/W04.jpg",
   "title": "untitled 2002 (he promised) · Rirkrit Tiravanija",
   "year": "2002",
   "image": "镀铬钢结构平台内置座位、电视与植物",
@@ -460,7 +460,7 @@ window.DINING_CUTLERY_ARCHIVE = [
  },
  {
   "id": "CU15",
-  "img": "./assets/dining/W05.jpg",
+  "img": "../../public/assets/dining/W05.jpg",
   "title": "Food 餐厅 · Gordon Matta-Clark 等",
   "year": "1971",
   "image": "SoHo 由艺术家经营的真实餐厅",
@@ -469,7 +469,7 @@ window.DINING_CUTLERY_ARCHIVE = [
  },
  {
   "id": "CU16",
-  "img": "./assets/dining/W06.jpg",
+  "img": "../../public/assets/dining/W06.jpg",
   "title": "《厨房符号学》（Semiotics of the Kitchen） · Martha Rosler",
   "year": "1975",
   "image": "黑衣女性逐一举起厨具，以字母顺序'演示'其用途",
@@ -478,7 +478,7 @@ window.DINING_CUTLERY_ARCHIVE = [
  },
  {
   "id": "CU03",
-  "img": "./assets/dining/CU03.jpg",
+  "img": "../../public/assets/dining/CU03.jpg",
   "title": "《餐前祷告》 · 诺曼·洛克威尔（Norman Rockwell）",
   "year": "1951",
   "image": "老妇人与男孩在餐馆小桌前低头祈祷，周围食客注视",
@@ -487,7 +487,7 @@ window.DINING_CUTLERY_ARCHIVE = [
  },
  {
   "id": "CU04",
-  "img": "./assets/dining/CU04.jpg",
+  "img": "../../public/assets/dining/CU04.jpg",
   "title": "《资产阶级的审慎魅力》 · 路易斯·布努埃尔（Luis Buñuel）",
   "year": "1972",
   "image": "一群衣着正式的人反复尝试聚餐却总被打断",
@@ -496,7 +496,7 @@ window.DINING_CUTLERY_ARCHIVE = [
  },
  {
   "id": "CU05",
-  "img": "./assets/dining/CU05.jpg",
+  "img": "../../public/assets/dining/CU05.jpg",
   "title": "《厨师、大盗、他的太太和她的情人》 · 彼得·格林纳威（Peter Greenaway）",
   "year": "1989",
   "image": "奢华餐厅长桌，食客与暴徒同场",
@@ -505,7 +505,7 @@ window.DINING_CUTLERY_ARCHIVE = [
  },
  {
   "id": "CU06",
-  "img": "./assets/dining/CU06.jpg",
+  "img": "../../public/assets/dining/CU06.jpg",
   "title": "《泯灭天使》晚宴 · 路易斯·布努埃尔（Luis Buñuel）",
   "year": "1962",
   "image": "宾客晚宴后莫名无法离开客厅",
@@ -514,7 +514,7 @@ window.DINING_CUTLERY_ARCHIVE = [
  },
  {
   "id": "CU07",
-  "img": "./assets/dining/CU07.jpg",
+  "img": "../../public/assets/dining/CU07.jpg",
   "title": "《悲情三角》船长晚宴 · 鲁本·奥斯特伦德（Ruben Östlund）",
   "year": "2022",
   "image": "豪华邮轮宴会厅，船长与宾客在风暴中就座",
@@ -523,7 +523,7 @@ window.DINING_CUTLERY_ARCHIVE = [
  },
  {
   "id": "CU08",
-  "img": "./assets/dining/CU08.jpg",
+  "img": "../../public/assets/dining/CU08.jpg",
   "title": "《菜单》分散式餐桌 · 马克·米罗（Mark Mylod）",
   "year": "2022",
   "image": "多位顾客分散坐在小桌前，面对开放式厨房",
@@ -532,7 +532,7 @@ window.DINING_CUTLERY_ARCHIVE = [
  },
  {
   "id": "CU09",
-  "img": "./assets/dining/CU09.jpg",
+  "img": "../../public/assets/dining/CU09.jpg",
   "title": "《方形》猿人晚宴 · 鲁本·奥斯特伦德（Ruben Östlund）",
   "year": "2017",
   "image": "宴会厅中表演者跳上长桌模仿猿人",
@@ -541,7 +541,7 @@ window.DINING_CUTLERY_ARCHIVE = [
  },
  {
   "id": "CU10",
-  "img": "./assets/dining/CU10.jpg",
+  "img": "../../public/assets/dining/CU10.jpg",
   "title": "《教父》餐馆刺杀 · 弗朗西斯·福特·科波拉",
   "year": "1972",
   "image": "昏暗餐馆内两人对坐小桌，桌上餐具与枪支",
@@ -553,7 +553,7 @@ window.DINING_CUTLERY_ARCHIVE = [
 window.DINING_WINEGLASS_ARCHIVE = [
  {
   "id": "WG01",
-  "img": "./assets/dining/WG01.jpg",
+  "img": "../../public/assets/dining/WG01.jpg",
   "title": "《韩熙载夜宴图》 · 顾闳中（传）",
   "year": "10世纪",
   "image": "多人宴饮与席案",
@@ -562,7 +562,7 @@ window.DINING_WINEGLASS_ARCHIVE = [
  },
  {
   "id": "WG02",
-  "img": "./assets/dining/WG02.jpg",
+  "img": "../../public/assets/dining/WG02.jpg",
   "title": "《文会图》 · 宋徽宗（传）",
   "year": "北宋",
   "image": "文人围桌宴集",
@@ -571,7 +571,7 @@ window.DINING_WINEGLASS_ARCHIVE = [
  },
  {
   "id": "WG03",
-  "img": "./assets/dining/WG03.jpg",
+  "img": "../../public/assets/dining/WG03.jpg",
   "title": "Nighthawks · Edward Hopper",
   "year": "1942",
   "image": "夜间餐馆吧台",
@@ -596,7 +596,7 @@ window.DINING_WINEGLASS_ARCHIVE = [
  },
  {
   "id": "WG06",
-  "img": "./assets/dining/WG06.jpg",
+  "img": "../../public/assets/dining/WG06.jpg",
   "title": "《快乐的家庭》 · 扬·斯滕（Jan Steen）",
   "year": "1668",
   "image": "多代家庭成员围坐长桌，桌上散落食物与乐器",
@@ -605,7 +605,7 @@ window.DINING_WINEGLASS_ARCHIVE = [
  },
  {
   "id": "WG07",
-  "img": "./assets/dining/WG07.jpg",
+  "img": "../../public/assets/dining/WG07.jpg",
   "title": "《爱丽丝梦游仙境》疯狂茶会 · 刘易斯·卡罗尔（约翰·坦尼尔插图）",
   "year": "1865",
   "image": "长发姑娘、三月兔与帽匠围坐一条过长的茶桌",
@@ -614,7 +614,7 @@ window.DINING_WINEGLASS_ARCHIVE = [
  },
  {
   "id": "WG08",
-  "img": "./assets/dining/WG08.jpg",
+  "img": "../../public/assets/dining/WG08.jpg",
   "title": "《巴贝特之宴》 · 加布里埃尔·阿克谢（Gabriel Axel）",
   "year": "1987",
   "image": "长桌上烛光、银器与法式大餐，村民围坐",
@@ -623,7 +623,7 @@ window.DINING_WINEGLASS_ARCHIVE = [
  },
  {
   "id": "WG09",
-  "img": "./assets/dining/WG09.jpg",
+  "img": "../../public/assets/dining/WG09.jpg",
   "title": "《豆王宴》 · 雅各布·约尔丹斯（Jacob Jordaens）",
   "year": "约1638",
   "image": "众人围桌举杯狂欢，中央一人戴纸王冠",
@@ -632,7 +632,7 @@ window.DINING_WINEGLASS_ARCHIVE = [
  },
  {
   "id": "WG10",
-  "img": "./assets/dining/WG10.jpg",
+  "img": "../../public/assets/dining/WG10.jpg",
   "title": "《芬妮与亚历山大》圣诞宴席 · 英格玛·伯格曼（Ingmar Bergman）",
   "year": "1982",
   "image": "红色长桌、烛光与盛装家庭成员",

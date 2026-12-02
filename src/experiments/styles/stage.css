@@ -1743,7 +1743,7 @@ body {
 
 @font-face {
   font-family: "Pantasia Regular";
-  src: url("../../../fonts/Pantasia-Regular.otf") format("opentype");
+  src: url("../../../public/fonts/Pantasia-Regular.otf") format("opentype");
 }
 .headline {
   text-align: center;

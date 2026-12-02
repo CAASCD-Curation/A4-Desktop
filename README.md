@@ -12,7 +12,7 @@
 
 项目面向课程评审、展览观众及对日常物件与社会文化感兴趣的读者。网站将线下展具、研究图文与线上检索关联，现已完成可公开访问的静态展示版本。当前展览采用**五个桌面单元**；字母索引收录 **200 条资料**，分为文学意象、经典艺术档案、社会素材、形式灵感四组，各 50 条。资料原有的历史分类标签不等同于当前展览的单元设置。
 
-本仓库于 **2026 年 12 月 1 日**同步现版页面和素材，并按页面、公共模块和研究数据整理代码。现版包含几何点阵团队头像、中英文导航间距调整，以及按当前模型更新的展具剪影。
+本仓库于 **2026 年 12 月 2 日**同步现版页面和素材，并按页面、公共模块和研究数据整理代码。现版包含几何点阵团队头像、中英文导航间距调整，以及按当前模型更新的展具剪影。
 
 ![项目入口与三维展具](docs/screenshots/about.png)
 
@@ -29,38 +29,43 @@
 
 ```text
 A4-Desktop/
-├── index.html                 # 网站入口，跳转到项目介绍
-├── about/                     # 项目介绍入口、团队头像及页面专用素材
-├── desktop.html               # 资料库主页面
-├── coordinates/               # 坐标系页面入口
-├── src/                       # 按功能组织的浏览器端代码
-│   ├── shared/                # 中英文、声音、交互反馈、渲染与公共样式
-│   ├── about/                 # 项目介绍、三维场景、椅子拖拽与样式
-│   ├── library/               # 资料库模型、索引、搜索、详情与样式
-│   ├── coordinates/           # 坐标系逻辑与样式
-│   ├── retro-desktop/         # 复古桌面逻辑与样式
-│   ├── exhibit-scene/         # 独立展具场景与样式
-│   └── experiments/           # 保留的卡片、散点、时间轴辅助视图
-├── data/                      # 研究数据和场景配置
-│   ├── library/               # 200 条索引及桌面专题资料
-│   ├── coordinates/           # 图像清单与对应元数据
-│   ├── about/                 # 主页场景布置，引用公共 GLB 模型
-│   ├── exhibit-scene/         # 独立场景布置
-│   ├── retro-desktop/         # 复古桌面资料
-│   ├── experiments/           # 辅助视图资料
-│   └── image-sources.json     # 部分补充配图的来源记录
-├── assets/                    # 公用模型、资料图片、动画、标识和音效
-├── images/ / fonts/ / vendor/  # 资料图、辅助视图字体及第三方库
-├── book-wall/ / retro-desktop/ # 保留的独立子页面与专用素材
-├── exhibit-scene/             # 独立展具场景入口
+├── index.html                 # 网站入口，进入 pages/about/
+├── 404.html                   # 旧页面链接的兼容跳转
+├── pages/                     # 全部 HTML 页面入口
+│   ├── about/                 # 项目、策展及团队介绍
+│   ├── library/               # 资料库主页面
+│   ├── coordinates/           # 桌面坐标系
+│   ├── book-wall/             # 书籍展示
+│   ├── retro-desktop/         # 复古桌面
+│   ├── exhibit-scene/         # 独立展具场景
+│   └── experiments/           # 卡片、散点和时间轴辅助视图
+├── public/                    # 直接供浏览器读取的静态资源
+│   ├── assets/                # 公用模型、图文、动画、标识与音效
+│   ├── images/                # 辅助视图资料图片
+│   ├── fonts/                 # 辅助视图字体
+│   ├── vendor/                # 第三方库及其字体资源
+│   ├── about/                 # 团队头像、展厅图及椅子模型
+│   ├── coordinates/           # 坐标系专用图形和资源清单
+│   ├── book-wall/             # 书封与现有子页面构建资源
+│   ├── retro-desktop/         # 桌面图标、图片、字体与壁纸
+│   └── exhibit-scene/         # 独立场景的专用静态资源
+├── src/                       # 按功能组织的 JS 和 CSS
+│   ├── shared/                # 中英文、声音、交互、渲染及公共样式
+│   ├── about/                 # 项目介绍、场景与椅子拖拽
+│   ├── library/               # 资料库模型、索引、搜索和详情
+│   ├── coordinates/           # 坐标系交互与样式
+│   ├── retro-desktop/         # 复古桌面交互与样式
+│   ├── exhibit-scene/         # 独立场景交互与样式
+│   └── experiments/           # 辅助视图的交互与样式
+├── data/                      # 图文资料、场景配置及兼容路由
 ├── docs/                      # 维护说明、整理记录和页面截图
-├── scripts/check-site.cjs     # 静态资源与本地 HTTP 检查
+├── scripts/                   # 检查及素材处理工具
 ├── server.js                  # 无额外依赖的本地预览服务
-├── package.json               # 启动及检查命令
+├── package.json               # 启动和检查命令
 └── README.md                  # 项目说明
 ```
 
-根目录的 `card-index.html`、`scatter.html`、`stage.html` 保留辅助视图入口，其代码统一归入 `src/experiments/`。浏览现版网站请从 `index.html` 进入。各页面的公开入口地址保持一致。
+页面统一从 `pages/` 维护；根目录只保留网站入口和旧链接兼容页。原有关于页、资料库及坐标系深链接会跳转到新位置，并保留查询参数和锚点。网站首页地址保持不变。
 
 修改前请先看 [维护说明](docs/MAINTENANCE.md)；本次移动与删除范围见 [整理记录](docs/CLEANUP.md)。
 
@@ -107,13 +112,15 @@ npm run dev -- --port 7200
 | --- | --- | --- |
 | `data/library/list-data.js` | 字母索引资料 | 维护编号、标题、关键词和本地配图路径 |
 | `data/library/archive-*.js` | 桌面专题与关联图文 | 与资料库页面的分类和编号对应维护 |
-| `data/coordinates/images.js`、`references.js` | 坐标系图像与元数据 | 图片路径相对 `coordinates/index.html` 解析 |
+| `data/coordinates/images.js`、`references.js` | 坐标系图像与元数据 | 图片路径相对 `pages/coordinates/index.html` 解析 |
 | `data/about/scene-layout.json` | 主页展具布置 | 只维护布置和公共模型路径，不重复内嵌模型 |
 | `data/image-sources.json` | 部分配图来源 | 补图或换图时同步更新来源信息 |
 | `--port` / `PORT` | 本地预览端口 | 默认 `7100`，例如 `node server.js --port 7200` |
 | `--host` / `HOST` | 本地预览监听地址 | 默认 `127.0.0.1` |
 
-页面和素材使用相对路径，便于部署到 GitHub Pages 的 `/A4-Desktop/` 子目录。修改资源位置时，应同步更新引用。
+页面和素材使用相对路径，便于部署到 GitHub Pages 的 `/A4-Desktop/` 子目录。本项目直接发布静态文件，浏览器访问资源时保留 URL 中的 `public/`；无需额外构建或复制。修改资源位置时，应同步更新引用。
+
+旧页面兼容映射集中保存在 `data/page-routes.json`。本地服务通过重定向兼容，GitHub Pages 通过 `404.html` 导航到新位置。
 
 ## 测试
 
@@ -121,7 +128,7 @@ npm run dev -- --port 7200
 npm test
 ```
 
-检查范围：主要页面、CSS 资源和模块导入的引用与项目子路径、200 条索引资料的编号和配图、五个单元的坐标系图片、原始模型和展具模型，以及本地服务的页面和目录入口响应。资源路径按文件名大小写核对，便于在 GitHub Pages 上运行。命令不依赖外部测试包。
+检查范围：主要页面、CSS 资源和模块导入的引用与项目子路径、200 条索引资料的编号和配图、五个单元的坐标系图片、原始模型和展具模型，以及本地服务的页面、目录入口和旧链接重定向。资源路径按文件名大小写核对，便于在 GitHub Pages 上运行。命令不依赖外部测试包。
 
 浏览器验收还应检查：主页三维场景及椅子拖拽、资料库单元切换、索引与搜索联动、坐标系箭头与悬停预览、声音开关。静态检查不能替代真实浏览器中的 WebGL 渲染和操作验收。
 
